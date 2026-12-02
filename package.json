@@ -1,0 +1,14 @@
+{
+  "name": "companion-affect-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Evidence ledger, methods and two zero-dependency tools from a study of internal state in a long-running AI companion.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test",
+    "demo:echo": "node tools/echo-detector/cli.mjs tools/echo-detector/fixtures/templated.json",
+    "demo:arms": "node tools/shadow-arms/run-demo.mjs --offline-p0 0.5"
+  }
+}

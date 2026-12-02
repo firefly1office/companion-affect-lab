@@ -1,0 +1,63 @@
+# companion-affect-lab
+
+**English summary.** Two weeks of preregistered experiments on one long-running AI companion: an LLM wrapped by a host program that does memory retrieval, prompt assembly and proactive "should I reach out now?" ticks. The question: *does the companion's internal state (mood coordinates, social hunger, arousal…) change what it recalls, what it says, and when it reaches out?* Honest answer so far: **state → retrieval → the model reads back what it was shown is established; state → generation is still empty.** Several claims we once counted as evidence collapsed under independent re-analysis. For example, a "causal effect on generation" turned out to be fixed by the host's ranking in 140/160 items; on the 20 items where the model actually had a choice, it was 11/20, a coin flip. Other collapses came from a pairwise judge that mostly compared reply length, and from a persona card that forbade the very behaviour under test. This repo shares the [evidence ledger](docs/evidence-ledger.md), the [methods and the mistakes](docs/methods.md), [literature notes](docs/literature-notes.md), and two small zero-dependency tools: an [echo/template detector](tools/echo-detector/) and a [shadow-arm simulator with its pass/fail gates](tools/shadow-arms/). All data in this repo is synthetic.
+
+---
+
+## 问了什么
+
+一个陪伴 AI 的内部状态（心情坐标、社交饥渴度、唤醒度等宿主里维护的数值），会不会改变下面三件事：
+
+1. 它**想起**什么：检索时先摆哪几件旧事；
+2. 它**说**什么：生成的回复内容；
+3. 它**什么时候主动找人**。
+
+被研究的是**一个长期运行的陪伴 AI**：一个商用大模型，外面包一层宿主程序，宿主负责记忆、拼提示和定时主动唤醒。研究由几个模型分工完成，分别负责设计、实现和验收，关键结论再交给另一个模型独立复算；人类维护者负责调度和拍板。
+
+## 一句话答案
+
+> **状态 → 检索 → 模型照着念：成立。状态 → 生成：仍然是空的。状态 → 主动找人的时机：正在用影子臂记录，还没有可以下的结论。**
+
+更具体地说：
+
+- **站得住**：情绪加权改变了"四件旧事里先摆哪两件"（40/40 组，宿主层交互 +0.500）；模型忠实提及摆给它的东西（158/160）；模型强烈跟随列表顺序（83.5%）。
+- **塌了**：
+  - 那个"状态对生成有因果作用"的结果，因果路径全在宿主排序那一步；
+  - "状态不改变表达"的阴性结论，评者其实主要在比长度；
+  - "两面依据能让它接住两面"的零效应，被角色卡里一条禁令混杂了；
+  - "提升 19"只在自编题上成立。
+- **没数**：生成端需要新设计，每格都让模型真的有得选并平衡顺序；一套 96 题的密封盲测集尚未开封。
+
+能证明的上限是"状态值 → 宿主排序 → 摆到模型面前的旧事先后"。它是否"感到"了什么，不在任何判据之内。
+
+## 目录
+
+| 路径 | 内容 |
+|---|---|
+| [docs/evidence-ledger.md](docs/evidence-ledger.md) | 证据总账：站得住的、塌了的、还没数的，附数字和塌法 |
+| [docs/methods.md](docs/methods.md) | 预注册、密封盲测集、独立来源复核、影子臂与离线重建；"判据先拿真实状态试"的教训 |
+| [docs/literature-notes.md](docs/literature-notes.md) | 文献笔记摘要（评价理论、建构论、动力学、测量、AI 情感计算、意识争议、社会性情绪） |
+| [tools/echo-detector/](tools/echo-detector/) | 传声筒/模板检测器：系统提醒打开后，回复是否趋同于模板、是否照抄提醒原文 |
+| [tools/shadow-arms/](tools/shadow-arms/) | 影子臂：`P(wake) = clamp(p0 × m(state))`，每臂各记各的账（次数上限、逐会话冷却），重播种规则（含 `sameDay`），以及通过线 G2–G7 和输入活性检查 L1 |
+
+## 运行
+
+只需要 Node.js 18 及以上，零依赖。
+
+```sh
+node --test                              # 在仓库根目录运行：两个工具的全部测试（21 项）
+node tools/echo-detector/cli.mjs tools/echo-detector/fixtures/templated.json
+node tools/shadow-arms/run-demo.mjs --offline-p0 0.5
+```
+
+各工具目录下的 README 说明了输入格式，以及合成数据上的预期输出。
+
+## 不在这里的
+
+- 任何真实对话、真实记忆、真实账本、真实人设卡。
+- 宿主程序本身。工具里只保留了与宿主无关的通用逻辑。
+- 那套 96 题密封集的题面和金标（未开封，也不会在这里公开）。
+
+## 许可
+
+代码采用 MIT 许可，见 [LICENSE](LICENSE)。文档可以自由引用，请注明出处。
