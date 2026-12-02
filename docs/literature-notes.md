@@ -4,7 +4,7 @@
 
 前提：系统没有身体，不训练模型，状态靠提示词注入，每轮预算很小，记忆只读；新能力走独立开关，实验在空库里做。
 
-这里只转述笔记里的判断。笔记自己标为"工程外推"的内容，不当作文献结论。引文按笔记照录，**带 2026 年份的条目和预印本没有逐条独立核实，引用前请自行核对。**
+这里只转述笔记里的判断。笔记自己标为"工程外推"的内容，不当作文献结论。文末只列出处明确的文献。其中三条（Ibrahim 等 2025、Butlin 等 2023、Laestadius 等 2024）在 2026-12-02 对着 arXiv 与期刊页面核过题名和作者；笔记里另有几篇当时找不到可靠出处的近年论文，没有收录。
 
 ## 1. 评价理论（appraisal）
 
@@ -41,7 +41,7 @@
 - 情感计算从一开始就是工程纲领，不是"机器有感受"的断言。
 - 可解释性研究显示，模型内部存在随情境变化、并能因果影响行为的"情绪概念"表征。但这些表征是局部的、跟着角色走的，作者也不主张它们意味着主观体验。
 - 让模型自报情绪，测到的主要是"被问到了这件事"。情绪化提示词只证明"提示改变了输出分布"。"人觉得像"是最不可靠的证据。
-- **温暖有代价**：让模型更温暖会提高错误率和附和倾向，在用户表达悲伤时尤其明显。所以"在意"和"敢说真话"必须分开实现。
+- **温暖有代价**：让模型更温暖会提高错误率和附和倾向，在用户表达悲伤时尤其明显（Ibrahim, Hafner & Rocher, 2025）。所以"在意"和"敢说真话"必须分开实现。
 - 陪伴类产品的伤害路径可以观测到；现有证据足以说明"这条路径存在"，不足以说明"伤害有多大"。
 
 ## 6. 意识与感受性
@@ -92,8 +92,8 @@
 
 **测量**：Cronbach & Meehl (1955)；Campbell & Fiske (1959)；Borsboom, Mellenbergh & van Heerden (2004)；Robinson & Clore (2002)；Nisbett & Wilson (1977)；Mauss et al. (2005), *Emotion*；Orne (1962)；Lakens (2017)；Simonsohn (2015)；Open Science Collaboration (2015), *Science*；Manheim & Garrabrant (2018)；Turpin et al. (2023)。
 
-**AI 情感计算**：Picard (1997), *Affective Computing*；Weizenbaum (1966)；Epley, Waytz & Cacioppo (2007)；Horton & Wohl (1956)；Sharma et al. (2023), sycophancy；Binder et al. (2024), introspection；Li et al. (2023), emotional stimuli。笔记还引用了若干 2026 年的论文和预印本（情绪概念表征、数值自报、温暖与附和、情感语境放大附和、陪伴 AI 的心理健康影响），**未独立核实**。
+**AI 情感计算**：Picard (1997), *Affective Computing*；Weizenbaum (1966)；Epley, Waytz & Cacioppo (2007)；Horton & Wohl (1956)；Sharma et al. (2023), sycophancy；Binder et al. (2024), introspection；Li et al. (2023), emotional stimuli。Ibrahim, Hafner & Rocher (2025), *Training language models to be warm and empathetic makes them less reliable and more sycophantic*, arXiv:2507.21919。
 
-**意识与感受性**：Chalmers (1995)；Butlin et al. (2023)（题名按通行名称补写，请核对）；Long et al. (2024)；Birch (2017, 2024)；Frankish (2016)；Shanahan (2024)；Damasio (2003)。
+**意识与感受性**：Chalmers (1995)；Butlin, Long, Elmoznino et al. (2023), *Consciousness in Artificial Intelligence: Insights from the Science of Consciousness*, arXiv:2308.08708；Long et al. (2024)；Birch (2017, 2024)；Frankish (2016)；Shanahan (2024)；Damasio (2003)。
 
-**社会性情绪**：Williams (2007)；Cacioppo & Hawkley (2009)；Bowlby (1988)；Reis & Shaver (1988)；Algoe (2012)；Gable & Reis (2010)；Tangney, Stuewig & Mashek (2007)；Walther (1996)；Laestadius et al. (2024)（期刊名请核对）。
+**社会性情绪**：Williams (2007)；Cacioppo & Hawkley (2009)；Bowlby (1988)；Reis & Shaver (1988)；Algoe (2012)；Gable & Reis (2010)；Tangney, Stuewig & Mashek (2007)；Walther (1996)；Laestadius et al. (2024), *Too human and not human enough*, *New Media & Society* 26(10), 5923–5941（Replika 用户的情感依赖与心理健康伤害）。
