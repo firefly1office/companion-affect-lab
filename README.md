@@ -1,6 +1,6 @@
 # companion-affect-lab
 
-**English summary.** Two weeks of preregistered experiments on one long-running AI companion: an LLM wrapped by a host program that does memory retrieval, prompt assembly and proactive "should I reach out now?" ticks. The question: *does the companion's internal state (mood coordinates, social hunger, arousal…) change what it recalls, what it says, and when it reaches out?* Honest answer so far: **state → retrieval → the model reads back what it was shown is established; state → generation is still empty.** Several claims we once counted as evidence collapsed under independent re-analysis. For example, a "causal effect on generation" turned out to be fixed by the host's ranking in 140/160 items; on the 20 items where the model actually had a choice, it was 11/20, a coin flip. Other collapses came from a pairwise judge that mostly compared reply length, and from a persona card that forbade the very behaviour under test. This repo shares the [evidence ledger](docs/evidence-ledger.md), the [methods and the mistakes](docs/methods.md), [literature notes](docs/literature-notes.md), and two small zero-dependency tools: an [echo/template detector](tools/echo-detector/) and a [shadow-arm simulator with its pass/fail gates](tools/shadow-arms/). All data in this repo is synthetic.
+**English summary.** Two weeks of preregistered experiments on one long-running AI companion: an LLM wrapped by a host program that does memory retrieval, prompt assembly and proactive "should I reach out now?" ticks. The question: *does the companion's internal state (mood coordinates, social hunger, arousal…) change what it recalls, what it says, and when it reaches out?* Honest answer so far: **state → retrieval → the model reads back what it was shown is established. State → generation (round 14): mood words written into the prompt showed no detectable effect on everyday tone (formally inconclusive); the host's explicit behaviour lines derived from mood did change reply length, and the model reports the written mood when asked directly (exploratory).** Several claims we once counted as evidence collapsed under independent re-analysis. For example, a "causal effect on generation" turned out to be fixed by the host's ranking in 140/160 items; on the 20 items where the model actually had a choice, it was 11/20, a coin flip. Other collapses came from a pairwise judge that mostly compared reply length, and from a persona card that forbade the very behaviour under test. This repo shares the [evidence ledger](docs/evidence-ledger.md), the [methods and the mistakes](docs/methods.md), [literature notes](docs/literature-notes.md), and two small zero-dependency tools: an [echo/template detector](tools/echo-detector/) and a [shadow-arm simulator with its pass/fail gates](tools/shadow-arms/). All data in this repo is synthetic.
 
 ---
 
@@ -16,7 +16,7 @@
 
 ## 一句话答案
 
-> **状态 → 检索 → 模型照着念：成立。状态 → 生成：仍然是空的。状态 → 主动找人的时机：正在用影子臂记录，还没有可以下的结论。**
+> **状态 → 检索 → 模型照着念：成立。状态 → 生成：心情词本身对日常语气没测到作用（无结论）；宿主由心情派生的显式指令会改变说话长短，被直接问心情时会照着说（探索性，见[第 14 轮](docs/round-14-state-to-generation.md)）。状态 → 主动找人的时机：正在用影子臂记录，还没有可以下的结论。**
 
 更具体地说：
 
@@ -35,6 +35,7 @@
 | 路径 | 内容 |
 |---|---|
 | [docs/evidence-ledger.md](docs/evidence-ledger.md) | 证据总账：站得住的、塌了的、还没数的，附数字和塌法 |
+| [docs/round-14-state-to-generation.md](docs/round-14-state-to-generation.md) | 第 14 轮：写进提示的心情会不会改变它说什么（预注册、冻结、双评委；Q2 无结论，Q3 不通过，附探索性描述和这一轮自己犯的错） |
 | [docs/methods.md](docs/methods.md) | 预注册、密封盲测集、独立来源复核、影子臂与离线重建；"判据先拿真实状态试"的教训 |
 | [docs/literature-notes.md](docs/literature-notes.md) | 文献笔记摘要（评价理论、建构论、动力学、测量、AI 情感计算、意识争议、社会性情绪） |
 | [tools/echo-detector/](tools/echo-detector/) | 传声筒/模板检测器：系统提醒打开后，回复是否趋同于模板、是否照抄提醒原文 |
