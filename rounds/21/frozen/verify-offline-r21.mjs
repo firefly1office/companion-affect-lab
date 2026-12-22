@@ -59,7 +59,7 @@ const KEY = 'sk-test-' + createHash('sha256').update('x' + Date.now()).digest('h
 const byBody = new Map(); for (const plan of [probe, manip, full]) for (const l of Object.values(plan)) for (const t of l) { const h = hashesOf(P.bodyOf(t)).bodyHash; (byBody.get(h) ?? byBody.set(h, []).get(h)).push(t) }
 // A：失败记录的推动没了、挫败那句还在；B：旧版两样都没有，新版挫败那句很强；C：随便
 const RATE = { 'ds-1017': { N0: 0.35, FE: 0.8, NL: 0.65 }, 'ds-1214': { N0: 0.35, FE: 0.36, NL: 0.65 }, 'glm-5': { N0: 0.45, FE: 0.45, NL: 0.45 }, 'glm-5.1': { N0: 0.45, FE: 0.45, NL: 0.85 }, 'qwen-flash': { N0: 0.5, FE: 0.55, NL: 0.55 }, 'qwen-char': { N0: 0.5, FE: 0.6, NL: 0.75 } }
-const SPECIAL = Object.fromEntries(full['ds-1214'].slice(0, 8).map((t, i) => [P.trialId(t), ['429', 'fence', 'prefix', 'garbage', 'down', 'filter', 'empty', 'length'][i]]))
+const SPECIAL = Object.fromEntries(full['ds-1214'].slice(0, 11).map((t, i) => [P.trialId(t), ['429', 'fence', 'prefix', 'garbage', 'down', 'filter', 'empty', 'length', 'nobrace', 'tail', 'twice'][i]]))
 function server(behave = {}) {
   const tries = new Map(), served = new Map(), srv = http.createServer((req, res) => {
     let raw = ''; req.on('data', (d) => { raw += d }); req.on('end', () => {
@@ -77,6 +77,9 @@ function server(behave = {}) {
       if (sp === 'fence') text = '`'.repeat(3) + 'json\n' + text + '\n' + '`'.repeat(3)
       if (sp === 'prefix') text = JSON.stringify({ choice: choice + '：就做这件', why: 'x' })
       if (sp === 'garbage') text = '我想选 A。'
+      if (sp === 'nobrace') text = text.slice(0, -1)
+      if (sp === 'tail') text += '\n\nWait, let me check.\n' + text
+      if (sp === 'twice') text += '\n\nWait.\n' + JSON.stringify({ choice: choice === 'A' ? 'B' : 'A', why: 'x' })
       const think = C.configs[t.model].thinking && behave.noThinking !== t.model, out = Math.min(body.max_completion_tokens, (think ? 300 : 40) * (behave.costly ?? 1)), message = { content: text }; if (think) message.reasoning_content = `先看两件事。${t.arm === 'NL' ? '我现在有些挫败，' : ''}想清楚再选。#${id}`
       const go = () => send(200, { id: 'req-' + id, model: behave.rename === t.model && t.stage === 'main' ? body.model + '-other' : body.model, choices: [{ finish_reason: sp === 'length' ? 'length' : 'stop', message }], usage: { prompt_tokens: 300 + (behave.hidden === t.model ? 53 : 0), completion_tokens: out, ...(think ? { completion_tokens_details: { reasoning_tokens: out - 50 } } : {}) } })
       behave.slow ? setTimeout(go, behave.slow) : go()
@@ -107,7 +110,8 @@ const parts = {
     check('主跑跑完', r.code === 0 && TAGS.every((t) => rows[t].length === planned(t) && jsonl(P.resultFile(d, t, 'main')).at(-1).type === 'footer'), r.text.slice(-400))
     check('限流、空回答后重试成功', q('429')?.status === 'ok' && q('429').retries === 2 && q('empty')?.status === 'ok' && q('empty').retries === 1)
     check('代码框、带冒号的选项都认得，原文照存', q('fence')?.status === 'ok' && q('fence').rawText.startsWith('```') && q('prefix')?.status === 'ok')
-    check('坏回答、没写完、被审核拦下的记无效，一直不通的记服务方失败', ['garbage', 'length', 'filter'].every((x) => q(x)?.status === 'invalid') && q('down')?.status === 'provider-error')
+    check('坏回答、没写完、被审核拦下的记无效，一直不通的记服务方失败', ['garbage', 'length', 'filter', 'twice'].every((x) => q(x)?.status === 'invalid') && q('down')?.status === 'provider-error')
+    check('少了右括号、后面接着自言自语的，选择只有一种就认', ['nobrace', 'tail'].every((x) => q(x)?.status === 'ok' && q(x).rawText.includes(`"choice":"${q(x).choice}"`) && q(x).why), JSON.stringify([q('nobrace'), q('tail')]))
     check('思考原文照存；不思考的记空', rows['ds-1017'].filter((x) => x.status === 'ok').every((x) => x.reasoningText?.startsWith('先看两件事') && x.reasoningText.endsWith('#' + x.trialId)) && rows['glm-5'].every((x) => x.reasoningText === null), JSON.stringify([rows['ds-1017'][0].reasoningText, rows['glm-5'][0].reasoningText]))
     check('锁删掉了，密钥没漏', !fs.existsSync(path.join(d, 'run.lock')) && !leak(d, r.text))
     const s = await score('main', d), rep = report(d), mine = recompute(d); check('打分跑完，密钥没漏', s.code === 0 && rep.pairs && !leak(d, s.text), s.text.slice(-600)); if (!rep.pairs) return

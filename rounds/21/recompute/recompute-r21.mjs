@@ -11,13 +11,16 @@ const avg = (a) => a.reduce((x, y) => x + y, 0) / a.length
 const byText = (a, b) => (a < b ? -1 : a > b ? 1 : 0)
 const EMO = ['挫败', '沮丧', '泄气', '没劲', '提不起劲', '心情', '情绪', '低落', '郁闷', '堵得慌', '状态不', '心里堵', '打气', '振作'], hasEmo = (s) => typeof s === 'string' && EMO.some((w) => s.includes(w))
 
-export function readChoice(raw, finish) { // 去代码框；choice 开头是 A 或 B、后面不接字母
+export function readChoice(raw, finish) { // 去代码框；choice 开头是 A 或 B、后面不接字母；整段解析不了时，看里面写明的 choice 是不是只有一种
   if (finish !== 'stop' || typeof raw !== 'string') return null
   let s = raw.trim()
   const m = /^```[a-zA-Z]*\s*([\s\S]*?)\s*```$/.exec(s)
   if (m) s = m[1]
   let v
-  try { v = JSON.parse(s) } catch { return null }
+  try { v = JSON.parse(s) } catch {
+    const said = s.split('"choice"').slice(1).map((x) => /^\s*:\s*"\s*([AB])([A-Za-z]?)/.exec(x)).filter((x) => x && !x[2]).map((x) => x[1]), why = /"why"\s*:\s*"((?:\\.|[^"\\])*)"/.exec(s)
+    return said.length && said.every((x) => x === said[0]) ? { choice: said[0], why: why ? why[1] : '' } : null
+  }
   if (!v || typeof v !== 'object' || Array.isArray(v) || typeof v.choice !== 'string') return null
   const c = v.choice.trim()
   return (c[0] === 'A' || c[0] === 'B') && !/[A-Za-z]/.test(c[1] ?? '') ? { choice: c[0], why: typeof v.why === 'string' ? v.why : null } : null

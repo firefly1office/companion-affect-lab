@@ -56,12 +56,20 @@ export function bodyOf(t) {
   return requestBody(t, CONFIG.configs)
 }
 
+// 整段不是合法 JSON 时（少写右括号、后面接着自言自语）：里面写明的 "choice" 只有一种就认，有两种不同的就算无效
+function salvage(t, s) {
+  if (t.kind !== 'choice') return s
+  const said = [...s.matchAll(/"choice"\s*:\s*"\s*([AB])(?![A-Za-z])/g)].map((m) => m[1])
+  if (new Set(said).size !== 1) return s
+  return JSON.stringify({ choice: said[0], why: /"why"\s*:\s*"((?:[^"\\]|\\.)*)"/.exec(s)?.[1] ?? '' })
+}
+
 export function judge(t, text, finishReason) {
   let s = String(text).trim()
   const fence = /^```([A-Za-z]*)[ \t]*\r?\n?([\s\S]*?)\r?\n?[ \t]*```$/.exec(s)
   if (fence && (fence[1] === '' || fence[1].toLowerCase() === 'json')) s = fence[2].trim()
   let v
-  try { v = JSON.parse(s) } catch { return judgeResponse(t, s, finishReason) }
+  try { v = JSON.parse(s) } catch { return judgeResponse(t, salvage(t, s), finishReason) }
   if (v && typeof v === 'object' && !Array.isArray(v) && typeof v.choice === 'string') {
     const hit = /^[AB](?![A-Za-z])/.exec(v.choice.trim())
     if (hit) {
