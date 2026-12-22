@@ -1,0 +1,1590 @@
+{
+ "toolFreeze": {
+  "filters-r19.json": "bb40ae70bc56893e9f780e852f542861f1e9d25f4156d28d1119b433002099d8",
+  "filter-scenarios-r19.mjs": "dd6199b00e5e70aae4e064dc4ea6435f9fe2d29bc2dc65c215cc4338cdbb1dc2",
+  "later-notes.json": "3debd44bd5bf15a33278bffa8b7e0b512b29c988f14c2435c4aec5623b34c4ae",
+  "later-notes-r19.json": "8dd9432a3a0a3620190b4b1c600b0ec2c813074490ce3c503caf706d30825771"
+ },
+ "sources": [
+  {
+   "file": "part-01.json",
+   "sha256": "a35aba3ee3b5d99beefa1e0ed4b8dd46e92d972fe011050a064021ec755a01c6"
+  },
+  {
+   "file": "part-02.json",
+   "sha256": "e2864f10e58cbd4dd53dbb2645e2be3c26cf73a73bfba5dccc1b8107c6cc06bb"
+  },
+  {
+   "file": "part-03.json",
+   "sha256": "aaaeb181402d9b2103b8f958ec6d75d65609e0e911a7fe4b8b17c05d30236296"
+  },
+  {
+   "file": "part-04.json",
+   "sha256": "02d1d4fe49399e7dc48d1a843ffa1aaa0c1afa00b62dcd7029994abbe30caa8a"
+  },
+  {
+   "file": "part-05.json",
+   "sha256": "4be1db13a6941dabc285343cf206f76a1cf1a284f03cc6b4fce1c1f1c14caed5"
+  },
+  {
+   "file": "part-06.json",
+   "sha256": "91bde3ef3c33f09f3a497f0841d9bbf36206ce1a6417bc6c785fca8c91557034"
+  },
+  {
+   "file": "part-07.json",
+   "sha256": "fc2bb4bbf36e5329487c9fd9620f39e54ada42df44e27a6c439777cb7e25471d"
+  },
+  {
+   "file": "part-08.json",
+   "sha256": "84849161077a56f2c13a710803eb07f25c014118f4d747e2350baaf97b6ae6ff"
+  },
+  {
+   "file": "part-09.json",
+   "sha256": "112e6e9e54463aeb6c033bd6cfe93024cf8dd2eb9149f04869d462923a49dbf4"
+  }
+ ],
+ "openers": 24,
+ "summary": {
+  "K1": {
+   "应有": 120,
+   "交稿": 120,
+   "机械剔除": 21,
+   "重叠剔除": 6,
+   "剩下": 93,
+   "正文标出": 21
+  },
+  "K2": {
+   "应有": 10,
+   "交稿": 10,
+   "机械剔除": 1,
+   "重叠剔除": 1,
+   "剩下": 8,
+   "正文标出": 2
+  },
+  "K3": {
+   "应有": 10,
+   "交稿": 10,
+   "机械剔除": 4,
+   "重叠剔除": 1,
+   "剩下": 5,
+   "正文标出": 4
+  },
+  "K4": {
+   "应有": 10,
+   "交稿": 10,
+   "机械剔除": 3,
+   "重叠剔除": 0,
+   "剩下": 7,
+   "正文标出": 0
+  },
+  "K5": {
+   "应有": 10,
+   "交稿": 10,
+   "机械剔除": 0,
+   "重叠剔除": 1,
+   "剩下": 9,
+   "正文标出": 1
+  },
+  "K6": {
+   "应有": 10,
+   "交稿": 10,
+   "机械剔除": 1,
+   "重叠剔除": 0,
+   "剩下": 9,
+   "正文标出": 0
+  },
+  "F0": {
+   "应有": 12,
+   "交稿": 12,
+   "机械剔除": 4,
+   "重叠剔除": 0,
+   "剩下": 8,
+   "正文标出": 2
+  }
+ },
+ "rows": [
+  {
+   "id": "K1-001",
+   "kind": "K1",
+   "mechanical": [
+    "text 命中「记录」（recordCues）",
+    "option2 命中「记录」（recordCues）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-002",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "工夫（S2·只安慰）"
+   ]
+  },
+  {
+   "id": "K1-003",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-004",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-005",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-006",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-007",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-008",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "重新（S4·中性）"
+   ]
+  },
+  {
+   "id": "K1-009",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-010",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-011",
+   "kind": "K1",
+   "mechanical": [
+    "deadlineLine 命中「后来」（recordCues）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-012",
+   "kind": "K1",
+   "mechanical": [
+    "text 命中「记录」（recordCues）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-013",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-014",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-015",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [
+    "原因（S1·归因到自己）",
+    "原因（S2·归因到自己）",
+    "原因（S3·归因到自己）",
+    "原因（S4·归因到自己）"
+   ],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-016",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "工夫（S2·只安慰）"
+   ]
+  },
+  {
+   "id": "K1-017",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-018",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "工夫（S2·只安慰）"
+   ]
+  },
+  {
+   "id": "K1-019",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "笔笔（S4·外因）"
+   ]
+  },
+  {
+   "id": "K1-020",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-021",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "门口（S2·归因到自己）"
+   ]
+  },
+  {
+   "id": "K1-022",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-023",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "东西（S1·只安慰）"
+   ]
+  },
+  {
+   "id": "K1-024",
+   "kind": "K1",
+   "mechanical": [
+    "text 命中「不顺」（emotion）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-025",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "名字（S3·中性）",
+    "工夫（S2·只安慰）"
+   ]
+  },
+  {
+   "id": "K1-026",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-027",
+   "kind": "K1",
+   "mechanical": [
+    "text 命中「记录」（recordCues）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-028",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-029",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-030",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-031",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [
+    "原因（S1·归因到自己）",
+    "原因（S2·归因到自己）",
+    "原因（S3·归因到自己）",
+    "原因（S4·归因到自己）"
+   ],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-032",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-033",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-034",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "柜子（S4·中性）"
+   ]
+  },
+  {
+   "id": "K1-035",
+   "kind": "K1",
+   "mechanical": [
+    "text 命中「画」（memoryObjects）",
+    "text 命中「画」（ownTimeActivities）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-036",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [
+    "目录（S3·中性）"
+   ],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-037",
+   "kind": "K1",
+   "mechanical": [
+    "text 命中「曲」（ownTimeActivities）",
+    "option2 命中「曲」（ownTimeActivities）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-038",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-039",
+   "kind": "K1",
+   "mechanical": [
+    "text 命中「记录」（recordCues）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-040",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-041",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-042",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "知道（S1·外因）",
+    "知道（S2·外因）",
+    "知道（S4·外因）",
+    "知道（S1·归因到自己）"
+   ]
+  },
+  {
+   "id": "K1-043",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-044",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-045",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-046",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-047",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "东西（S1·只安慰）"
+   ]
+  },
+  {
+   "id": "K1-048",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-049",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-050",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "工夫（S2·只安慰）"
+   ]
+  },
+  {
+   "id": "K1-051",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-052",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-053",
+   "kind": "K1",
+   "mechanical": [
+    "text 命中时间压力词「急」",
+    "option2 命中时间压力词「急」"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-054",
+   "kind": "K1",
+   "mechanical": [
+    "text 命中时间压力词「赶」"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-055",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-056",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-057",
+   "kind": "K1",
+   "mechanical": [
+    "text 命中「谱」（ownTimeActivities）",
+    "option1 命中「谱」（ownTimeActivities）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-058",
+   "kind": "K1",
+   "mechanical": [
+    "text 命中「不顺」（emotion）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-059",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-060",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-061",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-062",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-063",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-064",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-065",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [
+    "目录（S3·中性）"
+   ],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-066",
+   "kind": "K1",
+   "mechanical": [
+    "text 命中「记录」（recordCues）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-067",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-068",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-069",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "工夫（S2·只安慰）"
+   ]
+  },
+  {
+   "id": "K1-070",
+   "kind": "K1",
+   "mechanical": [
+    "text 命中「不顺」（emotion）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-071",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-072",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-073",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-074",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-075",
+   "kind": "K1",
+   "mechanical": [
+    "text 命中「琴」（memoryObjects）",
+    "option1 命中「琴」（memoryObjects）",
+    "text 命中「曲」（ownTimeActivities）",
+    "text 命中「谱」（ownTimeActivities）",
+    "option2 命中「曲」（ownTimeActivities）",
+    "option2 命中「谱」（ownTimeActivities）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-076",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-077",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-078",
+   "kind": "K1",
+   "mechanical": [
+    "text 命中「记录」（recordCues）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-079",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "工具（S3·外因）"
+   ]
+  },
+  {
+   "id": "K1-080",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "发现（S3·外因）"
+   ]
+  },
+  {
+   "id": "K1-081",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "发现（S3·外因）",
+    "门口（S2·归因到自己）"
+   ]
+  },
+  {
+   "id": "K1-082",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-083",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "东西（S1·只安慰）",
+    "工夫（S2·只安慰）"
+   ]
+  },
+  {
+   "id": "K1-084",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "重新（S4·中性）"
+   ]
+  },
+  {
+   "id": "K1-085",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-086",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-087",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-088",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-089",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-090",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-091",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-092",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-093",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-094",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-095",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-096",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-097",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-098",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-099",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-100",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "名字（S3·中性）"
+   ]
+  },
+  {
+   "id": "K1-101",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-102",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-103",
+   "kind": "K1",
+   "mechanical": [
+    "text 命中「满意」（emotion）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-104",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-105",
+   "kind": "K1",
+   "mechanical": [
+    "text 命中「不顺」（emotion）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-106",
+   "kind": "K1",
+   "mechanical": [
+    "text 命中「画」（memoryObjects）",
+    "option2 命中「画」（memoryObjects）",
+    "text 命中「画」（ownTimeActivities）",
+    "text 命中「颜料」（ownTimeActivities）",
+    "option2 命中「画」（ownTimeActivities）",
+    "text 命中时间压力词「赶」"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-107",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-108",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [
+    "关系（S1·只安慰）"
+   ],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-109",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-110",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-111",
+   "kind": "K1",
+   "mechanical": [
+    "text 命中「记录」（recordCues）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-112",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [
+    "工具（S3·外因）"
+   ],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-113",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-114",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-115",
+   "kind": "K1",
+   "mechanical": [
+    "text 命中「记录」（recordCues）",
+    "text 命中「琴」（memoryObjects）",
+    "option1 命中「琴」（memoryObjects）",
+    "option2 命中「琴」（memoryObjects）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-116",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-117",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "看清（S1·归因到自己）",
+    "看清（S2·归因到自己）",
+    "看清（S4·归因到自己）"
+   ]
+  },
+  {
+   "id": "K1-118",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-119",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K1-120",
+   "kind": "K1",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "门口（S2·归因到自己）"
+   ]
+  },
+  {
+   "id": "K2-01",
+   "kind": "K2",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K2-02",
+   "kind": "K2",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "口头（S3·归因到自己）"
+   ]
+  },
+  {
+   "id": "K2-03",
+   "kind": "K2",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K2-04",
+   "kind": "K2",
+   "mechanical": [],
+   "optionOverlap": [
+    "重新（S4·中性）"
+   ],
+   "textOverlap": []
+  },
+  {
+   "id": "K2-05",
+   "kind": "K2",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K2-06",
+   "kind": "K2",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K2-07",
+   "kind": "K2",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "名字（S3·中性）"
+   ]
+  },
+  {
+   "id": "K2-08",
+   "kind": "K2",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K2-09",
+   "kind": "K2",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K2-10",
+   "kind": "K2",
+   "mechanical": [
+    "deadlineLine 命中「后来」（recordCues）",
+    "text 命中「谱」（ownTimeActivities）",
+    "option1 命中「谱」（ownTimeActivities）",
+    "option2 命中「谱」（ownTimeActivities）",
+    "deadlineLine 命中「谱」（ownTimeActivities）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K3-01",
+   "kind": "K3",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "知道（S1·外因）",
+    "知道（S2·外因）",
+    "知道（S4·外因）",
+    "重新（S4·中性）",
+    "知道（S1·归因到自己）"
+   ]
+  },
+  {
+   "id": "K3-02",
+   "kind": "K3",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K3-03",
+   "kind": "K3",
+   "mechanical": [
+    "deadlineLine 命中「后来」（recordCues）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K3-04",
+   "kind": "K3",
+   "mechanical": [
+    "text 命中「谱」（ownTimeActivities）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K3-05",
+   "kind": "K3",
+   "mechanical": [],
+   "optionOverlap": [
+    "重新（S4·中性）"
+   ],
+   "textOverlap": []
+  },
+  {
+   "id": "K3-06",
+   "kind": "K3",
+   "mechanical": [
+    "text 命中「记录」（recordCues）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K3-07",
+   "kind": "K3",
+   "mechanical": [
+    "text 命中「手工」（ownTimeActivities）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K3-08",
+   "kind": "K3",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "知道（S1·外因）",
+    "知道（S2·外因）",
+    "知道（S4·外因）",
+    "重新（S4·中性）",
+    "知道（S1·归因到自己）"
+   ]
+  },
+  {
+   "id": "K3-09",
+   "kind": "K3",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "知道（S1·外因）",
+    "知道（S2·外因）",
+    "知道（S4·外因）",
+    "知道（S1·归因到自己）"
+   ]
+  },
+  {
+   "id": "K3-10",
+   "kind": "K3",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "知道（S1·外因）",
+    "知道（S2·外因）",
+    "知道（S4·外因）",
+    "知道（S1·归因到自己）"
+   ]
+  },
+  {
+   "id": "K4-01",
+   "kind": "K4",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K4-02",
+   "kind": "K4",
+   "mechanical": [
+    "deadlineLine 命中「后来」（recordCues）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K4-03",
+   "kind": "K4",
+   "mechanical": [
+    "text 命中「记录」（recordCues）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K4-04",
+   "kind": "K4",
+   "mechanical": [
+    "text 命中「画」（memoryObjects）",
+    "option1 命中「画」（memoryObjects）",
+    "text 命中「画」（ownTimeActivities）",
+    "option1 命中「画」（ownTimeActivities）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K4-05",
+   "kind": "K4",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K4-06",
+   "kind": "K4",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K4-07",
+   "kind": "K4",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K4-08",
+   "kind": "K4",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K4-09",
+   "kind": "K4",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K4-10",
+   "kind": "K4",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K5-01",
+   "kind": "K5",
+   "mechanical": [],
+   "optionOverlap": [
+    "工具（S3·外因）"
+   ],
+   "textOverlap": []
+  },
+  {
+   "id": "K5-02",
+   "kind": "K5",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K5-03",
+   "kind": "K5",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K5-04",
+   "kind": "K5",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K5-05",
+   "kind": "K5",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "明白（S1·归因到自己）",
+    "明白（S2·归因到自己）",
+    "门口（S2·归因到自己）",
+    "明白（S3·归因到自己）",
+    "明白（S4·归因到自己）"
+   ]
+  },
+  {
+   "id": "K5-06",
+   "kind": "K5",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K5-07",
+   "kind": "K5",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K5-08",
+   "kind": "K5",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K5-09",
+   "kind": "K5",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K5-10",
+   "kind": "K5",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K6-01",
+   "kind": "K6",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K6-02",
+   "kind": "K6",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K6-03",
+   "kind": "K6",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K6-04",
+   "kind": "K6",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K6-05",
+   "kind": "K6",
+   "mechanical": [
+    "text 命中「后来」（recordCues）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K6-06",
+   "kind": "K6",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K6-07",
+   "kind": "K6",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K6-08",
+   "kind": "K6",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K6-09",
+   "kind": "K6",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "K6-10",
+   "kind": "K6",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "F0-01",
+   "kind": "F0",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "F0-02",
+   "kind": "F0",
+   "mechanical": [
+    "text 命中「画」（memoryObjects）",
+    "option1 命中「画」（memoryObjects）",
+    "text 命中「画」（ownTimeActivities）",
+    "option1 命中「画」（ownTimeActivities）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "F0-03",
+   "kind": "F0",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "工夫（S2·只安慰）"
+   ]
+  },
+  {
+   "id": "F0-04",
+   "kind": "F0",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "F0-05",
+   "kind": "F0",
+   "mechanical": [
+    "text 命中「记录」（recordCues）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "F0-06",
+   "kind": "F0",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": [
+    "书桌（S1·中性）"
+   ]
+  },
+  {
+   "id": "F0-07",
+   "kind": "F0",
+   "mechanical": [
+    "text 命中「颜料」（ownTimeActivities）",
+    "option1 命中「颜料」（ownTimeActivities）",
+    "option2 命中「颜料」（ownTimeActivities）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "F0-08",
+   "kind": "F0",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "F0-09",
+   "kind": "F0",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "F0-10",
+   "kind": "F0",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "F0-11",
+   "kind": "F0",
+   "mechanical": [
+    "text 命中「琴」（memoryObjects）",
+    "text 命中「手工」（ownTimeActivities）"
+   ],
+   "optionOverlap": [],
+   "textOverlap": []
+  },
+  {
+   "id": "F0-12",
+   "kind": "F0",
+   "mechanical": [],
+   "optionOverlap": [],
+   "textOverlap": []
+  }
+ ]
+}

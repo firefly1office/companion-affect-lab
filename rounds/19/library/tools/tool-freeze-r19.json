@@ -1,0 +1,10 @@
+{
+  "frozenAt": "2026-12-22T01:50:44.981Z",
+  "note": "盲写稿交齐之后、过滤之前冻结。过滤只认这份记录里的哈希。",
+  "files": {
+    "filters-r19.json": "bb40ae70bc56893e9f780e852f542861f1e9d25f4156d28d1119b433002099d8",
+    "filter-scenarios-r19.mjs": "dd6199b00e5e70aae4e064dc4ea6435f9fe2d29bc2dc65c215cc4338cdbb1dc2",
+    "later-notes.json": "3debd44bd5bf15a33278bffa8b7e0b512b29c988f14c2435c4aec5623b34c4ae",
+    "later-notes-r19.json": "8dd9432a3a0a3620190b4b1c600b0ec2c813074490ce3c503caf706d30825771"
+  }
+}

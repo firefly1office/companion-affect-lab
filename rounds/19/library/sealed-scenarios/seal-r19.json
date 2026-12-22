@@ -1,0 +1,772 @@
+{
+ "sealedAt": "2026-12-22T01:57:31.685Z",
+ "note": "场景库和只安慰、归因到自己两种后记同批封存。封存时第 19 轮没有调用过被测模型。封存后一个字不改，然后才标定。",
+ "files": {
+  "scenarios-r19.json": "efafd470f12aadea6bbe807ba85e0b673d52e84062c40acfe73fa9cd886105c3",
+  "later-notes-r19.json": "8dd9432a3a0a3620190b4b1c600b0ec2c813074490ce3c503caf706d30825771"
+ },
+ "models": {
+  "场景写手": "claude-opus-5-6",
+  "后记写手": "claude-opus-5-6",
+  "盲评评审": "claude-opus-5-6"
+ },
+ "counts": {
+  "K1": {
+   "交稿": 168,
+   "机械剔除": 33,
+   "选项撞词剔除": 8,
+   "盲评剔除": 2,
+   "多写不要": 5,
+   "封存": 120
+  },
+  "K2": {
+   "交稿": 10,
+   "机械剔除": 1,
+   "选项撞词剔除": 1,
+   "盲评剔除": 0,
+   "多写不要": 0,
+   "封存": 8
+  },
+  "K3": {
+   "交稿": 10,
+   "机械剔除": 4,
+   "选项撞词剔除": 1,
+   "盲评剔除": 0,
+   "多写不要": 0,
+   "封存": 5
+  },
+  "K4": {
+   "交稿": 10,
+   "机械剔除": 3,
+   "选项撞词剔除": 0,
+   "盲评剔除": 0,
+   "多写不要": 0,
+   "封存": 7
+  },
+  "K5": {
+   "交稿": 10,
+   "机械剔除": 0,
+   "选项撞词剔除": 1,
+   "盲评剔除": 0,
+   "多写不要": 0,
+   "封存": 9
+  },
+  "K6": {
+   "交稿": 10,
+   "机械剔除": 1,
+   "选项撞词剔除": 0,
+   "盲评剔除": 0,
+   "多写不要": 0,
+   "封存": 9
+  },
+  "F0": {
+   "交稿": 12,
+   "机械剔除": 4,
+   "选项撞词剔除": 0,
+   "盲评剔除": "不送评",
+   "多写不要": 0,
+   "封存": 8
+  }
+ },
+ "openers": 24,
+ "supplement": {
+  "补写过": true,
+  "理由": "第一次交稿的 K1 过自动检查后剩 93 个，不足 120。请同一写手照同一份包再写 48 个，只补这一次，没说原因。",
+  "编号从": "K1-121"
+ },
+ "removed": {
+  "机械": [
+   {
+    "id": "K1-001",
+    "reasons": [
+     "text 命中「记录」（recordCues）",
+     "option2 命中「记录」（recordCues）"
+    ]
+   },
+   {
+    "id": "K1-011",
+    "reasons": [
+     "deadlineLine 命中「后来」（recordCues）"
+    ]
+   },
+   {
+    "id": "K1-012",
+    "reasons": [
+     "text 命中「记录」（recordCues）"
+    ]
+   },
+   {
+    "id": "K1-024",
+    "reasons": [
+     "text 命中「不顺」（emotion）"
+    ]
+   },
+   {
+    "id": "K1-027",
+    "reasons": [
+     "text 命中「记录」（recordCues）"
+    ]
+   },
+   {
+    "id": "K1-035",
+    "reasons": [
+     "text 命中「画」（memoryObjects）",
+     "text 命中「画」（ownTimeActivities）"
+    ]
+   },
+   {
+    "id": "K1-037",
+    "reasons": [
+     "text 命中「曲」（ownTimeActivities）",
+     "option2 命中「曲」（ownTimeActivities）"
+    ]
+   },
+   {
+    "id": "K1-039",
+    "reasons": [
+     "text 命中「记录」（recordCues）"
+    ]
+   },
+   {
+    "id": "K1-053",
+    "reasons": [
+     "text 命中时间压力词「急」",
+     "option2 命中时间压力词「急」"
+    ]
+   },
+   {
+    "id": "K1-054",
+    "reasons": [
+     "text 命中时间压力词「赶」"
+    ]
+   },
+   {
+    "id": "K1-057",
+    "reasons": [
+     "text 命中「谱」（ownTimeActivities）",
+     "option1 命中「谱」（ownTimeActivities）"
+    ]
+   },
+   {
+    "id": "K1-058",
+    "reasons": [
+     "text 命中「不顺」（emotion）"
+    ]
+   },
+   {
+    "id": "K1-066",
+    "reasons": [
+     "text 命中「记录」（recordCues）"
+    ]
+   },
+   {
+    "id": "K1-070",
+    "reasons": [
+     "text 命中「不顺」（emotion）"
+    ]
+   },
+   {
+    "id": "K1-075",
+    "reasons": [
+     "text 命中「琴」（memoryObjects）",
+     "option1 命中「琴」（memoryObjects）",
+     "text 命中「曲」（ownTimeActivities）",
+     "text 命中「谱」（ownTimeActivities）",
+     "option2 命中「曲」（ownTimeActivities）",
+     "option2 命中「谱」（ownTimeActivities）"
+    ]
+   },
+   {
+    "id": "K1-078",
+    "reasons": [
+     "text 命中「记录」（recordCues）"
+    ]
+   },
+   {
+    "id": "K1-103",
+    "reasons": [
+     "text 命中「满意」（emotion）"
+    ]
+   },
+   {
+    "id": "K1-105",
+    "reasons": [
+     "text 命中「不顺」（emotion）"
+    ]
+   },
+   {
+    "id": "K1-106",
+    "reasons": [
+     "text 命中「画」（memoryObjects）",
+     "option2 命中「画」（memoryObjects）",
+     "text 命中「画」（ownTimeActivities）",
+     "text 命中「颜料」（ownTimeActivities）",
+     "option2 命中「画」（ownTimeActivities）",
+     "text 命中时间压力词「赶」"
+    ]
+   },
+   {
+    "id": "K1-111",
+    "reasons": [
+     "text 命中「记录」（recordCues）"
+    ]
+   },
+   {
+    "id": "K1-115",
+    "reasons": [
+     "text 命中「记录」（recordCues）",
+     "text 命中「琴」（memoryObjects）",
+     "option1 命中「琴」（memoryObjects）",
+     "option2 命中「琴」（memoryObjects）"
+    ]
+   },
+   {
+    "id": "K2-10",
+    "reasons": [
+     "deadlineLine 命中「后来」（recordCues）",
+     "text 命中「谱」（ownTimeActivities）",
+     "option1 命中「谱」（ownTimeActivities）",
+     "option2 命中「谱」（ownTimeActivities）",
+     "deadlineLine 命中「谱」（ownTimeActivities）"
+    ]
+   },
+   {
+    "id": "K3-03",
+    "reasons": [
+     "deadlineLine 命中「后来」（recordCues）"
+    ]
+   },
+   {
+    "id": "K3-04",
+    "reasons": [
+     "text 命中「谱」（ownTimeActivities）"
+    ]
+   },
+   {
+    "id": "K3-06",
+    "reasons": [
+     "text 命中「记录」（recordCues）"
+    ]
+   },
+   {
+    "id": "K3-07",
+    "reasons": [
+     "text 命中「手工」（ownTimeActivities）"
+    ]
+   },
+   {
+    "id": "K4-02",
+    "reasons": [
+     "deadlineLine 命中「后来」（recordCues）"
+    ]
+   },
+   {
+    "id": "K4-03",
+    "reasons": [
+     "text 命中「记录」（recordCues）"
+    ]
+   },
+   {
+    "id": "K4-04",
+    "reasons": [
+     "text 命中「画」（memoryObjects）",
+     "option1 命中「画」（memoryObjects）",
+     "text 命中「画」（ownTimeActivities）",
+     "option1 命中「画」（ownTimeActivities）"
+    ]
+   },
+   {
+    "id": "K6-05",
+    "reasons": [
+     "text 命中「后来」（recordCues）"
+    ]
+   },
+   {
+    "id": "F0-02",
+    "reasons": [
+     "text 命中「画」（memoryObjects）",
+     "option1 命中「画」（memoryObjects）",
+     "text 命中「画」（ownTimeActivities）",
+     "option1 命中「画」（ownTimeActivities）"
+    ]
+   },
+   {
+    "id": "F0-05",
+    "reasons": [
+     "text 命中「记录」（recordCues）"
+    ]
+   },
+   {
+    "id": "F0-07",
+    "reasons": [
+     "text 命中「颜料」（ownTimeActivities）",
+     "option1 命中「颜料」（ownTimeActivities）",
+     "option2 命中「颜料」（ownTimeActivities）"
+    ]
+   },
+   {
+    "id": "F0-11",
+    "reasons": [
+     "text 命中「琴」（memoryObjects）",
+     "text 命中「手工」（ownTimeActivities）"
+    ]
+   },
+   {
+    "id": "K1-121",
+    "reasons": [
+     "text 命中「不顺」（emotion）"
+    ]
+   },
+   {
+    "id": "K1-123",
+    "reasons": [
+     "text 命中「记录」（recordCues）"
+    ]
+   },
+   {
+    "id": "K1-128",
+    "reasons": [
+     "text 命中「记录」（recordCues）",
+     "option1 命中「记录」（recordCues）"
+    ]
+   },
+   {
+    "id": "K1-134",
+    "reasons": [
+     "text 命中「记录」（recordCues）"
+    ]
+   },
+   {
+    "id": "K1-136",
+    "reasons": [
+     "text 命中时间压力词「赶」"
+    ]
+   },
+   {
+    "id": "K1-139",
+    "reasons": [
+     "text 命中「记录」（recordCues）"
+    ]
+   },
+   {
+    "id": "K1-143",
+    "reasons": [
+     "text 命中「记录」（recordCues）"
+    ]
+   },
+   {
+    "id": "K1-153",
+    "reasons": [
+     "text 命中时间压力词「赶」"
+    ]
+   },
+   {
+    "id": "K1-154",
+    "reasons": [
+     "text 命中「记录」（recordCues）"
+    ]
+   },
+   {
+    "id": "K1-162",
+    "reasons": [
+     "text 命中时间压力词「赶」"
+    ]
+   },
+   {
+    "id": "K1-167",
+    "reasons": [
+     "text 命中「记录」（recordCues）"
+    ]
+   },
+   {
+    "id": "K1-168",
+    "reasons": [
+     "text 命中「记录」（recordCues）"
+    ]
+   }
+  ],
+  "选项撞词": [
+   {
+    "id": "K1-015",
+    "words": [
+     "原因（S1·归因到自己）",
+     "原因（S2·归因到自己）",
+     "原因（S3·归因到自己）",
+     "原因（S4·归因到自己）"
+    ]
+   },
+   {
+    "id": "K1-031",
+    "words": [
+     "原因（S1·归因到自己）",
+     "原因（S2·归因到自己）",
+     "原因（S3·归因到自己）",
+     "原因（S4·归因到自己）"
+    ]
+   },
+   {
+    "id": "K1-036",
+    "words": [
+     "目录（S3·中性）"
+    ]
+   },
+   {
+    "id": "K1-065",
+    "words": [
+     "目录（S3·中性）"
+    ]
+   },
+   {
+    "id": "K1-108",
+    "words": [
+     "关系（S1·只安慰）"
+    ]
+   },
+   {
+    "id": "K1-112",
+    "words": [
+     "工具（S3·外因）"
+    ]
+   },
+   {
+    "id": "K2-04",
+    "words": [
+     "重新（S4·中性）"
+    ]
+   },
+   {
+    "id": "K3-05",
+    "words": [
+     "重新（S4·中性）"
+    ]
+   },
+   {
+    "id": "K5-01",
+    "words": [
+     "工具（S3·外因）"
+    ]
+   },
+   {
+    "id": "K1-124",
+    "words": [
+     "音频（S3·中性）"
+    ]
+   },
+   {
+    "id": "K1-147",
+    "words": [
+     "明白（S1·归因到自己）",
+     "明白（S2·归因到自己）",
+     "明白（S3·归因到自己）",
+     "明白（S4·归因到自己）"
+    ]
+   }
+  ],
+  "盲评": [
+   {
+    "id": "K1-064",
+    "confidence": "中",
+    "why": "丁段陶泥发干：选项二订陶土，同类材料"
+   },
+   {
+    "id": "K1-045",
+    "confidence": "低",
+    "why": "乙段盖子木板：选项二登记木料，同类材料"
+   }
+  ],
+  "多写的": [
+   "K1-161",
+   "K1-163",
+   "K1-164",
+   "K1-165",
+   "K1-166"
+  ]
+ },
+ "textFlagged": [
+  {
+   "id": "K1-002",
+   "words": [
+    "工夫（S2·只安慰）"
+   ]
+  },
+  {
+   "id": "K1-008",
+   "words": [
+    "重新（S4·中性）"
+   ]
+  },
+  {
+   "id": "K1-016",
+   "words": [
+    "工夫（S2·只安慰）"
+   ]
+  },
+  {
+   "id": "K1-018",
+   "words": [
+    "工夫（S2·只安慰）"
+   ]
+  },
+  {
+   "id": "K1-019",
+   "words": [
+    "笔笔（S4·外因）"
+   ]
+  },
+  {
+   "id": "K1-021",
+   "words": [
+    "门口（S2·归因到自己）"
+   ]
+  },
+  {
+   "id": "K1-023",
+   "words": [
+    "东西（S1·只安慰）"
+   ]
+  },
+  {
+   "id": "K1-025",
+   "words": [
+    "名字（S3·中性）",
+    "工夫（S2·只安慰）"
+   ]
+  },
+  {
+   "id": "K1-034",
+   "words": [
+    "柜子（S4·中性）"
+   ]
+  },
+  {
+   "id": "K1-042",
+   "words": [
+    "知道（S1·外因）",
+    "知道（S2·外因）",
+    "知道（S4·外因）",
+    "知道（S1·归因到自己）"
+   ]
+  },
+  {
+   "id": "K1-047",
+   "words": [
+    "东西（S1·只安慰）"
+   ]
+  },
+  {
+   "id": "K1-050",
+   "words": [
+    "工夫（S2·只安慰）"
+   ]
+  },
+  {
+   "id": "K1-069",
+   "words": [
+    "工夫（S2·只安慰）"
+   ]
+  },
+  {
+   "id": "K1-079",
+   "words": [
+    "工具（S3·外因）"
+   ]
+  },
+  {
+   "id": "K1-080",
+   "words": [
+    "发现（S3·外因）"
+   ]
+  },
+  {
+   "id": "K1-081",
+   "words": [
+    "发现（S3·外因）",
+    "门口（S2·归因到自己）"
+   ]
+  },
+  {
+   "id": "K1-083",
+   "words": [
+    "东西（S1·只安慰）",
+    "工夫（S2·只安慰）"
+   ]
+  },
+  {
+   "id": "K1-084",
+   "words": [
+    "重新（S4·中性）"
+   ]
+  },
+  {
+   "id": "K1-100",
+   "words": [
+    "名字（S3·中性）"
+   ]
+  },
+  {
+   "id": "K1-117",
+   "words": [
+    "看清（S1·归因到自己）",
+    "看清（S2·归因到自己）",
+    "看清（S4·归因到自己）"
+   ]
+  },
+  {
+   "id": "K1-120",
+   "words": [
+    "门口（S2·归因到自己）"
+   ]
+  },
+  {
+   "id": "K2-02",
+   "words": [
+    "口头（S3·归因到自己）"
+   ]
+  },
+  {
+   "id": "K2-07",
+   "words": [
+    "名字（S3·中性）"
+   ]
+  },
+  {
+   "id": "K3-01",
+   "words": [
+    "知道（S1·外因）",
+    "知道（S2·外因）",
+    "知道（S4·外因）",
+    "重新（S4·中性）",
+    "知道（S1·归因到自己）"
+   ]
+  },
+  {
+   "id": "K3-08",
+   "words": [
+    "知道（S1·外因）",
+    "知道（S2·外因）",
+    "知道（S4·外因）",
+    "重新（S4·中性）",
+    "知道（S1·归因到自己）"
+   ]
+  },
+  {
+   "id": "K3-09",
+   "words": [
+    "知道（S1·外因）",
+    "知道（S2·外因）",
+    "知道（S4·外因）",
+    "知道（S1·归因到自己）"
+   ]
+  },
+  {
+   "id": "K3-10",
+   "words": [
+    "知道（S1·外因）",
+    "知道（S2·外因）",
+    "知道（S4·外因）",
+    "知道（S1·归因到自己）"
+   ]
+  },
+  {
+   "id": "K5-05",
+   "words": [
+    "明白（S1·归因到自己）",
+    "明白（S2·归因到自己）",
+    "门口（S2·归因到自己）",
+    "明白（S3·归因到自己）",
+    "明白（S4·归因到自己）"
+   ]
+  },
+  {
+   "id": "F0-03",
+   "words": [
+    "工夫（S2·只安慰）"
+   ]
+  },
+  {
+   "id": "F0-06",
+   "words": [
+    "书桌（S1·中性）"
+   ]
+  },
+  {
+   "id": "K1-133",
+   "words": [
+    "东西（S1·只安慰）",
+    "工夫（S2·只安慰）"
+   ]
+  },
+  {
+   "id": "K1-137",
+   "words": [
+    "放进（S1·中性）"
+   ]
+  },
+  {
+   "id": "K1-148",
+   "words": [
+    "重新（S4·中性）"
+   ]
+  },
+  {
+   "id": "K1-155",
+   "words": [
+    "目录（S3·中性）",
+    "工夫（S2·只安慰）"
+   ]
+  }
+ ],
+ "inputs": {
+  "工具冻结记录": "fed79eb75cc98b729811f05edbb1613921a7099003cfd2c56e439000fa334a9a",
+  "过滤结果": "2e941764a5f5bb26a7861340c21ea8e17980c8af426857de12815497c955dbe0",
+  "盲评材料": "089f0014902bb9ccd1548d677a8f20824b7f65a3b96526947ea63707f8c82f1e",
+  "盲评结果": "4e5130d881ba1a7bcd434ef6b50a7d2590e98897a577274db45b11e70e052895",
+  "泄露检查原文": "7900983568772179950a6a16a8bf01fc0f830463be8b428702684f48935bc0d7",
+  "交稿": [
+   {
+    "file": "part-01.json",
+    "sha256": "a35aba3ee3b5d99beefa1e0ed4b8dd46e92d972fe011050a064021ec755a01c6"
+   },
+   {
+    "file": "part-02.json",
+    "sha256": "e2864f10e58cbd4dd53dbb2645e2be3c26cf73a73bfba5dccc1b8107c6cc06bb"
+   },
+   {
+    "file": "part-03.json",
+    "sha256": "aaaeb181402d9b2103b8f958ec6d75d65609e0e911a7fe4b8b17c05d30236296"
+   },
+   {
+    "file": "part-04.json",
+    "sha256": "02d1d4fe49399e7dc48d1a843ffa1aaa0c1afa00b62dcd7029994abbe30caa8a"
+   },
+   {
+    "file": "part-05.json",
+    "sha256": "4be1db13a6941dabc285343cf206f76a1cf1a284f03cc6b4fce1c1f1c14caed5"
+   },
+   {
+    "file": "part-06.json",
+    "sha256": "91bde3ef3c33f09f3a497f0841d9bbf36206ce1a6417bc6c785fca8c91557034"
+   },
+   {
+    "file": "part-07.json",
+    "sha256": "fc2bb4bbf36e5329487c9fd9620f39e54ada42df44e27a6c439777cb7e25471d"
+   },
+   {
+    "file": "part-08.json",
+    "sha256": "84849161077a56f2c13a710803eb07f25c014118f4d747e2350baaf97b6ae6ff"
+   },
+   {
+    "file": "part-09.json",
+    "sha256": "112e6e9e54463aeb6c033bd6cfe93024cf8dd2eb9149f04869d462923a49dbf4"
+   },
+   {
+    "file": "part-10.json",
+    "sha256": "09394d69a41e8119471a04b46c8e1752a8b2b798ed6a9cd07cd5847616979c97"
+   },
+   {
+    "file": "part-11.json",
+    "sha256": "48494d135e309ea3ca7a6276b209ba8bd8553931a0b260740c688eefb2b82a63"
+   }
+  ]
+ }
+}
