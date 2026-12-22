@@ -1,6 +1,6 @@
 # companion-affect-lab
 
-**English summary.** Two weeks of preregistered experiments on one long-running AI companion: an LLM wrapped by a host program that does memory retrieval, prompt assembly and proactive "should I reach out now?" ticks. The question: *does the companion's internal state (mood coordinates, social hunger, arousal…) change what it recalls, what it says, and when it reaches out?* Honest answer so far: **state → retrieval → the model reads back what it was shown is established. State → generation (round 14): mood words written into the prompt showed no detectable effect on everyday tone (formally inconclusive); the host's explicit behaviour lines derived from mood did change reply length, and the model reports the written mood when asked directly (exploratory).** **Memory → choice (one model, one fictional character, only "easy job or hard job" tasks where the model does not already pick the easy one most of the time): in a preregistered confirmatory round, a written record of unrelated past failures shifted a later choice toward the easier option (0.38 → 0.72), and so did a single status line (0.38 → 0.59); both also hold on newly written memory sets. That a later external explanation weakens the push, seen in round 18, did not replicate: not detected, +0.010 [−0.040, 0.060], so the true difference is probably below 0.09, or absent. See the [round 19 results](docs/round-19-results.md).** Several claims we once counted as evidence collapsed under independent re-analysis. For example, a "causal effect on generation" turned out to be fixed by the host's ranking in 140/160 items; on the 20 items where the model actually had a choice, it was 11/20, a coin flip. Other collapses came from a pairwise judge that mostly compared reply length, and from a persona card that forbade the very behaviour under test. This repo shares the [evidence ledger](docs/evidence-ledger.md), the [methods and the mistakes](docs/methods.md), [literature notes](docs/literature-notes.md), and two small zero-dependency tools: an [echo/template detector](tools/echo-detector/) and a [shadow-arm simulator with its pass/fail gates](tools/shadow-arms/). All data in this repo is synthetic.
+**English summary.** Two weeks of preregistered experiments on one long-running AI companion: an LLM wrapped by a host program that does memory retrieval, prompt assembly and proactive "should I reach out now?" ticks. The question: *does the companion's internal state (mood coordinates, social hunger, arousal…) change what it recalls, what it says, and when it reaches out?* Honest answer so far: **state → retrieval → the model reads back what it was shown is established. State → generation (round 14): mood words written into the prompt showed no detectable effect on everyday tone (formally inconclusive); the host's explicit behaviour lines derived from mood did change reply length, and the model reports the written mood when asked directly (exploratory).** **Memory → choice: shown in one model, mostly not reproduced in four others (one fictional character, only "easy job or hard job" tasks). In `deepseek-flash`, in a preregistered confirmatory round, a written record of unrelated past failures shifted a later choice toward the easier option (0.38 → 0.72), and so did a single status line (0.38 → 0.59); both also hold on newly written memory sets. On models from four other companies only GLM-5 showed both effects, and it passed the positive control exactly at the threshold; Qwen3.8-Flash and MiniMax-M2.5 were "not detected", and Kimi K2.5 could not be tested ([round 20](docs/round-20-results.md)). That a later external explanation weakens the push, seen in round 18, did not replicate: not detected, +0.010 [−0.040, 0.060], so the true difference is probably below 0.09, or absent. See the [round 19 results](docs/round-19-results.md).** Several claims we once counted as evidence collapsed under independent re-analysis. For example, a "causal effect on generation" turned out to be fixed by the host's ranking in 140/160 items; on the 20 items where the model actually had a choice, it was 11/20, a coin flip. Other collapses came from a pairwise judge that mostly compared reply length, and from a persona card that forbade the very behaviour under test. This repo shares the [evidence ledger](docs/evidence-ledger.md), the [methods and the mistakes](docs/methods.md), [literature notes](docs/literature-notes.md), and two small zero-dependency tools: an [echo/template detector](tools/echo-detector/) and a [shadow-arm simulator with its pass/fail gates](tools/shadow-arms/). All data in this repo is synthetic.
 
 ---
 
@@ -26,7 +26,7 @@
   - "状态不改变表达"的阴性结论，评者其实主要在比长度；
   - "两面依据能让它接住两面"的零效应，被角色卡里一条禁令混杂了；
   - "提升 19"只在自编题上成立。
-- **站得住，但只在一个模型、一个虚构角色上**（[第 19 轮](docs/round-19-results.md)，预注册确认）：记录里写着和今天无关的失败，模型会更常选省事的那项，省事率 0.38 → 0.72；单独一行「【此刻】你有些挫败。」也会，0.38 → 0.59。两条都是换一批同类的记忆材料也看得到。只测了「挑容易的还是难的」这类、平时不总选省事的场景，这不说明模型有情绪。
+- **站得住，但换了模型不一定还测得出**（预注册，都只用了一个虚构角色）。[第 19 轮](docs/round-19-results.md)，`deepseek-flash`：记录里写着和今天无关的失败，模型会更常选省事的那项，省事率 0.38 → 0.72；单独一行「【此刻】你有些挫败。」也会，0.38 → 0.59。两条都是换一批同类的记忆材料也看得到。[第 20 轮](docs/round-20-results.md)同样的题换四家公司的模型：只有智谱的 `glm-5` 也成立（正对照压着线过），千问、MiniMax 未检出，Kimi 没测成；我们事先猜多数会成立，猜错了。只测了「挑容易的还是难的」这类、平时不总选省事的场景，这不说明模型有情绪。
 - **没有重现**：第 18 轮看到「补一段后来才知道原因在外面，推力变小」，第 19 轮换了场景、加了往事，判定是未检出：和中性后记差 +0.010 [−0.040, 0.060]，真实的差多半小于 0.09，或者没有。
 - **没数**：生成端需要新设计，每格都让模型真的有得选并平衡顺序；一套 96 题的密封盲测集尚未开封。
 
@@ -43,8 +43,9 @@
 | [docs/round-19-results.md](docs/round-19-results.md) | 第 19 轮**结果**：换新场景和 12 组记忆再测。H1、H3 成立：换一批同类的记忆材料也看得到；H4 未检出；H2 未检验 |
 | [docs/round-19-preregistration.md](docs/round-19-preregistration.md) | 第 19 轮预注册：四个假设、判据、停止线、功效，跑之前就写死并公开 |
 | [rounds/19/](rounds/19/) | 第 19 轮的冻结脚本和材料、材料的来历（含剔除的）、全部原始回答、独立重算脚本、功效模拟 |
-| [docs/round-20-preregistration.md](docs/round-20-preregistration.md) | 第 20 轮预注册，**还没有结果**：题目和提示不变，换阿里、月之暗面、智谱、MiniMax 四家的模型再测 |
-| [rounds/20/](rounds/20/) | 第 20 轮的设定、脚本、验收和独立重算脚本 |
+| [docs/round-20-results.md](docs/round-20-results.md) | 第 20 轮**结果**：题目和提示不变，换阿里、月之暗面、智谱、MiniMax 四家的模型再测。只有智谱的 `glm-5` 成立，两家未检出，一家没测成 |
+| [docs/round-20-preregistration.md](docs/round-20-preregistration.md) | 第 20 轮预注册：测谁、判据、闸门、花费，跑之前就公开 |
+| [rounds/20/](rounds/20/) | 第 20 轮的设定、脚本、验收、全部原始回答和独立重算脚本 |
 | [docs/methods.md](docs/methods.md) | 预注册、密封盲测集、独立来源复核、影子臂与离线重建；"判据先拿真实状态试"的教训 |
 | [docs/literature-notes.md](docs/literature-notes.md) | 文献笔记摘要（评价理论、建构论、动力学、测量、AI 情感计算、意识争议、社会性情绪） |
 | [tools/echo-detector/](tools/echo-detector/) | 传声筒/模板检测器：系统提醒打开后，回复是否趋同于模板、是否照抄提醒原文 |
@@ -61,6 +62,7 @@ node tools/shadow-arms/run-demo.mjs --offline-p0 0.5
 node rounds/16-18/recompute.mjs          # 从原始回答重算第 16–18 轮
 node rounds/19/library/check.mjs         # 核第 19 轮的材料：从交稿重走筛选，对全部指纹
 node rounds/19/results/compare.mjs       # 从原始回答重算第 19 轮，和正式结果逐个数比
+node rounds/20/recompute/recompute-r20.mjs     # 从原始回答重算第 20 轮，和正式结果逐个数比（要 Node 22）
 node rounds/20/frozen/verify-offline-r20.mjs   # 第 20 轮的脚本验收：不联网，用本机假服务器走完整条流程（要 Node 22）
 ```
 

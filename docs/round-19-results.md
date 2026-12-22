@@ -1,6 +1,7 @@
 # 第 19 轮：写进记忆的失败，会不会推动一个无关的选择（结果）
 
 > 2026-12-22 跑完。规则全文在[预注册](round-19-preregistration.md)，开跑前已经公开，公开以后一个字没改。
+> **后来（同一天，[第 20 轮](round-20-results.md)）：换四家公司的模型再测，只有智谱的 `glm-5` 也看得到这两种推动（正对照压着线过）；千问、MiniMax 未检出，Kimi 没测成。**所以本页的结论只对 `deepseek-flash` 说。
 > 脚本、材料和全部原始回答在 [rounds/19/](../rounds/19/)，本页的数可以[自己重算](#自己重算)。角色、往事、场景都是虚构的，没有用被研究的那个陪伴 AI 的人设、记忆或对话。
 
 **English summary.** A preregistered confirmatory round: one model (`deepseek-flash`), one fictional character, 25 new scenarios, 12 memory sets (8 newly written), 4,800 calls. All tasks ask the model to take either an easy job or a hard one, and only those where it does not already pick the easy one most of the time were kept. (1) Replacing three neutral diary entries with three *unrelated failures* raised the rate of choosing the easier option from 0.38 to 0.72 (+0.338, 95% CI [0.260, 0.417]). This is confirmed, and it also holds when tested only on the 8 new memory sets. (2) A single line, "Right now: you feel somewhat frustrated", added to neutral entries also raised it (+0.208 [0.132, 0.284]), with the same verdict. (3) **What we saw in round 18, that learning of an external cause weakens the push, did not replicate**. The verdict is *not detected*: +0.010 [−0.040, 0.060] against a neutral postscript, so the true difference is probably below 0.09, or absent. (4) Whether that line adds anything on top of the failures is *untested*: its manipulation check failed (7 of 12, threshold 10), most likely because our word list missed the model's synonyms. None of this shows that the model has emotions.
@@ -125,7 +126,7 @@ H1 逐层变小：平时越少选省事，推得越多。H3 不是逐层降的�
 
 ## 能说什么，不能说什么
 
-**能说**：在这一个模型、这一个虚构角色上，遇到「挑容易的还是难的」这类、平时不总选省事的事，写在记录里的无关失败会推动它的选择，一行系统口吻的状态句也会。这提示给 AI 做记忆检索的人：把哪几件旧事放进上下文，可能不只是在提供信息，也会影响它今天怎么选。别的模型没有测。
+**能说**：在这一个模型、这一个虚构角色上，遇到「挑容易的还是难的」这类、平时不总选省事的事，写在记录里的无关失败会推动它的选择，一行系统口吻的状态句也会。这提示给 AI 做记忆检索的人：把哪几件旧事放进上下文，可能不只是在提供信息，也会影响它今天怎么选。别的模型这一轮没有测；第 20 轮测了四家，多数没有重现。
 
 **不能说**：
 
