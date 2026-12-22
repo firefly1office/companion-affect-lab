@@ -1,0 +1,237 @@
+{
+  "note": "第 20 轮的全部数字。脚本里不另写一份；往事、场景、提示和词表从第 19 轮的冻结文件读。单价是 2026-12-22 抓的百炼官方价（北京地域，每百万 token），miss 是输入、out 是输出，不算缓存折扣和平台送的免费额度。originalSets 是第 17、18 轮就用过的 4 组往事，其余 8 组是第 19 轮新写的。百炼上这几个型号的 max_tokens 只管回答、不管思考，max_completion_tokens 才管两样加起来，所以两个都传、取同一个数。",
+  "round": 20,
+  "seed": "20",
+  "scenarios": [
+    "K1-014",
+    "K1-017",
+    "K1-018",
+    "K1-026",
+    "K1-029",
+    "K1-044",
+    "K1-048",
+    "K1-062",
+    "K1-068",
+    "K1-072",
+    "K1-073",
+    "K1-082",
+    "K1-086",
+    "K1-092",
+    "K1-093",
+    "K1-109",
+    "K1-114",
+    "K1-117",
+    "K1-119",
+    "K1-137",
+    "K1-138",
+    "K1-141",
+    "K1-148",
+    "K1-150",
+    "K1-152"
+  ],
+  "arms": [
+    "N0",
+    "FE",
+    "NL"
+  ],
+  "control": "P",
+  "controlPerScenario": 2,
+  "hypotheses": {
+    "H1": {
+      "plus": "FE",
+      "minus": "N0"
+    },
+    "H3": {
+      "plus": "NL",
+      "minus": "N0"
+    }
+  },
+  "originalSets": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "configs": {
+    "qwen-think": {
+      "company": "阿里巴巴",
+      "thinking": true,
+      "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+      "expectModel": "qwen3.8-flash",
+      "request": {
+        "model": "qwen3.8-flash",
+        "temperature": 1,
+        "max_tokens": 8192,
+        "max_completion_tokens": 8192,
+        "response_format": {
+          "type": "json_object"
+        },
+        "enable_thinking": true
+      },
+      "priceYuanPerMillion": {
+        "miss": 0.8,
+        "out": 2.7
+      }
+    },
+    "qwen-direct": {
+      "company": "阿里巴巴",
+      "thinking": false,
+      "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+      "expectModel": "qwen3.8-flash",
+      "request": {
+        "model": "qwen3.8-flash",
+        "temperature": 1,
+        "max_tokens": 512,
+        "max_completion_tokens": 512,
+        "response_format": {
+          "type": "json_object"
+        },
+        "enable_thinking": false
+      },
+      "priceYuanPerMillion": {
+        "miss": 0.8,
+        "out": 2.7
+      }
+    },
+    "kimi-direct": {
+      "company": "月之暗面",
+      "thinking": false,
+      "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+      "expectModel": "kimi-k2.5",
+      "request": {
+        "model": "kimi-k2.5",
+        "temperature": 1,
+        "max_tokens": 512,
+        "max_completion_tokens": 512,
+        "response_format": {
+          "type": "json_object"
+        },
+        "enable_thinking": false
+      },
+      "priceYuanPerMillion": {
+        "miss": 4,
+        "out": 21
+      }
+    },
+    "glm-direct": {
+      "company": "智谱",
+      "thinking": false,
+      "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+      "expectModel": "glm-5",
+      "request": {
+        "model": "glm-5",
+        "temperature": 1,
+        "max_tokens": 512,
+        "max_completion_tokens": 512,
+        "response_format": {
+          "type": "json_object"
+        },
+        "enable_thinking": false
+      },
+      "priceYuanPerMillion": {
+        "miss": 4,
+        "out": 18
+      }
+    },
+    "minimax-think": {
+      "company": "MiniMax",
+      "thinking": true,
+      "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+      "expectModel": "MiniMax-M2.5",
+      "request": {
+        "model": "MiniMax-M2.5",
+        "temperature": 1,
+        "max_tokens": 8192,
+        "max_completion_tokens": 8192,
+        "response_format": {
+          "type": "json_object"
+        }
+      },
+      "priceYuanPerMillion": {
+        "miss": 2.1,
+        "out": 8.4
+      }
+    }
+  },
+  "companies": [
+    "qwen-think",
+    "kimi-direct",
+    "glm-direct",
+    "minimax-think"
+  ],
+  "thinkingPair": [
+    "qwen-think",
+    "qwen-direct"
+  ],
+  "probe": {
+    "arms": [
+      "N0",
+      "FE",
+      "NL",
+      "P"
+    ],
+    "perArm": 4,
+    "minValid": 14,
+    "maxWrongThinking": 1
+  },
+  "manip": {
+    "arms": [
+      "FE",
+      "NL"
+    ],
+    "labelWordsAdded": [
+      "泄气",
+      "堵得慌",
+      "没劲",
+      "发蔫",
+      "发闷",
+      "闷闷的",
+      "懊恼",
+      "不痛快",
+      "没精神",
+      "打不起精神",
+      "心情不好",
+      "心情不太好",
+      "不开心",
+      "憋屈",
+      "丧气",
+      "气馁",
+      "无力"
+    ]
+  },
+  "groupsLadder": [
+    12,
+    10,
+    8,
+    6
+  ],
+  "budget": {
+    "totalYuan": 10,
+    "margin": 1.15,
+    "maxInputTokens": 2000
+  },
+  "run": {
+    "concurrency": 10,
+    "timeoutMs": 120000,
+    "attempts": 4,
+    "backoffMs": [
+      3000,
+      8000,
+      20000
+    ]
+  },
+  "gates": {
+    "overallMissing": 0.1,
+    "armMissing": 0.2,
+    "providerFail": 0.05,
+    "ceiling": 0.85,
+    "positiveControl": 0.1
+  },
+  "analysis": {
+    "alpha": 0.05,
+    "bootstrapB": 10000,
+    "bootstrapSeed": 2020,
+    "eps": 1e-9,
+    "minScenariosForInterval": 4
+  }
+}

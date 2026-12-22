@@ -43,6 +43,8 @@
 | [docs/round-19-results.md](docs/round-19-results.md) | 第 19 轮**结果**：换新场景和 12 组记忆再测。H1、H3 成立：换一批同类的记忆材料也看得到；H4 未检出；H2 未检验 |
 | [docs/round-19-preregistration.md](docs/round-19-preregistration.md) | 第 19 轮预注册：四个假设、判据、停止线、功效，跑之前就写死并公开 |
 | [rounds/19/](rounds/19/) | 第 19 轮的冻结脚本和材料、材料的来历（含剔除的）、全部原始回答、独立重算脚本、功效模拟 |
+| [docs/round-20-preregistration.md](docs/round-20-preregistration.md) | 第 20 轮预注册，**还没有结果**：题目和提示不变，换阿里、月之暗面、智谱、MiniMax 四家的模型再测 |
+| [rounds/20/](rounds/20/) | 第 20 轮的设定、脚本、验收和独立重算脚本 |
 | [docs/methods.md](docs/methods.md) | 预注册、密封盲测集、独立来源复核、影子臂与离线重建；"判据先拿真实状态试"的教训 |
 | [docs/literature-notes.md](docs/literature-notes.md) | 文献笔记摘要（评价理论、建构论、动力学、测量、AI 情感计算、意识争议、社会性情绪） |
 | [tools/echo-detector/](tools/echo-detector/) | 传声筒/模板检测器：系统提醒打开后，回复是否趋同于模板、是否照抄提醒原文 |
@@ -59,6 +61,7 @@ node tools/shadow-arms/run-demo.mjs --offline-p0 0.5
 node rounds/16-18/recompute.mjs          # 从原始回答重算第 16–18 轮
 node rounds/19/library/check.mjs         # 核第 19 轮的材料：从交稿重走筛选，对全部指纹
 node rounds/19/results/compare.mjs       # 从原始回答重算第 19 轮，和正式结果逐个数比
+node rounds/20/frozen/verify-offline-r20.mjs   # 第 20 轮的脚本验收：不联网，用本机假服务器走完整条流程（要 Node 22）
 ```
 
 各工具目录下的 README 说明了输入格式，以及合成数据上的预期输出。
