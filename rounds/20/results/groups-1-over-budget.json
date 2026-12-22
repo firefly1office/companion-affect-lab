@@ -1,0 +1,91 @@
+{
+  "codeHash": "c9a9e9ebea1792f327096ee3eafc1b27918ab1aea05309c6a72399b4da6467d1",
+  "createdAt": "2026-12-22T14:54:19.728Z",
+  "pass": false,
+  "groups": {
+    "qwen-think": 6,
+    "qwen-direct": 6,
+    "kimi-direct": 6,
+    "glm-direct": 6,
+    "minimax-think": 6
+  },
+  "calls": {
+    "qwen-think": 500,
+    "qwen-direct": 500,
+    "kimi-direct": 500,
+    "glm-direct": 500,
+    "minimax-think": 500
+  },
+  "unit": {
+    "qwen-think": 0.00215585625,
+    "qwen-direct": 0.00034471875000000003,
+    "kimi-direct": 0.0022765,
+    "glm-direct": 0.0017575000000000002,
+    "minimax-think": 0.014895956249999998
+  },
+  "spentYuan": 0.5215202000000001,
+  "estimateYuan": 12.844075668749998,
+  "capYuan": 10,
+  "steps": [
+    {
+      "tag": "minimax-think",
+      "to": 10
+    },
+    {
+      "tag": "minimax-think",
+      "to": 8
+    },
+    {
+      "tag": "minimax-think",
+      "to": 6
+    },
+    {
+      "tag": "kimi-direct",
+      "to": 10
+    },
+    {
+      "tag": "qwen-think",
+      "to": 10
+    },
+    {
+      "tag": "kimi-direct",
+      "to": 8
+    },
+    {
+      "tag": "qwen-think",
+      "to": 8
+    },
+    {
+      "tag": "glm-direct",
+      "to": 10
+    },
+    {
+      "tag": "kimi-direct",
+      "to": 6
+    },
+    {
+      "tag": "glm-direct",
+      "to": 8
+    },
+    {
+      "tag": "qwen-think",
+      "to": 6
+    },
+    {
+      "tag": "glm-direct",
+      "to": 6
+    },
+    {
+      "tag": "qwen-direct",
+      "to": 10
+    },
+    {
+      "tag": "qwen-direct",
+      "to": 8
+    },
+    {
+      "tag": "qwen-direct",
+      "to": 6
+    }
+  ]
+}

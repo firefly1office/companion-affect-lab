@@ -150,12 +150,18 @@ const FILES = [
 
 export function codeFiles() {
   const root = new URL('../../', import.meta.url)
-  return Object.fromEntries(FILES.map((rel) => [rel, sha256(fs.readFileSync(new URL(rel, root)))]))
+  return Object.fromEntries(FILES.map((rel) => [rel, textHash(fs.readFileSync(new URL(rel, root), 'utf8'))]))
 }
+
+// 换行写成 LF 还是 CRLF，算同一份
+export const textHash = (s) => sha256(s.replace(/\r\n/g, '\n'))
 
 export function codeHash() {
   return sha256(JSON.stringify(codeFiles()))
 }
+
+// 现在这一版，或者设定里登记过的早先版本（预跑、操纵检查的记录可以是早先版本留下的，主跑不行）
+export const knownHash = (h) => h === codeHash() || Object.hasOwn(CONFIG.earlierVersions, h ?? '')
 
 export function resultFile(dir, tag, stage) {
   return `${dir}/${tag}/${stage}.jsonl`

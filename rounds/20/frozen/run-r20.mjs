@@ -4,7 +4,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import {
   CONFIG, TAGS, loadMaterials, planProbe, planManip, planMain, trialId, metaOf,
-  bodyOf, judge, codeFiles, codeHash, resultFile, readJsonl, spentTotal,
+  bodyOf, judge, codeFiles, codeHash, knownHash, resultFile, readJsonl, spentTotal,
   costOf, worstCost, reasoningOf, hashesOf
 } from './plan-r20.mjs'
 
@@ -414,7 +414,7 @@ async function main() {
       fail('拒绝：读不到 report-probe.json：' + e.message)
       return 3
     }
-    if (report?.codeHash !== currentHash) {
+    if (!knownHash(report?.codeHash)) {
       fail('拒绝：report-probe.json 的 codeHash 不一致')
       return 3
     }
@@ -447,7 +447,7 @@ async function main() {
       fail('拒绝：读不到 report-probe.json：' + e.message)
       return 3
     }
-    if (probeReport?.codeHash !== currentHash) {
+    if (!knownHash(probeReport?.codeHash)) {
       fail('拒绝：report-probe.json 的 codeHash 不一致')
       return 3
     }

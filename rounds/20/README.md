@@ -30,7 +30,7 @@ node run-r20.mjs manip --key-file=<百炼密钥文件>  && node score-r20.mjs gr
 node run-r20.mjs main  --key-file=<百炼密钥文件>  ;  node score-r20.mjs main
 ```
 
-会真的花钱，上限 ¥10，按官方单价算。中途断了，同一条命令再跑一次就是续跑；要是被强行关掉、留下了 `results/run.lock`，先确认没有别的在跑，删掉它再续。
+会真的花钱，按官方单价算。上限原定 ¥10，主跑之前改成了 ¥15，见[偏离表](results/deviations.md)。中途断了，同一条命令再跑一次就是续跑；要是被强行关掉、留下了 `results/run.lock`，先确认没有别的在跑，删掉它再续。
 
 跑完以后，从原始回答另算一遍，和正式结果逐个数比：
 

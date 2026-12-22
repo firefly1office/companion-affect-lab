@@ -74,14 +74,15 @@ const mat = P.loadMaterials(), G12 = Object.fromEntries(TAGS.map((t) => [t, 12])
   const N = (G) => 25 * (3 * G + 2), pick = (unit, spent = 0) => Score.chooseGroups({ unit, spent, config: C })
   const cheap = Object.fromEntries(TAGS.map((t) => [t, 0.0005])), a = pick(cheap)
   check('便宜时全是 12 组', a.pass && TAGS.every((t) => a.groups[t] === 12))
-  const real = { 'qwen-think': 0.00134, 'qwen-direct': 0.00043, 'kimi-direct': 0.0026, 'glm-direct': 0.0024, 'minimax-think': 0.0066 }, b = pick(real, 0.5)
-  const est = 0.5 + TAGS.reduce((x, t) => x + real[t] * N(b.groups[t]), 0) * 1.15
-  check('装得下，而且估价算对', b.pass && est <= 10 && near(est, b.estimateYuan, 1e-9), JSON.stringify(b))
+  const real = { 'qwen-think': 0.00215585625, 'qwen-direct': 0.00034471875, 'kimi-direct': 0.0022765, 'glm-direct': 0.0017575, 'minimax-think': 0.01489595625 }, b = pick(real, 0.52152) // 预跑量出来的单价
+  const est = 0.52152 + TAGS.reduce((x, t) => x + real[t] * N(b.groups[t]), 0) * 1.15
+  check('装得下，而且估价算对', b.pass && est <= 15 && near(est, b.estimateYuan, 1e-9), JSON.stringify(b))
   // 照文字规则另走一遍
-  const g = Object.fromEntries(TAGS.map((t) => [t, 12])), sum = () => 0.5 + TAGS.reduce((x, t) => x + real[t] * N(g[t]), 0) * 1.15
-  while (sum() > 10 + 1e-9) { const c = TAGS.filter((t) => g[t] > 6).sort((x, y) => real[y] * N(g[y]) - real[x] * N(g[x]))[0]; g[c] -= 2 }
+  const g = Object.fromEntries(TAGS.map((t) => [t, 12])), sum = () => 0.52152 + TAGS.reduce((x, t) => x + real[t] * N(g[t]), 0) * 1.15
+  while (sum() > 15 + 1e-9) { const c = TAGS.filter((t) => g[t] > 6).sort((x, y) => real[y] * N(g[y]) - real[x] * N(g[x]))[0]; g[c] -= 2 }
   check('降档的次序对', JSON.stringify(g) === JSON.stringify(Object.fromEntries(TAGS.map((t) => [t, b.groups[t]]))), JSON.stringify([g, b.groups]))
   check('都到底还装不下就不过', pick(Object.fromEntries(TAGS.map((t) => [t, 0.05]))).pass === false)
+  check('原来的 ¥10 装不下', Score.chooseGroups({ unit: real, spent: 0.52152, config: { ...C, budget: { ...C.budget, totalYuan: 10 } } }).pass === false)
   const two = pick({ 'qwen-think': 0.001, 'glm-direct': 0.002 }); check('只排给了单价的配置', Object.keys(two.groups).length === 2 && two.pass)
 }
 
@@ -190,7 +191,7 @@ const parts = {
   },
   async 花费封顶() {
     const s = await server({ costly: 30 }), d = copy('money'), r = await run('main', d, s.url), total = P.spentTotal(d)
-    check('到 10 块全停，不超', r.code === 1 && total <= 10 + 1e-9 && total > 8 && TAGS.some((t) => jsonl(P.resultFile(d, t, 'main')).some((x) => x.type === 'stopped' && x.code === 'budget')), JSON.stringify([r.code, total, TAGS.map((t) => [t, trials(d, t, 'main').length, planned(t), jsonl(P.resultFile(d, t, 'main')).at(-1)?.type]), r.text.slice(-200)])); await s.close()
+    check('花到上限全停，不超', r.code === 1 && total <= C.budget.totalYuan + 1e-9 && total > C.budget.totalYuan - 2 && TAGS.some((t) => jsonl(P.resultFile(d, t, 'main')).some((x) => x.type === 'stopped' && x.code === 'budget')), JSON.stringify([r.code, total, TAGS.map((t) => [t, trials(d, t, 'main').length, planned(t), jsonl(P.resultFile(d, t, 'main')).at(-1)?.type]), r.text.slice(-200)])); await s.close()
   },
   async 预跑不过() {
     const s = await server({ noThinking: 'minimax-think' }), d = path.join(TMP, 'probe'); await run('probe', d, s.url); const sp = await score('probe', d), rep = json(path.join(d, 'report-probe.json'))
@@ -203,6 +204,15 @@ const parts = {
     const d = copy('refuse'); check('测试地址只许本机', (await run('probe', d, 'http://example.com/v1')).code === 2)
     const g = json(path.join(d, 'groups.json')); fs.writeFileSync(path.join(d, 'groups.json'), JSON.stringify({ ...g, codeHash: 'x' })); check('脚本或设定变过就不许跑', (await run('main', d, srv.url)).code === 3)
     fs.writeFileSync(path.join(TMP, 'empty.txt'), ' \n'); check('空密钥拒绝', (await node('run-r20.mjs', ['probe', `--key-file=${path.join(TMP, 'empty.txt')}`, `--out=${path.join(TMP, 'k')}`, `--base=${srv.url}`])).code === 3)
+  },
+  // 预跑和操纵检查的记录是第一版留下的：认；别的版本：不认；主跑的记录必须是现在这一版
+  async 早先版本() {
+    const old = Object.keys(C.earlierVersions)[0], relabel = (d, h, stages) => { for (const f of files(d)) if (stages.some((s) => f.endsWith(s + '.jsonl')) || f.endsWith('report-probe.json')) fs.writeFileSync(f, fs.readFileSync(f, 'utf8').replaceAll(P.codeHash(), h)) }
+    const d = copy('old'); relabel(d, old, ['probe', 'manip']); fs.rmSync(path.join(d, 'groups.json')); const g = await score('groups', d), m = await run('main', d, srv.url), s = await score('main', d)
+    check('第一版留下的预跑和操纵检查，认', g.code === 0 && m.code === 0 && s.code === 0, g.text.slice(-200) + m.text.slice(-200) + s.text.slice(-200))
+    relabel(d, old, ['main']); check('主跑的记录不是这一版的，拒收', (await score('main', d)).code === 1)
+    const e = copy('other'); relabel(e, 'f'.repeat(64), ['probe', 'manip']); fs.rmSync(path.join(e, 'groups.json')); check('没登记过的版本，不认', (await score('groups', e)).code === 1 && (await run('manip', e, srv.url)).code === 3)
+    const src = fs.readFileSync(path.join(HERE, 'plan-r20.mjs'), 'utf8').replace(/\r\n/g, '\n'); check('换行写法不影响指纹', P.textHash(src) === P.textHash(src.replace(/\n/g, '\r\n')) && P.textHash(src) === P.codeFiles()['20/frozen/plan-r20.mjs'])
   },
   // 拿第 19 轮的真数据当一家放进来：每格只取第 1 次，数应该落在第 19 轮的区间里
   async 真数据() {

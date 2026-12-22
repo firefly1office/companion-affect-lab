@@ -5,7 +5,7 @@ import { dirname, resolve } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import {
   CONFIG, TAGS, loadMaterials, planProbe, planManip, planMain, trialId, metaOf,
-  bodyOf, judge, codeHash, resultFile, readJsonl, spentTotal
+  bodyOf, judge, codeHash, knownHash, resultFile, readJsonl, spentTotal
 } from './plan-r20.mjs'
 import { hashesOf } from '../../19/frozen/plan-r19.mjs'
 import {
@@ -96,7 +96,7 @@ function readBundle(dir, tag, stage, plan, hash) {
   const heads = lines.filter((r) => r?.type === 'header')
   if (lines.length && !heads.length) errors.push(`${file}：缺 header`)
   for (const h of heads) {
-    if (h.codeHash !== hash) errors.push(`${file}：header 的 codeHash 不符`)
+    if (stage === 'main' ? h.codeHash !== hash : !knownHash(h.codeHash)) errors.push(`${file}：header 的 codeHash 不符`)
   }
   errors.push(...checkRows(lines, plan))
   return {
@@ -533,7 +533,7 @@ function cmdGroups(out) {
   }
   const probe = readJson(probeFile)
   const hash = codeHash()
-  if (probe.codeHash !== hash) {
+  if (!knownHash(probe.codeHash)) {
     console.error('report-probe.json 的 codeHash 不符')
     return 1
   }

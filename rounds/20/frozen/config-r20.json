@@ -206,7 +206,7 @@
     6
   ],
   "budget": {
-    "totalYuan": 10,
+    "totalYuan": 15,
     "margin": 1.15,
     "maxInputTokens": 2000
   },
@@ -233,5 +233,8 @@
     "bootstrapSeed": 2020,
     "eps": 1e-9,
     "minScenariosForInterval": 4
+  },
+  "earlierVersions": {
+    "c9a9e9ebea1792f327096ee3eafc1b27918ab1aea05309c6a72399b4da6467d1": "第一次公开的版本（提交 4120a89），预跑和操纵检查是它跑的。和现在只差三处：花费上限从 10 改成 15；脚本认这一版留下的记录；算文件指纹时不管换行写法。见 results/deviations.md。"
   }
 }
