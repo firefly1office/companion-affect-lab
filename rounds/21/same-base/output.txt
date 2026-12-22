@@ -1,0 +1,44 @@
+取数时间 2026-12-22T16:17:04.074Z；每段最多取开头 200000 个数。「错开」是把其中一边错开三分之一再比，当对照。
+
+deepseek-ai/DeepSeek-V4.1-Flash-1017 对 deepseek-ai/DeepSeek-V4.1-Flash-1214：各 96085 个张量，名单完全相同
+  embed.weight：相关 0.9997，没变的数 7.6%；错开 -0.0030（200000 个数）
+  layers.20.ffn_norm.weight：相关 0.9744，没变的数 25.8%；错开 0.0103（5120 个数）
+  layers.20.attn.q_norm.weight：相关 0.9995，没变的数 0.0%；错开 -0.0365（1280 个数）
+  layers.20.ffn.gate.weight：相关 0.9969，没变的数 2.3%；错开 -0.0011（200000 个数）
+  layers.39.attn_norm.weight：相关 0.9720，没变的数 10.3%；错开 0.0087（5120 个数）
+
+deepseek-ai/DeepSeek-V4.1-Flash 对 deepseek-ai/DeepSeek-V4.1-Flash-1017：各 96085 个张量，名单完全相同
+  embed.weight：相关 0.9998，没变的数 7.8%；错开 -0.0030（200000 个数）
+  layers.20.ffn_norm.weight：相关 0.9846，没变的数 52.8%；错开 0.0122（5120 个数）
+  layers.20.attn.q_norm.weight：相关 0.9997，没变的数 0.0%；错开 -0.0365（1280 个数）
+  layers.20.ffn.gate.weight：相关 0.9988，没变的数 3.7%；错开 -0.0011（200000 个数）
+  layers.39.attn_norm.weight：相关 0.9841，没变的数 16.9%；错开 0.0079（5120 个数）
+
+deepseek-ai/DeepSeek-V4.1-Flash 对 deepseek-ai/DeepSeek-V4.1-Flash-1214：各 96085 个张量，名单完全相同
+  embed.weight：相关 0.9996，没变的数 5.0%；错开 -0.0030（200000 个数）
+  layers.20.ffn_norm.weight：相关 0.9668，没变的数 43.4%；错开 0.0122（5120 个数）
+  layers.20.attn.q_norm.weight：相关 0.9992，没变的数 0.1%；错开 -0.0362（1280 个数）
+  layers.20.ffn.gate.weight：相关 0.9945，没变的数 1.6%；错开 -0.0011（200000 个数）
+  layers.39.attn_norm.weight：相关 0.9577，没变的数 8.5%；错开 0.0089（5120 个数）
+
+zai-org/GLM-5 对 zai-org/GLM-5.1：各 59870 个张量，名单完全相同
+  model.embed_tokens.weight：相关 0.9916，没变的数 1.4%；错开 0.0001（200000 个数）
+  model.layers.0.self_attn.o_proj.weight：相关 0.9985，没变的数 3.2%；错开 -0.0016（200000 个数）
+  model.layers.39.self_attn.q_a_proj.weight：相关 0.9976，没变的数 2.6%；错开 -0.0015（200000 个数）
+  model.layers.20.post_attention_layernorm.weight：相关 0.9877，没变的数 30.8%；错开 -0.0005（6144 个数）
+  model.norm.weight：相关 0.9997，没变的数 88.0%；错开 0.0077（6144 个数）
+
+deepseek-ai/DeepSeek-V3-0324 对 deepseek-ai/DeepSeek-R1-0528：各 91991 个张量，名单完全相同
+  model.embed_tokens.weight：相关 1.0000，没变的数 18.3%；错开 -0.0001（200000 个数）
+  model.layers.20.post_attention_layernorm.weight：相关 1.0000，没变的数 99.9%；错开 -0.0045（7168 个数）
+  model.norm.weight：相关 1.0000，没变的数 99.0%；错开 0.0125（7168 个数）
+
+deepseek-ai/DeepSeek-V3-Base 对 deepseek-ai/DeepSeek-V3-0324：各 91991 个张量，名单完全相同
+  model.embed_tokens.weight：相关 1.0000，没变的数 26.6%；错开 -0.0001（200000 个数）
+  model.layers.20.post_attention_layernorm.weight：相关 1.0000，没变的数 100.0%；错开 -0.0045（7168 个数）
+  model.norm.weight：相关 1.0000，没变的数 99.9%；错开 0.0126（7168 个数）
+
+deepseek-ai/DeepSeek-V3-Base 对 deepseek-ai/DeepSeek-R1-0528：各 91991 个张量，名单完全相同
+  model.embed_tokens.weight：相关 1.0000，没变的数 19.9%；错开 -0.0001（200000 个数）
+  model.layers.20.post_attention_layernorm.weight：相关 1.0000，没变的数 99.9%；错开 -0.0045（7168 个数）
+  model.norm.weight：相关 1.0000，没变的数 99.0%；错开 0.0125（7168 个数）

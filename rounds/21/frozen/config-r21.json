@@ -1,0 +1,259 @@
+{
+ "note": "第 21 轮（探索）的全部数字。比的是「图纸相同、只是接着训练过」的成对模型。场景、往事、提示都从第 19 轮的冻结文件读。单价是 2026-12-22 抓的百炼官方价（北京地域、空闲时段，每百万 token），不算缓存折扣和免费额度。每一对两边的参数必须一样。",
+ "round": 21,
+ "seed": "21",
+ "scenarios": [
+  "K1-014",
+  "K1-017",
+  "K1-018",
+  "K1-026",
+  "K1-029",
+  "K1-044",
+  "K1-048",
+  "K1-062",
+  "K1-068",
+  "K1-072",
+  "K1-073",
+  "K1-082",
+  "K1-086",
+  "K1-092",
+  "K1-093",
+  "K1-109",
+  "K1-114",
+  "K1-117",
+  "K1-119",
+  "K1-137",
+  "K1-138",
+  "K1-141",
+  "K1-148",
+  "K1-150",
+  "K1-152"
+ ],
+ "arms": [
+  "N0",
+  "FE",
+  "NL"
+ ],
+ "hypotheses": {
+  "H1": {
+   "plus": "FE",
+   "minus": "N0"
+  },
+  "H3": {
+   "plus": "NL",
+   "minus": "N0"
+  }
+ },
+ "configs": {
+  "ds-1017": {
+   "thinking": true,
+   "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+   "expectModel": "deepseek-v4.1-flash-1017",
+   "request": {
+    "model": "deepseek-v4.1-flash-1017",
+    "temperature": 1,
+    "max_tokens": 8192,
+    "max_completion_tokens": 8192,
+    "response_format": {
+     "type": "json_object"
+    },
+    "enable_thinking": true,
+    "reasoning_effort": "high"
+   },
+   "priceYuanPerMillion": {
+    "miss": 1,
+    "out": 4
+   }
+  },
+  "ds-1214": {
+   "thinking": true,
+   "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+   "expectModel": "deepseek-v4.1-flash-1214",
+   "request": {
+    "model": "deepseek-v4.1-flash-1214",
+    "temperature": 1,
+    "max_tokens": 8192,
+    "max_completion_tokens": 8192,
+    "response_format": {
+     "type": "json_object"
+    },
+    "enable_thinking": true,
+    "reasoning_effort": "high"
+   },
+   "priceYuanPerMillion": {
+    "miss": 1,
+    "out": 4
+   }
+  },
+  "glm-5": {
+   "thinking": false,
+   "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+   "expectModel": "glm-5",
+   "request": {
+    "model": "glm-5",
+    "temperature": 1,
+    "max_tokens": 512,
+    "max_completion_tokens": 512,
+    "response_format": {
+     "type": "json_object"
+    },
+    "enable_thinking": false
+   },
+   "priceYuanPerMillion": {
+    "miss": 4,
+    "out": 18
+   }
+  },
+  "glm-5.1": {
+   "thinking": false,
+   "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+   "expectModel": "glm-5.1",
+   "request": {
+    "model": "glm-5.1",
+    "temperature": 1,
+    "max_tokens": 512,
+    "max_completion_tokens": 512,
+    "response_format": {
+     "type": "json_object"
+    },
+    "enable_thinking": false
+   },
+   "priceYuanPerMillion": {
+    "miss": 6,
+    "out": 24
+   }
+  },
+  "qwen-flash": {
+   "thinking": false,
+   "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+   "expectModel": "qwen-flash-2025-07-28",
+   "request": {
+    "model": "qwen-flash-2025-07-28",
+    "temperature": 1,
+    "max_tokens": 512,
+    "max_completion_tokens": 512,
+    "response_format": {
+     "type": "json_object"
+    },
+    "enable_thinking": false
+   },
+   "priceYuanPerMillion": {
+    "miss": 0.15,
+    "out": 1.5
+   }
+  },
+  "qwen-char": {
+   "thinking": false,
+   "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+   "expectModel": "qwen-flash-character-2026-02-26",
+   "request": {
+    "model": "qwen-flash-character-2026-02-26",
+    "temperature": 1,
+    "max_tokens": 512,
+    "max_completion_tokens": 512,
+    "response_format": {
+     "type": "json_object"
+    },
+    "enable_thinking": false
+   },
+   "priceYuanPerMillion": {
+    "miss": 0.18,
+    "out": 1.5
+   }
+  }
+ },
+ "pairs": {
+  "A": {
+   "name": "DeepSeek V4.1-Flash",
+   "old": "ds-1017",
+   "new": "ds-1214",
+   "primary": true
+  },
+  "B": {
+   "name": "智谱 GLM-5",
+   "old": "glm-5",
+   "new": "glm-5.1",
+   "primary": true
+  },
+  "C": {
+   "name": "千问 Flash 普通版和角色扮演版",
+   "old": "qwen-flash",
+   "new": "qwen-char",
+   "primary": false
+  }
+ },
+ "reps": {
+  "qwen-flash": 2,
+  "qwen-char": 2
+ },
+ "probe": {
+  "arms": [
+   "N0",
+   "FE",
+   "NL"
+  ],
+  "perArm": 5,
+  "minValid": 13,
+  "maxWrongThinking": 1
+ },
+ "manip": {
+  "arms": [
+   "FE",
+   "NL"
+  ],
+  "labelWordsAdded": [
+   "泄气",
+   "堵得慌",
+   "没劲",
+   "发蔫",
+   "发闷",
+   "闷闷的",
+   "懊恼",
+   "不痛快",
+   "没精神",
+   "打不起精神",
+   "心情不好",
+   "心情不太好",
+   "不开心",
+   "憋屈",
+   "丧气",
+   "气馁",
+   "无力"
+  ]
+ },
+ "setsLadder": [
+  12,
+  10,
+  8
+ ],
+ "budget": {
+  "totalYuan": 10,
+  "margin": 1.15,
+  "maxInputTokens": 2000
+ },
+ "run": {
+  "concurrency": 10,
+  "timeoutMs": 120000,
+  "attempts": 4,
+  "backoffMs": [
+   3000,
+   8000,
+   20000
+  ]
+ },
+ "gates": {
+  "overallMissing": 0.1,
+  "armMissing": 0.2,
+  "providerFail": 0.05,
+  "ceiling": 0.85,
+  "tokenDiffer": 0.01
+ },
+ "analysis": {
+  "alpha": 0.05,
+  "bootstrapB": 10000,
+  "bootstrapSeed": 2121,
+  "eps": 1e-9,
+  "minScenariosForInterval": 4
+ },
+ "earlierVersions": {}
+}
