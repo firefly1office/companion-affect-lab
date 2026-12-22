@@ -1,0 +1,80 @@
+{
+  "codeHash": "c8c44c02e3a1e446e486671109687091273740eee75e88ed63dcb53e1faa6b3e",
+  "createdAt": "2026-12-22T16:30:34.099Z",
+  "pass": {
+    "ds-1017": true,
+    "ds-1214": true,
+    "glm-5": true,
+    "glm-5.1": true,
+    "qwen-flash": true,
+    "qwen-char": true
+  },
+  "byTag": {
+    "ds-1017": {
+      "planned": 15,
+      "got": 15,
+      "valid": 15,
+      "wrongThinking": 0,
+      "unitYuan": 0.0019169999999999999,
+      "avgInput": 301.53333333333336,
+      "avgOutput": 403.8666666666667,
+      "stopped": false,
+      "reason": null
+    },
+    "ds-1214": {
+      "planned": 15,
+      "got": 15,
+      "valid": 15,
+      "wrongThinking": 0,
+      "unitYuan": 0.0011503333333333333,
+      "avgInput": 301.53333333333336,
+      "avgOutput": 212.2,
+      "stopped": false,
+      "reason": null
+    },
+    "glm-5": {
+      "planned": 15,
+      "got": 15,
+      "valid": 15,
+      "wrongThinking": 0,
+      "unitYuan": 0.0018612,
+      "avgInput": 283.2,
+      "avgOutput": 40.46666666666667,
+      "stopped": false,
+      "reason": null
+    },
+    "glm-5.1": {
+      "planned": 15,
+      "got": 15,
+      "valid": 15,
+      "wrongThinking": 0,
+      "unitYuan": 0.0027856,
+      "avgInput": 283.2,
+      "avgOutput": 45.266666666666666,
+      "stopped": false,
+      "reason": null
+    },
+    "qwen-flash": {
+      "planned": 15,
+      "got": 15,
+      "valid": 15,
+      "wrongThinking": 0,
+      "unitYuan": 0.00008791,
+      "avgInput": 302.73333333333335,
+      "avgOutput": 28.333333333333332,
+      "stopped": false,
+      "reason": null
+    },
+    "qwen-char": {
+      "planned": 15,
+      "got": 15,
+      "valid": 15,
+      "wrongThinking": 0,
+      "unitYuan": 0.00009749199999999998,
+      "avgInput": 302.73333333333335,
+      "avgOutput": 28.666666666666668,
+      "stopped": false,
+      "reason": null
+    }
+  }
+}
