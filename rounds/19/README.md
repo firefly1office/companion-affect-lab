@@ -1,6 +1,6 @@
 # 第 19 轮：材料、脚本、封存记录
 
-**还没有结果。**规则全文在[预注册](../../docs/round-19-preregistration.md)。角色、往事、场景都是虚构的。
+**已经跑完，[结果在这里](../../docs/round-19-results.md)。**规则全文在[预注册](../../docs/round-19-preregistration.md)。角色、往事、场景都是虚构的。
 
 ## 目录
 
@@ -10,9 +10,10 @@
 | `library/` | 材料是怎么来的：写手说明、全部交稿（含剔除的）、过滤工具和结果、两次盲评、泄露检查、试答、两份封存记录 |
 | `recompute/` | 另一份只照文字规则写的重算脚本和它的测试；另有材料、功效的独立核对，见[说明](recompute/README.md) |
 | `power/` | 功效模拟脚本和结果 |
-| `files.json` | 每个文件的 SHA-256；为公开改过的文件另记原件指纹和改了什么 |
+| `results/` | 全部原始回答、冻结清单、放行记录、打分结果、[偏离表](results/deviations.md)、[缺失表](results/missing.md)、[官方版本说明](results/versions.md)，和一个比对脚本 |
+| `files.json` | 跑之前就有的每个文件的 SHA-256；为公开改过的文件另记原件指纹和改了什么 |
 
-跑完以后会多一个 `results/`：全部原始回答、冻结清单、放行记录、打分结果、偏离表。如果中途停过，停下时手里的那几次另存成 `*.after-stop.jsonl`，也会放进去。打分结果里的 `spentYuan` 已经算上了它们；只拿 `main.jsonl` 这类文件自己加，会少一点，要把它们加上。
+这一轮没有中途停过，所以没有 `*.after-stop.jsonl`。
 
 ## 随机数和位置表
 
@@ -51,6 +52,7 @@
 node rounds/19/library/check.mjs                 # 材料
 node rounds/19/frozen/verify-offline-r19.mjs     # 正式脚本，约 40 秒
 node --test rounds/19/recompute/recompute-r19.test.mjs   # 独立重算脚本，约 10 秒
+node rounds/19/results/compare.mjs               # 从原始回答重算，和正式结果逐个数比
 ```
 
 都是零依赖，不联网，不调模型，有一项对不上，退出码就是 1。

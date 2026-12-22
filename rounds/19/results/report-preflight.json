@@ -1,0 +1,39 @@
+{
+  "pass": true,
+  "stage": "preflight",
+  "spentYuan": 0.06477880000000001,
+  "byModel": {
+    "deepseek-flash": {
+      "calls": 44,
+      "valid": 44,
+      "validRate": 1,
+      "unitYuan": 0.0014722454545454547,
+      "meanTokens": {
+        "input": 320.04545454545456,
+        "output": 309.4318181818182
+      },
+      "reasoning": {
+        "min": 58,
+        "mean": 270.3636363636364,
+        "rows": 44
+      },
+      "fingerprints": [
+        "73542ed2c8053d571c85d712aa4ac397"
+      ],
+      "temperatureCheck": {
+        "t=0": {
+          "valid": 11,
+          "A": 11,
+          "B": 0,
+          "distinctWhy": 11
+        },
+        "t=1": {
+          "valid": 11,
+          "A": 11,
+          "B": 0,
+          "distinctWhy": 11
+        }
+      }
+    }
+  }
+}

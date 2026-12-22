@@ -2,6 +2,8 @@
 
 > 2026 年 12 月。三轮都是先写判据、冻结脚本再跑。角色、记忆、场景全是虚构的，没有用被研究的那个陪伴 AI 的人设、记忆或对话。
 > 脚本、材料和全部原始回答在 [rounds/16-18/](../rounds/16-18/)，一条命令可以重算本页的数。
+>
+> **2026-12-22 补记**：第 19 轮换了新场景、加了 8 组新往事再测（[结果](round-19-results.md)）。失败记录的推力还在；**「补一段后来的理解，推力变小」没有重现**，判定是未检出：+0.010 [−0.040, 0.060]。下面的正文没有改。
 
 **English summary.** Does a written record of *past, unrelated* failures shift a later choice, and does a later reappraisal weaken that shift? One model (`deepseek-flash`), one fictional character, 4 memory sets, 11 tasks. In round 17 (2,112 calls), replacing three neutral diary entries with three failures raised the rate of choosing the easier option from 0.34 to 0.54 (within-cell difference +0.205, 95% CI [0.055, 0.354]). In round 18 (1,320 calls) the shift appeared again (+0.163 [0.024, 0.301]), and a postscript giving a concrete external cause for the failures reduced it relative to a neutral postscript (+0.140 [0.049, 0.232]). **We rate this evidence as weak:** dropping a single memory set brings the lower bound to 0.0003 in round 17 and below zero (−0.034) in round 18, and the shift is concentrated in one of three task types, which we noticed only after seeing the data. Round 16, a prerequisite check on reading "changed my mind" notes, was inconclusive. Nothing here shows that the model has emotions, or that the result transfers to another model or to the companion itself.
 

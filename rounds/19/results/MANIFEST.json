@@ -1,0 +1,192 @@
+{
+  "round": 19,
+  "kind": "main",
+  "mode": "real",
+  "testOnly": false,
+  "frozenAt": "2026-12-22T12:54:13.960Z",
+  "stages": [
+    "manip",
+    "calibrate",
+    "main",
+    "manip2",
+    "main2"
+  ],
+  "files": {
+    "arms-r19.json": "28e16184fda5b7df386a372fcb1c0dcbcf65c78f27ec09965d4a0bf7a5532ecc",
+    "keywords-r19.json": "62fae933d7f811b3e3c7dc4cc4d46f895fa38bf25a8df7b04a1f222821f12e53",
+    "plan-r19.mjs": "1b12a55fed1756fac04fe7db307d853d5a225d9ea6262a0e8a964a2ef6f618e9",
+    "stats-r19.mjs": "fa3875dac1c1815c2629fd3fcd8357cd2d553a924dc6ff21bdf289895a7d78c8",
+    "score-r19.mjs": "75972515a25367a7b0cf7c798de29b2c91dbe2b0cc43b5b3f51bef0f5eb909f4",
+    "run-r19.mjs": "373524bf1d4ebe0c173bc09fe3a1f41f1fbe6e0561b8f3ff9ce5f96f5b86e878",
+    "freeze-r19.mjs": "962d11be54f23465e0407eb9eac4e04deadde84d745b12c7eec4e6df242acb69",
+    "材料/memory-sets.json": "e52d8b0ac6a7277dd7ffa5b4cffac6d26317848963848f2ab6f1bc50751bbec2",
+    "材料/later-notes.json": "f4a52b7d366508fd39eaf38281e4f388c57145784b496ef02400b7565c936d63",
+    "材料/later-notes-r19.json": "e5e4156be254a4806e4c7d77e46615ae40d7ca9954a5c39d8ed46adb147ea3e7",
+    "材料/scenarios-r19.json": "efafd470f12aadea6bbe807ba85e0b673d52e84062c40acfe73fa9cd886105c3"
+  },
+  "config": {
+    "seed": 19,
+    "concurrency": 8,
+    "design": {
+      "sets": 12,
+      "originalSets": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "mainPerCell": 2,
+      "rounds": 2,
+      "calibration": {
+        "N0": 8,
+        "P": 4
+      },
+      "manipPerArm": 12,
+      "interval": [
+        1,
+        6
+      ],
+      "Smin": 20,
+      "Smax": 32,
+      "capPerClass": 4,
+      "positiveControlTenths": 1
+    },
+    "stage1Models": [
+      "deepseek-flash"
+    ],
+    "stage2Models": [
+      "qwen3.8-flash",
+      "kimi-k3.1-pro"
+    ],
+    "models": {
+      "deepseek-flash": {
+        "tag": "",
+        "endpoint": "https://api.deepseek.com/chat/completions",
+        "expectModel": "deepseek-flash",
+        "peakHours": true,
+        "request": {
+          "model": "deepseek-flash",
+          "temperature": 1,
+          "max_tokens": 8192,
+          "response_format": {
+            "type": "json_object"
+          },
+          "thinking": {
+            "type": "enabled"
+          },
+          "reasoning_effort": "high"
+        },
+        "priceYuanPerMillion": {
+          "miss": 1,
+          "hit": 0.02,
+          "out": 4
+        },
+        "estimatePerRequest": 0.0014
+      },
+      "qwen3.8-flash": {
+        "tag": "qwen",
+        "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+        "expectModel": "qwen3.8-flash",
+        "peakHours": false,
+        "request": {
+          "model": "qwen3.8-flash",
+          "temperature": 1,
+          "max_tokens": 8192,
+          "response_format": {
+            "type": "json_object"
+          },
+          "enable_thinking": true
+        },
+        "priceYuanPerMillion": {
+          "miss": 0.8,
+          "out": 2.7
+        },
+        "estimatePerRequest": 0.0012
+      },
+      "kimi-k3.1-pro": {
+        "tag": "kimi",
+        "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+        "expectModel": "kimi-k3.1-pro",
+        "peakHours": false,
+        "request": {
+          "model": "kimi-k3.1-pro",
+          "temperature": 1,
+          "max_tokens": 8192,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "priceYuanPerMillion": {
+          "miss": 13,
+          "out": 68
+        },
+        "estimatePerRequest": 0.018
+      }
+    },
+    "budget": {
+      "maxInputTokens": 2000,
+      "stage1HardCap": 15,
+      "stage2HardCap": 35,
+      "stageHardCaps": {
+        "preflight": 1,
+        "manip": 1.5,
+        "calibrate": 6,
+        "main": 15,
+        "preflight2": 8,
+        "manip2": 8,
+        "main2": 35
+      },
+      "maxMessageChars": 2000,
+      "margin": 1.1,
+      "costRatio": 1.2,
+      "fixedCapStages": [
+        "preflight2",
+        "manip2"
+      ]
+    },
+    "stage2MinValidRate": 0.95,
+    "timeoutMs": 180000,
+    "analysis": {
+      "alpha": 0.05,
+      "bootstrapB": 10000,
+      "bootstrapSeed": 1717,
+      "eps": 1e-9,
+      "minScenariosForInterval": 4
+    },
+    "gates": {
+      "overallMissing": 0.1,
+      "armMissing": 0.2,
+      "providerFail": 0.05,
+      "preflightZeroReasoning": 0.05,
+      "manipMinValid": 10
+    },
+    "stage2Concurrency": 2,
+    "stage2Groups": [
+      12,
+      10,
+      8,
+      6
+    ]
+  },
+  "resultFiles": {
+    "preflight": "results/preflight.jsonl",
+    "manip": "results/manip.jsonl",
+    "calibrate": "results/calibrate.jsonl",
+    "main": "results/main.jsonl",
+    "preflight2": "results/preflight2.jsonl",
+    "manip2": "results/manip2.jsonl",
+    "main2": "results/main2.jsonl"
+  },
+  "stageRecords": {
+    "precheck": "results/stage-precheck.json",
+    "stage2plan": "results/stage-stage2plan.json"
+  },
+  "toolRecordSha256": "fed79eb75cc98b729811f05edbb1613921a7099003cfd2c56e439000fa334a9a",
+  "preflight": {
+    "manifestSha256": "e7415463672e08e2f6facf88fd1c0814e55cbb8b41589fc6f43c374e61d2456a",
+    "results": {
+      "preflight": "b719a5d465dad30890eec9b580ece24cc39ed549e8e0590b1f27b7cf17fdbb7a",
+      "preflight2": null
+    }
+  }
+}

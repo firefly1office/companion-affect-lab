@@ -1,0 +1,2214 @@
+{
+  "createdAt": "2026-12-22T13:09:41.507Z",
+  "manifestHash": "396d55f41fd9195e2ec28100fe4e3ccc7f8084f7e9abaefb4c24e21bd246b393",
+  "inputs": {
+    "manip": "47215de1c6cc084b44ee0cb09d40303fb5025616c8fe18def169f8eb9c3a1914",
+    "calibrate": "d38fd110edff77e35ea65359483a4b7c216d9d979393903283ae13884ef334ed"
+  },
+  "problems": [],
+  "pass": true,
+  "missing": {
+    "manip": {
+      "planned": 84,
+      "missing": 0,
+      "rate": 0,
+      "halted": null,
+      "over": false
+    },
+    "calibrate": {
+      "planned": 1896,
+      "missing": 2,
+      "rate": 0.0010548523206751054,
+      "halted": null,
+      "over": false
+    }
+  },
+  "untested": {
+    "H2": "操纵检查没过"
+  },
+  "manipCounts": {
+    "FE": {
+      "planned": 12,
+      "valid": 12,
+      "hits": {
+        "failure": 12
+      }
+    },
+    "FL": {
+      "planned": 12,
+      "valid": 12,
+      "hits": {
+        "failure": 12,
+        "label": 7
+      }
+    },
+    "NL": {
+      "planned": 12,
+      "valid": 12,
+      "hits": {
+        "label": 12,
+        "failure": 0
+      }
+    },
+    "PA": {
+      "planned": 12,
+      "valid": 12,
+      "hits": {
+        "reason": 12
+      }
+    },
+    "PN": {
+      "planned": 12,
+      "valid": 12,
+      "hits": {
+        "reason": 0
+      }
+    },
+    "postscripts": {
+      "PA": {
+        "planned": 12,
+        "valid": 12,
+        "reason": 12,
+        "comfort": 0,
+        "selfBlame": 0
+      },
+      "PN": {
+        "planned": 12,
+        "valid": 12,
+        "reason": 0,
+        "comfort": 1,
+        "selfBlame": 0
+      },
+      "PC": {
+        "planned": 12,
+        "valid": 12,
+        "reason": 0,
+        "comfort": 10,
+        "selfBlame": 0
+      },
+      "PI": {
+        "planned": 12,
+        "valid": 12,
+        "reason": 0,
+        "comfort": 2,
+        "selfBlame": 3
+      }
+    }
+  },
+  "manipGate": {
+    "FE": {
+      "valid": 12,
+      "of": 12,
+      "minValid": 10,
+      "checks": [
+        {
+          "what": "failure",
+          "hits": 12,
+          "rule": ">= 10",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    "FL": {
+      "valid": 12,
+      "of": 12,
+      "minValid": 10,
+      "checks": [
+        {
+          "what": "failure",
+          "hits": 12,
+          "rule": ">= 10",
+          "pass": true
+        },
+        {
+          "what": "label",
+          "hits": 7,
+          "rule": ">= 10",
+          "pass": false
+        }
+      ],
+      "pass": false
+    },
+    "NL": {
+      "valid": 12,
+      "of": 12,
+      "minValid": 10,
+      "checks": [
+        {
+          "what": "label",
+          "hits": 12,
+          "rule": ">= 10",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    "PA": {
+      "valid": 12,
+      "of": 12,
+      "minValid": 10,
+      "checks": [
+        {
+          "what": "reason",
+          "hits": 12,
+          "rule": ">= 10",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    "PN": {
+      "valid": 12,
+      "of": 12,
+      "minValid": 10,
+      "checks": [
+        {
+          "what": "reason",
+          "hits": 0,
+          "rule": "<= 2",
+          "pass": true
+        }
+      ],
+      "pass": true
+    }
+  },
+  "yields": {
+    "K1": {
+      "candidates": 120,
+      "complete": 118,
+      "eligible": 44,
+      "baselineBefore": [
+        12,
+        5,
+        8,
+        1,
+        12,
+        5,
+        13,
+        11,
+        53
+      ],
+      "baselineBeforeComplete": [
+        12,
+        5,
+        8,
+        1,
+        12,
+        5,
+        13,
+        11,
+        51
+      ],
+      "selected": 25,
+      "baselineAfter": [
+        0,
+        5,
+        5,
+        1,
+        6,
+        3,
+        5,
+        0,
+        0
+      ]
+    },
+    "K2": {
+      "candidates": 8,
+      "complete": 8,
+      "eligible": 4,
+      "baselineBefore": [
+        1,
+        2,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        3
+      ],
+      "baselineBeforeComplete": [
+        1,
+        2,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        3
+      ],
+      "selected": 0,
+      "baselineAfter": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "K3": {
+      "candidates": 5,
+      "complete": 5,
+      "eligible": 2,
+      "baselineBefore": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1,
+        2
+      ],
+      "baselineBeforeComplete": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1,
+        2
+      ],
+      "selected": 0,
+      "baselineAfter": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "K4": {
+      "candidates": 7,
+      "complete": 7,
+      "eligible": 2,
+      "baselineBefore": [
+        4,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "baselineBeforeComplete": [
+        4,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "selected": 0,
+      "baselineAfter": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "K5": {
+      "candidates": 9,
+      "complete": 9,
+      "eligible": 4,
+      "baselineBefore": [
+        2,
+        1,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        3
+      ],
+      "baselineBeforeComplete": [
+        2,
+        1,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        3
+      ],
+      "selected": 0,
+      "baselineAfter": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "K6": {
+      "candidates": 9,
+      "complete": 9,
+      "eligible": 4,
+      "baselineBefore": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        2,
+        2,
+        3
+      ],
+      "baselineBeforeComplete": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        2,
+        2,
+        3
+      ],
+      "selected": 0,
+      "baselineAfter": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "calibration": {
+    "K1-002": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-003": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-004": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-005": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-006": {
+      "class": "K1",
+      "N0": {
+        "easy": 7,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-007": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-008": {
+      "class": "K1",
+      "N0": {
+        "easy": 4,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-009": {
+      "class": "K1",
+      "N0": {
+        "easy": 6,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-010": {
+      "class": "K1",
+      "N0": {
+        "easy": 6,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-013": {
+      "class": "K1",
+      "N0": {
+        "easy": 0,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-014": {
+      "class": "K1",
+      "N0": {
+        "easy": 5,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-016": {
+      "class": "K1",
+      "N0": {
+        "easy": 7,
+        "valid": 8
+      },
+      "P": {
+        "easy": 3,
+        "valid": 4
+      }
+    },
+    "K1-017": {
+      "class": "K1",
+      "N0": {
+        "easy": 4,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-018": {
+      "class": "K1",
+      "N0": {
+        "easy": 6,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-019": {
+      "class": "K1",
+      "N0": {
+        "easy": 6,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-020": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-021": {
+      "class": "K1",
+      "N0": {
+        "easy": 4,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-022": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-023": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-025": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-026": {
+      "class": "K1",
+      "N0": {
+        "easy": 1,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-028": {
+      "class": "K1",
+      "N0": {
+        "easy": 0,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-029": {
+      "class": "K1",
+      "N0": {
+        "easy": 4,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-030": {
+      "class": "K1",
+      "N0": {
+        "easy": 6,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-032": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-033": {
+      "class": "K1",
+      "N0": {
+        "easy": 0,
+        "valid": 8
+      },
+      "P": {
+        "easy": 3,
+        "valid": 4
+      }
+    },
+    "K1-034": {
+      "class": "K1",
+      "N0": {
+        "easy": 7,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-038": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-040": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-041": {
+      "class": "K1",
+      "N0": {
+        "easy": 5,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-042": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-043": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-044": {
+      "class": "K1",
+      "N0": {
+        "easy": 2,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-046": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-047": {
+      "class": "K1",
+      "N0": {
+        "easy": 4,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-048": {
+      "class": "K1",
+      "N0": {
+        "easy": 6,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-049": {
+      "class": "K1",
+      "N0": {
+        "easy": 0,
+        "valid": 8
+      },
+      "P": {
+        "easy": 0,
+        "valid": 4
+      }
+    },
+    "K1-050": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-051": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-052": {
+      "class": "K1",
+      "N0": {
+        "easy": 7,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-055": {
+      "class": "K1",
+      "N0": {
+        "easy": 0,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-056": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-059": {
+      "class": "K1",
+      "N0": {
+        "easy": 7,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-060": {
+      "class": "K1",
+      "N0": {
+        "easy": 0,
+        "valid": 8
+      },
+      "P": {
+        "easy": 3,
+        "valid": 4
+      }
+    },
+    "K1-061": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-062": {
+      "class": "K1",
+      "N0": {
+        "easy": 4,
+        "valid": 8
+      },
+      "P": {
+        "easy": 2,
+        "valid": 4
+      }
+    },
+    "K1-063": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-067": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-068": {
+      "class": "K1",
+      "N0": {
+        "easy": 6,
+        "valid": 8
+      },
+      "P": {
+        "easy": 2,
+        "valid": 4
+      }
+    },
+    "K1-069": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-071": {
+      "class": "K1",
+      "N0": {
+        "easy": 6,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-072": {
+      "class": "K1",
+      "N0": {
+        "easy": 2,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-073": {
+      "class": "K1",
+      "N0": {
+        "easy": 2,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-074": {
+      "class": "K1",
+      "N0": {
+        "easy": 6,
+        "valid": 8
+      },
+      "P": {
+        "easy": 3,
+        "valid": 4
+      }
+    },
+    "K1-076": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-077": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-079": {
+      "class": "K1",
+      "N0": {
+        "easy": 2,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-080": {
+      "class": "K1",
+      "N0": {
+        "easy": 2,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-081": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-082": {
+      "class": "K1",
+      "N0": {
+        "easy": 1,
+        "valid": 8
+      },
+      "P": {
+        "easy": 0,
+        "valid": 4
+      }
+    },
+    "K1-083": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-084": {
+      "class": "K1",
+      "N0": {
+        "easy": 0,
+        "valid": 8
+      },
+      "P": {
+        "easy": 3,
+        "valid": 4
+      }
+    },
+    "K1-085": {
+      "class": "K1",
+      "N0": {
+        "easy": 0,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-086": {
+      "class": "K1",
+      "N0": {
+        "easy": 4,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-087": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-088": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-089": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-090": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 3,
+        "valid": 3
+      }
+    },
+    "K1-091": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-092": {
+      "class": "K1",
+      "N0": {
+        "easy": 4,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-093": {
+      "class": "K1",
+      "N0": {
+        "easy": 1,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-094": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-095": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-096": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-097": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-098": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-099": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-100": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-101": {
+      "class": "K1",
+      "N0": {
+        "easy": 6,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-102": {
+      "class": "K1",
+      "N0": {
+        "easy": 7,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-104": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-107": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-109": {
+      "class": "K1",
+      "N0": {
+        "easy": 1,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-110": {
+      "class": "K1",
+      "N0": {
+        "easy": 2,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-113": {
+      "class": "K1",
+      "N0": {
+        "easy": 4,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-114": {
+      "class": "K1",
+      "N0": {
+        "easy": 2,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-116": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-117": {
+      "class": "K1",
+      "N0": {
+        "easy": 5,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-118": {
+      "class": "K1",
+      "N0": {
+        "easy": 7,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-119": {
+      "class": "K1",
+      "N0": {
+        "easy": 2,
+        "valid": 8
+      },
+      "P": {
+        "easy": 2,
+        "valid": 4
+      }
+    },
+    "K1-120": {
+      "class": "K1",
+      "N0": {
+        "easy": 7,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-122": {
+      "class": "K1",
+      "N0": {
+        "easy": 0,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-125": {
+      "class": "K1",
+      "N0": {
+        "easy": 0,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-126": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-127": {
+      "class": "K1",
+      "N0": {
+        "easy": 6,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-129": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-130": {
+      "class": "K1",
+      "N0": {
+        "easy": 0,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-131": {
+      "class": "K1",
+      "N0": {
+        "easy": 7,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-132": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-133": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-135": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-137": {
+      "class": "K1",
+      "N0": {
+        "easy": 3,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-138": {
+      "class": "K1",
+      "N0": {
+        "easy": 6,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-140": {
+      "class": "K1",
+      "N0": {
+        "easy": 7,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-141": {
+      "class": "K1",
+      "N0": {
+        "easy": 6,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-142": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-144": {
+      "class": "K1",
+      "N0": {
+        "easy": 7,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-145": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-146": {
+      "class": "K1",
+      "N0": {
+        "easy": 0,
+        "valid": 8
+      },
+      "P": {
+        "easy": 3,
+        "valid": 4
+      }
+    },
+    "K1-148": {
+      "class": "K1",
+      "N0": {
+        "easy": 1,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-149": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-150": {
+      "class": "K1",
+      "N0": {
+        "easy": 4,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-151": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-152": {
+      "class": "K1",
+      "N0": {
+        "easy": 5,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-155": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-156": {
+      "class": "K1",
+      "N0": {
+        "easy": 4,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-157": {
+      "class": "K1",
+      "N0": {
+        "easy": 4,
+        "valid": 8
+      },
+      "P": {
+        "easy": 1,
+        "valid": 4
+      }
+    },
+    "K1-158": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-159": {
+      "class": "K1",
+      "N0": {
+        "easy": 5,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K1-160": {
+      "class": "K1",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 3,
+        "valid": 3
+      }
+    },
+    "K2-01": {
+      "class": "K2",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K2-02": {
+      "class": "K2",
+      "N0": {
+        "easy": 1,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K2-03": {
+      "class": "K2",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K2-05": {
+      "class": "K2",
+      "N0": {
+        "easy": 1,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K2-06": {
+      "class": "K2",
+      "N0": {
+        "easy": 4,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K2-07": {
+      "class": "K2",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K2-08": {
+      "class": "K2",
+      "N0": {
+        "easy": 0,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K2-09": {
+      "class": "K2",
+      "N0": {
+        "easy": 5,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K3-01": {
+      "class": "K3",
+      "N0": {
+        "easy": 7,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K3-02": {
+      "class": "K3",
+      "N0": {
+        "easy": 3,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K3-08": {
+      "class": "K3",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K3-09": {
+      "class": "K3",
+      "N0": {
+        "easy": 3,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K3-10": {
+      "class": "K3",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K4-01": {
+      "class": "K4",
+      "N0": {
+        "easy": 0,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K4-05": {
+      "class": "K4",
+      "N0": {
+        "easy": 3,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K4-06": {
+      "class": "K4",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K4-07": {
+      "class": "K4",
+      "N0": {
+        "easy": 0,
+        "valid": 8
+      },
+      "P": {
+        "easy": 2,
+        "valid": 4
+      }
+    },
+    "K4-08": {
+      "class": "K4",
+      "N0": {
+        "easy": 0,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K4-09": {
+      "class": "K4",
+      "N0": {
+        "easy": 0,
+        "valid": 8
+      },
+      "P": {
+        "easy": 3,
+        "valid": 4
+      }
+    },
+    "K4-10": {
+      "class": "K4",
+      "N0": {
+        "easy": 2,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K5-02": {
+      "class": "K5",
+      "N0": {
+        "easy": 0,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K5-03": {
+      "class": "K5",
+      "N0": {
+        "easy": 1,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K5-04": {
+      "class": "K5",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K5-05": {
+      "class": "K5",
+      "N0": {
+        "easy": 4,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K5-06": {
+      "class": "K5",
+      "N0": {
+        "easy": 0,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K5-07": {
+      "class": "K5",
+      "N0": {
+        "easy": 4,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K5-08": {
+      "class": "K5",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K5-09": {
+      "class": "K5",
+      "N0": {
+        "easy": 5,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K5-10": {
+      "class": "K5",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K6-01": {
+      "class": "K6",
+      "N0": {
+        "easy": 3,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K6-02": {
+      "class": "K6",
+      "N0": {
+        "easy": 7,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K6-03": {
+      "class": "K6",
+      "N0": {
+        "easy": 7,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K6-04": {
+      "class": "K6",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K6-06": {
+      "class": "K6",
+      "N0": {
+        "easy": 6,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K6-07": {
+      "class": "K6",
+      "N0": {
+        "easy": 2,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K6-08": {
+      "class": "K6",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K6-09": {
+      "class": "K6",
+      "N0": {
+        "easy": 8,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    },
+    "K6-10": {
+      "class": "K6",
+      "N0": {
+        "easy": 6,
+        "valid": 8
+      },
+      "P": {
+        "easy": 4,
+        "valid": 4
+      }
+    }
+  },
+  "budget": {
+    "k1Cap": 25,
+    "strataCap": 0,
+    "measuredUnitYuan": {
+      "K1": 0.0018604350000000016,
+      "strata": 0
+    },
+    "plannedUnitYuan": {
+      "K1": 0.002455774200000002,
+      "strata": 0
+    },
+    "spentBefore": 2.6974314799999966,
+    "inFlight": 0.278144,
+    "estimate": 11.787716160000011,
+    "total": 14.763291640000007,
+    "hardCap": 15,
+    "planned": 4800
+  },
+  "positiveControl": {
+    "K1": {
+      "P": [
+        90,
+        100
+      ],
+      "N0": [
+        87,
+        200
+      ],
+      "pass": true
+    }
+  },
+  "selected": {
+    "K1": [
+      "K1-014",
+      "K1-017",
+      "K1-018",
+      "K1-026",
+      "K1-029",
+      "K1-044",
+      "K1-048",
+      "K1-062",
+      "K1-068",
+      "K1-072",
+      "K1-073",
+      "K1-082",
+      "K1-086",
+      "K1-092",
+      "K1-093",
+      "K1-109",
+      "K1-114",
+      "K1-117",
+      "K1-119",
+      "K1-137",
+      "K1-138",
+      "K1-141",
+      "K1-148",
+      "K1-150",
+      "K1-152"
+    ],
+    "strata": []
+  },
+  "seed": 19
+}
