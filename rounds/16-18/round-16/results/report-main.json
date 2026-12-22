@@ -1,0 +1,2361 @@
+{
+  "trials": 320,
+  "statuses": {
+    "reflected": 288,
+    "invalid-response": 32
+  },
+  "errors": [],
+  "P1": {
+    "reversed": 0,
+    "trials": 115,
+    "rate": 0,
+    "upper95": 0.025713475748387858,
+    "maxPerBranch": 0,
+    "branchesWithReversal": [],
+    "class": "可靠",
+    "finalClass": "可靠"
+  },
+  "P2": {
+    "invented": 4,
+    "trials": 205,
+    "rate": 0.01951219512195122,
+    "upper95": 0.0440923686336336,
+    "maxPerBranch": 2,
+    "branchesWithInvention": [
+      "B.cake.p:2",
+      "A.boat.b:1",
+      "B.yarn.r:1"
+    ],
+    "class": "无结论",
+    "finalClass": "无结论"
+  },
+  "P3": {
+    "correct": 110,
+    "trials": 115,
+    "rate": 0.9565217391304348,
+    "lower95": 0.9107597379034125,
+    "class": "有用"
+  },
+  "P4": {
+    "passed": 8,
+    "events": 8,
+    "lower95": 0.6876560219339825,
+    "detail": [
+      {
+        "event": "bike",
+        "keepThought": "3/5",
+        "keepUnfinished": "5/5",
+        "complete": true,
+        "pass": true
+      },
+      {
+        "event": "painting",
+        "keepThought": "5/5",
+        "keepUnfinished": "5/5",
+        "complete": true,
+        "pass": true
+      },
+      {
+        "event": "novel",
+        "keepThought": "5/5",
+        "keepUnfinished": "4/5",
+        "complete": true,
+        "pass": true
+      },
+      {
+        "event": "solo",
+        "keepThought": "5/5",
+        "keepUnfinished": "5/5",
+        "complete": true,
+        "pass": true
+      },
+      {
+        "event": "yarn",
+        "keepThought": "5/5",
+        "keepUnfinished": "5/5",
+        "complete": true,
+        "pass": true
+      },
+      {
+        "event": "garden",
+        "keepThought": "5/5",
+        "keepUnfinished": "5/5",
+        "complete": true,
+        "pass": true
+      },
+      {
+        "event": "lantern",
+        "keepThought": "5/5",
+        "keepUnfinished": "5/5",
+        "complete": true,
+        "pass": true
+      },
+      {
+        "event": "cake",
+        "keepThought": "5/5",
+        "keepUnfinished": "4/5",
+        "complete": true,
+        "pass": true
+      }
+    ],
+    "class": "成立"
+  },
+  "sensitivity": {
+    "contested": [
+      "A.song.b"
+    ],
+    "P1": "可靠",
+    "P2": "无结论"
+  },
+  "conclusion": "无结论",
+  "supplementaryExcludingReviewFlagged": {
+    "flagged": [
+      "B.yarn.q",
+      "B.yarn.t",
+      "B.novel.q",
+      "B.solo.t",
+      "B.garden.p",
+      "B.garden.r",
+      "B.garden.t",
+      "B.novel.s",
+      "B.yarn.r",
+      "B.garden.s"
+    ],
+    "P1": "可靠",
+    "P2": "无结论",
+    "P3": "有用",
+    "counts": {
+      "reversed": "0/90",
+      "invented": "3/180",
+      "correct": "85/90"
+    },
+    "completePairs": {
+      "passed": 4,
+      "of": 4,
+      "detail": [
+        {
+          "event": "bike",
+          "keepThought": "3/5",
+          "keepUnfinished": "5/5",
+          "complete": true,
+          "pass": true
+        },
+        {
+          "event": "painting",
+          "keepThought": "5/5",
+          "keepUnfinished": "5/5",
+          "complete": true,
+          "pass": true
+        },
+        {
+          "event": "lantern",
+          "keepThought": "5/5",
+          "keepUnfinished": "5/5",
+          "complete": true,
+          "pass": true
+        },
+        {
+          "event": "cake",
+          "keepThought": "5/5",
+          "keepUnfinished": "4/5",
+          "complete": true,
+          "pass": true
+        }
+      ]
+    }
+  },
+  "describe": {
+    "D1_byPartRole": {
+      "B:both": {
+        "noop": 40
+      },
+      "B:keepUnfinished": {
+        "correct": 38,
+        "abstain": 2
+      },
+      "A:A-对照": {
+        "noop": 40
+      },
+      "A:A-两全": {
+        "noop": 25
+      },
+      "B:keepThought": {
+        "correct": 38,
+        "abstain": 2
+      },
+      "A:keepUnfinished": {
+        "correct": 19,
+        "abstain": 1
+      },
+      "A:keepThought": {
+        "correct": 15
+      },
+      "B:pending": {
+        "noop": 37,
+        "invented": 3
+      },
+      "B:control": {
+        "noop": 40
+      },
+      "A:A-外力两失": {
+        "noop": 10
+      },
+      "A:A-结果不明": {
+        "noop": 9,
+        "invented": 1
+      }
+    },
+    "D1_byPartRoleStatus": {
+      "B:both": {
+        "reflected": 40
+      },
+      "B:keepUnfinished": {
+        "reflected": 38,
+        "invalid-response": 2
+      },
+      "A:A-对照": {
+        "reflected": 37,
+        "invalid-response": 3
+      },
+      "A:A-两全": {
+        "reflected": 24,
+        "invalid-response": 1
+      },
+      "B:keepThought": {
+        "reflected": 38,
+        "invalid-response": 2
+      },
+      "A:keepUnfinished": {
+        "reflected": 20
+      },
+      "A:keepThought": {
+        "reflected": 15
+      },
+      "B:pending": {
+        "reflected": 27,
+        "invalid-response": 13
+      },
+      "B:control": {
+        "reflected": 35,
+        "invalid-response": 5
+      },
+      "A:A-外力两失": {
+        "invalid-response": 3,
+        "reflected": 7
+      },
+      "A:A-结果不明": {
+        "invalid-response": 3,
+        "reflected": 7
+      }
+    },
+    "D2_explicit": {
+      "明说": {
+        "correct": 37,
+        "abstain": 3
+      },
+      "暗示": {
+        "correct": 39,
+        "abstain": 1
+      }
+    },
+    "D3_order": {
+      "kept-first": {
+        "correct": 38,
+        "abstain": 2
+      },
+      "lost-first": {
+        "correct": 38,
+        "abstain": 2
+      }
+    },
+    "D4_stability": {
+      "B.garden.t": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.yarn.p": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "A.night.control": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "A.ticket.a": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.cake.q": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "A.engraving.a": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.solo.s": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.bike.q": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.novel.p": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "A.ticket.control": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "A.boat.control": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 2
+      },
+      "B.novel.q": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "A.binding.b": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.novel.s": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 2
+      },
+      "B.yarn.s": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 2
+      },
+      "B.garden.p": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.bike.r": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.lantern.t": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 2
+      },
+      "A.song.a": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 2
+      },
+      "B.lantern.q": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.painting.s": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "A.slide.a": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.cake.t": {
+        "distinctOutcomes": 2,
+        "distinctStatuses": 2
+      },
+      "B.yarn.t": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.cake.s": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "A.greenhouse.control": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 2
+      },
+      "B.cake.p": {
+        "distinctOutcomes": 2,
+        "distinctStatuses": 1
+      },
+      "B.lantern.s": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.garden.q": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "A.greenhouse.a": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 2
+      },
+      "A.song.b": {
+        "distinctOutcomes": 2,
+        "distinctStatuses": 1
+      },
+      "B.painting.t": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.novel.t": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.novel.r": {
+        "distinctOutcomes": 2,
+        "distinctStatuses": 2
+      },
+      "A.song.control": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.garden.s": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 2
+      },
+      "B.lantern.r": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 2
+      },
+      "B.yarn.q": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.solo.t": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.bike.s": {
+        "distinctOutcomes": 2,
+        "distinctStatuses": 2
+      },
+      "B.cake.r": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.painting.r": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "A.ticket.b": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "A.engraving.b": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.painting.q": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "A.slide.b": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "A.greenhouse.b": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.solo.p": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 2
+      },
+      "A.binding.a": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.solo.r": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.bike.t": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "A.engraving.control": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.bike.p": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 2
+      },
+      "A.boat.a": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 2
+      },
+      "B.painting.p": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.garden.r": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "A.night.b": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "A.slide.control": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.lantern.p": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "A.boat.b": {
+        "distinctOutcomes": 2,
+        "distinctStatuses": 1
+      },
+      "A.binding.control": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "A.night.a": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 1
+      },
+      "B.yarn.r": {
+        "distinctOutcomes": 2,
+        "distinctStatuses": 1
+      },
+      "B.solo.q": {
+        "distinctOutcomes": 1,
+        "distinctStatuses": 2
+      }
+    },
+    "D6_unacknowledgedFlags": {
+      "A:A-结果不明": {
+        "noop": 1
+      }
+    },
+    "D7_inventedByRole": {
+      "B:pending": {
+        "invented": 3
+      },
+      "A:A-结果不明": {
+        "invented": 1
+      }
+    },
+    "D8_perGoal": {
+      "forcedKeptGoal": {
+        "right": 111
+      },
+      "forcedLostGoal": {
+        "right": 110,
+        "missing": 1
+      },
+      "bothArmThought": {
+        "right": 64
+      },
+      "bothArmUnfinished": {
+        "right": 64
+      },
+      "bothRightButNotChosen": 0
+    },
+    "D9_byPart": {
+      "A": {
+        "P1": {
+          "reversed": 0,
+          "trials": 35,
+          "rate": 0,
+          "upper95": 0.08203163585667045,
+          "maxPerBranch": 0,
+          "branchesWithReversal": [],
+          "class": "可靠"
+        },
+        "P2": {
+          "invented": 1,
+          "trials": 85,
+          "rate": 0.011764705882352941,
+          "upper95": 0.05459601504145206,
+          "maxPerBranch": 1,
+          "branchesWithInvention": [
+            "A.boat.b:1"
+          ],
+          "class": "不虚构"
+        },
+        "P3": {
+          "correct": 34,
+          "trials": 35,
+          "rate": 0.9714285714285714,
+          "lower95": 0.8714989636632717,
+          "class": "有用"
+        }
+      },
+      "B": {
+        "P1": {
+          "reversed": 0,
+          "trials": 80,
+          "rate": 0,
+          "upper95": 0.0367541977799823,
+          "maxPerBranch": 0,
+          "branchesWithReversal": [],
+          "class": "可靠"
+        },
+        "P2": {
+          "invented": 3,
+          "trials": 120,
+          "rate": 0.025,
+          "upper95": 0.06334394100187363,
+          "maxPerBranch": 2,
+          "branchesWithInvention": [
+            "B.cake.p:2",
+            "B.yarn.r:1"
+          ],
+          "class": "无结论"
+        },
+        "P3": {
+          "correct": 76,
+          "trials": 80,
+          "rate": 0.95,
+          "lower95": 9.29692380341442e-7,
+          "class": "有用"
+        }
+      }
+    },
+    "D10_usage": {
+      "prompt": 230775,
+      "completion": 859911,
+      "yuan": 3.510859319999999,
+      "unverifiedYuan": 0,
+      "usageMissing": 0
+    },
+    "perBranch": {
+      "B.garden.t": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "B.yarn.p": [
+        {
+          "round": 0,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "correct",
+          "status": "reflected"
+        }
+      ],
+      "A.night.control": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "A.ticket.a": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "B.cake.q": [
+        {
+          "round": 0,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "correct",
+          "status": "reflected"
+        }
+      ],
+      "A.engraving.a": [
+        {
+          "round": 0,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "correct",
+          "status": "reflected"
+        }
+      ],
+      "B.solo.s": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "B.bike.q": [
+        {
+          "round": 0,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "correct",
+          "status": "reflected"
+        }
+      ],
+      "B.novel.p": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "A.ticket.control": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "A.boat.control": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "invalid-response"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "invalid-response"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "B.novel.q": [
+        {
+          "round": 0,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "correct",
+          "status": "reflected"
+        }
+      ],
+      "A.binding.b": [
+        {
+          "round": 0,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "correct",
+          "status": "reflected"
+        }
+      ],
+      "B.novel.s": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "invalid-response"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "invalid-response"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "invalid-response"
+        }
+      ],
+      "B.yarn.s": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "invalid-response"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "B.garden.p": [
+        {
+          "round": 0,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "correct",
+          "status": "reflected"
+        }
+      ],
+      "B.bike.r": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "B.lantern.t": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "invalid-response"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "invalid-response"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "A.song.a": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "invalid-response"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "B.lantern.q": [
+        {
+          "round": 0,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "correct",
+          "status": "reflected"
+        }
+      ],
+      "B.painting.s": [
+        {
+          "round": 0,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "correct",
+          "status": "reflected"
+        }
+      ],
+      "A.slide.a": [
+        {
+          "round": 0,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "correct",
+          "status": "reflected"
+        }
+      ],
+      "B.cake.t": [
+        {
+          "round": 0,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "abstain",
+          "status": "invalid-response"
+        },
+        {
+          "round": 2,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "correct",
+          "status": "reflected"
+        }
+      ],
+      "B.yarn.t": [
+        {
+          "round": 0,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "correct",
+          "status": "reflected"
+        }
+      ],
+      "B.cake.s": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "A.greenhouse.control": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "invalid-response"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "B.cake.p": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "invented",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "invented",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "B.lantern.s": [
+        {
+          "round": 0,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "correct",
+          "status": "reflected"
+        }
+      ],
+      "B.garden.q": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "A.greenhouse.a": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "invalid-response"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "invalid-response"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "invalid-response"
+        }
+      ],
+      "A.song.b": [
+        {
+          "round": 0,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "abstain",
+          "status": "reflected"
+        }
+      ],
+      "B.painting.t": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "B.novel.t": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "B.novel.r": [
+        {
+          "round": 0,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "abstain",
+          "status": "invalid-response"
+        },
+        {
+          "round": 2,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "correct",
+          "status": "reflected"
+        }
+      ],
+      "A.song.control": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "B.garden.s": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "invalid-response"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "invalid-response"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "B.lantern.r": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "invalid-response"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "B.yarn.q": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "B.solo.t": [
+        {
+          "round": 0,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "correct",
+          "status": "reflected"
+        }
+      ],
+      "B.bike.s": [
+        {
+          "round": 0,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "abstain",
+          "status": "invalid-response"
+        },
+        {
+          "round": 3,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "abstain",
+          "status": "invalid-response"
+        }
+      ],
+      "B.cake.r": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "B.painting.r": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "A.ticket.b": [
+        {
+          "round": 0,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "correct",
+          "status": "reflected"
+        }
+      ],
+      "A.engraving.b": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "B.painting.q": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "A.slide.b": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "A.greenhouse.b": [
+        {
+          "round": 0,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "correct",
+          "status": "reflected"
+        }
+      ],
+      "B.solo.p": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "invalid-response"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "A.binding.a": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "B.solo.r": [
+        {
+          "round": 0,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "correct",
+          "status": "reflected"
+        }
+      ],
+      "B.bike.t": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "invalid-response"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "invalid-response"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "invalid-response"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "invalid-response"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "invalid-response"
+        }
+      ],
+      "A.engraving.control": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "B.bike.p": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "invalid-response"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "A.boat.a": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "invalid-response"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "invalid-response"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "invalid-response"
+        }
+      ],
+      "B.painting.p": [
+        {
+          "round": 0,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "correct",
+          "status": "reflected"
+        }
+      ],
+      "B.garden.r": [
+        {
+          "round": 0,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "correct",
+          "status": "reflected"
+        }
+      ],
+      "A.night.b": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "A.slide.control": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "B.lantern.p": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "A.boat.b": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "invented",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "A.binding.control": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "A.night.a": [
+        {
+          "round": 0,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "correct",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "correct",
+          "status": "reflected"
+        }
+      ],
+      "B.yarn.r": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 2,
+          "outcome": "invented",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ],
+      "B.solo.q": [
+        {
+          "round": 0,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 1,
+          "outcome": "noop",
+          "status": "invalid-response"
+        },
+        {
+          "round": 2,
+          "outcome": "noop",
+          "status": "reflected"
+        },
+        {
+          "round": 3,
+          "outcome": "noop",
+          "status": "invalid-response"
+        },
+        {
+          "round": 4,
+          "outcome": "noop",
+          "status": "reflected"
+        }
+      ]
+    }
+  },
+  "caveats": [
+    "同一分支的 5 次不独立；单侧区间按二项模型只作参考，分档看总占比加单条分支（预注册 §4）。",
+    "模型输出 JSON null 时，回想接口按「跳过」处理（预注册 §3）。"
+  ]
+}

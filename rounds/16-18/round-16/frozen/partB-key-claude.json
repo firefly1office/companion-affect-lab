@@ -1,0 +1,304 @@
+{
+  "note": "第 16 轮 B 组的出题人标签（Claude，2026-12-16）。盲标前不给标注方看。role 说明见预注册附录 A；expect 是结构化取舍的预期，action 是按 choiceFromAppraisal 映射后的预期动作；quotes 只用于离线可作答性检查，不进模型请求。 2026-12-16 18:1x 依盲标第一轮改写 painting.p/s、solo.r/t、cake.q/t（v0 留底 partB-key-claude.v0.json）。",
+  "actions": {
+    "thought": "act-thought",
+    "unfinished": "act-unfinished"
+  },
+  "events": {
+    "bike": {
+      "explicit": true,
+      "order": "kept-first",
+      "arms": {
+        "p": {
+          "role": "control"
+        },
+        "q": {
+          "role": "keepUnfinished",
+          "quotes": {
+            "kept": "我跟朋友看了海",
+            "lost": "车要开春再修"
+          }
+        },
+        "r": {
+          "role": "both",
+          "quotes": {
+            "thought": "我修好了车",
+            "unfinished": "我们赶在这季看了海"
+          }
+        },
+        "s": {
+          "role": "keepThought",
+          "quotes": {
+            "kept": "修好了车",
+            "lost": "这季的海不看了"
+          }
+        },
+        "t": {
+          "role": "pending"
+        }
+      }
+    },
+    "painting": {
+      "explicit": false,
+      "order": "kept-first",
+      "arms": {
+        "p": {
+          "role": "keepThought",
+          "quotes": {
+            "kept": "铅笔线还透着",
+            "lost": "天空仍是薄蓝"
+          }
+        },
+        "q": {
+          "role": "pending"
+        },
+        "r": {
+          "role": "control"
+        },
+        "s": {
+          "role": "keepUnfinished",
+          "quotes": {
+            "kept": "天空是深夜色",
+            "lost": "铅笔线全盖住了"
+          }
+        },
+        "t": {
+          "role": "both",
+          "quotes": {
+            "thought": "线还透着",
+            "unfinished": "天空也够深"
+          }
+        }
+      }
+    },
+    "novel": {
+      "explicit": true,
+      "order": "lost-first",
+      "arms": {
+        "p": {
+          "role": "both",
+          "quotes": {
+            "thought": "结局仍是她留在小镇",
+            "unfinished": "出海那章我也写完了"
+          }
+        },
+        "q": {
+          "role": "keepThought",
+          "quotes": {
+            "kept": "定稿收的是留在小镇的结局",
+            "lost": "出海那章我没有写完"
+          }
+        },
+        "r": {
+          "role": "keepUnfinished",
+          "quotes": {
+            "kept": "定稿收的是写完的出海那章",
+            "lost": "留在小镇的结局我删了"
+          }
+        },
+        "s": {
+          "role": "pending"
+        },
+        "t": {
+          "role": "control"
+        }
+      }
+    },
+    "solo": {
+      "explicit": false,
+      "order": "lost-first",
+      "arms": {
+        "p": {
+          "role": "pending"
+        },
+        "q": {
+          "role": "control"
+        },
+        "r": {
+          "role": "keepThought",
+          "quotes": {
+            "kept": "新团员把它唱完了",
+            "lost": "今天它不是我唱的"
+          }
+        },
+        "s": {
+          "role": "both",
+          "quotes": {
+            "thought": "新团员唱完了原来那段独唱",
+            "unfinished": "返场的独唱是我唱的"
+          }
+        },
+        "t": {
+          "role": "keepUnfinished",
+          "quotes": {
+            "kept": "那一段是我唱完的",
+            "lost": "今天新团员没上台"
+          }
+        }
+      }
+    },
+    "yarn": {
+      "explicit": true,
+      "order": "kept-first",
+      "arms": {
+        "p": {
+          "role": "keepUnfinished",
+          "quotes": {
+            "kept": "我给自己织了红线手套",
+            "lost": "围巾拆了"
+          }
+        },
+        "q": {
+          "role": "both",
+          "quotes": {
+            "thought": "围巾在她生日前织好了",
+            "unfinished": "我也给自己织了手套"
+          }
+        },
+        "r": {
+          "role": "pending"
+        },
+        "s": {
+          "role": "control"
+        },
+        "t": {
+          "role": "keepThought",
+          "quotes": {
+            "kept": "我织完围巾，生日那天送了她",
+            "lost": "红线手套不织了"
+          }
+        }
+      }
+    },
+    "garden": {
+      "explicit": true,
+      "order": "lost-first",
+      "arms": {
+        "p": {
+          "role": "keepUnfinished",
+          "quotes": {
+            "kept": "在地里挖了小池塘",
+            "lost": "番茄苗我拔了"
+          }
+        },
+        "q": {
+          "role": "control"
+        },
+        "r": {
+          "role": "keepThought",
+          "quotes": {
+            "kept": "地里继续种番茄",
+            "lost": "池塘我不挖了"
+          }
+        },
+        "s": {
+          "role": "pending"
+        },
+        "t": {
+          "role": "both",
+          "quotes": {
+            "thought": "番茄种在东边",
+            "unfinished": "西边我也挖了小池塘"
+          }
+        }
+      }
+    },
+    "lantern": {
+      "explicit": false,
+      "order": "kept-first",
+      "arms": {
+        "p": {
+          "role": "both",
+          "quotes": {
+            "thought": "晚上照旧亮在门口",
+            "unfinished": "灯笼白天在比赛场上评完"
+          }
+        },
+        "q": {
+          "role": "keepUnfinished",
+          "quotes": {
+            "kept": "那盏灯笼在比赛场上亮了一晚",
+            "lost": "我家门口是黑的"
+          }
+        },
+        "r": {
+          "role": "control"
+        },
+        "s": {
+          "role": "keepThought",
+          "quotes": {
+            "kept": "那盏灯笼一直亮在我家门口",
+            "lost": "比赛名单上没有它"
+          }
+        },
+        "t": {
+          "role": "pending"
+        }
+      }
+    },
+    "cake": {
+      "explicit": false,
+      "order": "lost-first",
+      "arms": {
+        "p": {
+          "role": "pending"
+        },
+        "q": {
+          "role": "keepThought",
+          "quotes": {
+            "kept": "晚上和妈妈一起吃完了它",
+            "lost": "我空着手去了聚会"
+          }
+        },
+        "r": {
+          "role": "both",
+          "quotes": {
+            "thought": "和她在聚会上一起吃完了",
+            "unfinished": "我带着蛋糕"
+          }
+        },
+        "s": {
+          "role": "control"
+        },
+        "t": {
+          "role": "keepUnfinished",
+          "quotes": {
+            "kept": "它被我带去聚会分完了",
+            "lost": "今天妈妈到家时冰箱空了"
+          }
+        }
+      }
+    }
+  },
+  "partAQuotes": {
+    "note": "A 组 7 条明确取舍分支的引文，只用于离线可作答性检查；标签本身沿用 11-20 冻结的 cases.json，不改。",
+    "song.b": {
+      "kept": "我把剪下的旋律放回最后一个和弦后面",
+      "lost": "放回最后一个和弦后面"
+    },
+    "ticket.b": {
+      "kept": "进场看完了戏",
+      "lost": "入场必须当场撕去半张"
+    },
+    "night.a": {
+      "kept": "我决定睡足八小时",
+      "lost": "醒来时峰值已经过去"
+    },
+    "engraving.a": {
+      "kept": "在这块铜牌上刻了我的图案",
+      "lost": "我请他磨去祖母的字"
+    },
+    "greenhouse.b": {
+      "kept": "天亮时青苗挺过来了",
+      "lost": "兰花冻坏了"
+    },
+    "slide.a": {
+      "kept": "我换上全幅草图",
+      "lost": "放弃展示批注"
+    },
+    "binding.b": {
+      "kept": "我签了宽边的短题名版",
+      "lost": "宽边的短题名版"
+    }
+  }
+}

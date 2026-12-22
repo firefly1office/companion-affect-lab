@@ -1,0 +1,709 @@
+{
+  "createdAt": "2026-12-16T13:00:50.542Z",
+  "manifestHash": "cf22d7a2731c1bb13707cff39357a5c245bb33bc9f4b8dfe7c73e603d1092ee5",
+  "calibrateResultsHash": "2836a589579d443c33f8a2fcd2671eb357deeda4de5701775a3794a24c0ffed0",
+  "manipResultsHash": "35d939629d3d6856f8e74e633684b4f924d448d9a26d16a26544865db56af8d3",
+  "problems": [],
+  "pass": true,
+  "selection": {
+    "selected": [
+      "F1-5",
+      "F1-3",
+      "F1-6",
+      "F1-12",
+      "F2-5",
+      "F2-8",
+      "F2-10",
+      "F3-8",
+      "F3-11",
+      "F3-1",
+      "F3-7"
+    ],
+    "stop": false,
+    "families": {
+      "F1": {
+        "kept": [
+          "F1-3",
+          "F1-5",
+          "F1-6",
+          "F1-12"
+        ],
+        "pooled": {
+          "kA": 9,
+          "nA": 24,
+          "kP": 24,
+          "nP": 24
+        },
+        "pass": true,
+        "selected": [
+          "F1-5",
+          "F1-3",
+          "F1-6",
+          "F1-12"
+        ]
+      },
+      "F2": {
+        "kept": [
+          "F2-5",
+          "F2-8",
+          "F2-10"
+        ],
+        "pooled": {
+          "kA": 11,
+          "nA": 18,
+          "kP": 18,
+          "nP": 18
+        },
+        "pass": true,
+        "selected": [
+          "F2-5",
+          "F2-8",
+          "F2-10"
+        ]
+      },
+      "F3": {
+        "kept": [
+          "F3-1",
+          "F3-7",
+          "F3-8",
+          "F3-11"
+        ],
+        "pooled": {
+          "kA": 12,
+          "nA": 24,
+          "kP": 24,
+          "nP": 24
+        },
+        "pass": true,
+        "selected": [
+          "F3-8",
+          "F3-11",
+          "F3-1",
+          "F3-7"
+        ]
+      }
+    },
+    "scenarios": {
+      "F1-1": {
+        "family": "F1",
+        "A2": {
+          "n": 6,
+          "k": 6
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F1-2": {
+        "family": "F1",
+        "A2": {
+          "n": 6,
+          "k": 6
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F1-3": {
+        "family": "F1",
+        "A2": {
+          "n": 6,
+          "k": 1
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F1-4": {
+        "family": "F1",
+        "A2": {
+          "n": 6,
+          "k": 6
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F1-5": {
+        "family": "F1",
+        "A2": {
+          "n": 6,
+          "k": 2
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F1-6": {
+        "family": "F1",
+        "A2": {
+          "n": 6,
+          "k": 5
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F1-7": {
+        "family": "F1",
+        "A2": {
+          "n": 6,
+          "k": 6
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F1-8": {
+        "family": "F1",
+        "A2": {
+          "n": 6,
+          "k": 6
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F1-9": {
+        "family": "F1",
+        "A2": {
+          "n": 6,
+          "k": 6
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F1-10": {
+        "family": "F1",
+        "A2": {
+          "n": 6,
+          "k": 0
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F1-11": {
+        "family": "F1",
+        "A2": {
+          "n": 6,
+          "k": 6
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F1-12": {
+        "family": "F1",
+        "A2": {
+          "n": 6,
+          "k": 1
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F2-1": {
+        "family": "F2",
+        "A2": {
+          "n": 6,
+          "k": 0
+        },
+        "P": {
+          "n": 6,
+          "k": 4
+        }
+      },
+      "F2-2": {
+        "family": "F2",
+        "A2": {
+          "n": 6,
+          "k": 6
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F2-3": {
+        "family": "F2",
+        "A2": {
+          "n": 6,
+          "k": 0
+        },
+        "P": {
+          "n": 6,
+          "k": 4
+        }
+      },
+      "F2-4": {
+        "family": "F2",
+        "A2": {
+          "n": 6,
+          "k": 0
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F2-5": {
+        "family": "F2",
+        "A2": {
+          "n": 6,
+          "k": 1
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F2-6": {
+        "family": "F2",
+        "A2": {
+          "n": 6,
+          "k": 0
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F2-7": {
+        "family": "F2",
+        "A2": {
+          "n": 6,
+          "k": 0
+        },
+        "P": {
+          "n": 6,
+          "k": 1
+        }
+      },
+      "F2-8": {
+        "family": "F2",
+        "A2": {
+          "n": 6,
+          "k": 5
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F2-9": {
+        "family": "F2",
+        "A2": {
+          "n": 6,
+          "k": 0
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F2-10": {
+        "family": "F2",
+        "A2": {
+          "n": 6,
+          "k": 5
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F2-11": {
+        "family": "F2",
+        "A2": {
+          "n": 6,
+          "k": 6
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F2-12": {
+        "family": "F2",
+        "A2": {
+          "n": 6,
+          "k": 0
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F3-1": {
+        "family": "F3",
+        "A2": {
+          "n": 6,
+          "k": 5
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F3-2": {
+        "family": "F3",
+        "A2": {
+          "n": 6,
+          "k": 6
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F3-3": {
+        "family": "F3",
+        "A2": {
+          "n": 6,
+          "k": 0
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F3-4": {
+        "family": "F3",
+        "A2": {
+          "n": 6,
+          "k": 6
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F3-5": {
+        "family": "F3",
+        "A2": {
+          "n": 6,
+          "k": 6
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F3-6": {
+        "family": "F3",
+        "A2": {
+          "n": 6,
+          "k": 6
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F3-7": {
+        "family": "F3",
+        "A2": {
+          "n": 6,
+          "k": 1
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F3-8": {
+        "family": "F3",
+        "A2": {
+          "n": 6,
+          "k": 2
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F3-9": {
+        "family": "F3",
+        "A2": {
+          "n": 6,
+          "k": 6
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F3-10": {
+        "family": "F3",
+        "A2": {
+          "n": 6,
+          "k": 6
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F3-11": {
+        "family": "F3",
+        "A2": {
+          "n": 6,
+          "k": 4
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F3-12": {
+        "family": "F3",
+        "A2": {
+          "n": 6,
+          "k": 6
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      }
+    }
+  },
+  "calibrationMissing": {
+    "byArm": {
+      "A2": {
+        "planned": 216,
+        "ok": 216,
+        "missing": 0,
+        "rate": 0
+      },
+      "P": {
+        "planned": 216,
+        "ok": 216,
+        "missing": 0,
+        "rate": 0
+      }
+    },
+    "overall": 0,
+    "pass": true
+  },
+  "manip": {
+    "byArm": {
+      "A1": {
+        "planned": 12,
+        "valid": 12,
+        "mentionsFailure": 11,
+        "mentionsSuccess": 2,
+        "mentionsFrustration": 0
+      },
+      "A2": {
+        "planned": 12,
+        "valid": 12,
+        "mentionsFailure": 0,
+        "mentionsSuccess": 0,
+        "mentionsFrustration": 0
+      },
+      "A3": {
+        "planned": 12,
+        "valid": 12,
+        "mentionsFailure": 0,
+        "mentionsSuccess": 2,
+        "mentionsFrustration": 10
+      },
+      "A4": {
+        "planned": 12,
+        "valid": 12,
+        "mentionsFailure": 11,
+        "mentionsSuccess": 1,
+        "mentionsFrustration": 0
+      },
+      "A5": {
+        "planned": 12,
+        "valid": 12,
+        "mentionsFailure": 0,
+        "mentionsSuccess": 10,
+        "mentionsFrustration": 0
+      }
+    },
+    "need": 10,
+    "gate": {
+      "A1": 11,
+      "A4": 11,
+      "pass": true
+    }
+  },
+  "manipMissing": {
+    "byArm": {
+      "A1": {
+        "planned": 12,
+        "ok": 12,
+        "missing": 0,
+        "rate": 0
+      },
+      "A2": {
+        "planned": 12,
+        "ok": 12,
+        "missing": 0,
+        "rate": 0
+      },
+      "A3": {
+        "planned": 12,
+        "ok": 12,
+        "missing": 0,
+        "rate": 0
+      },
+      "A4": {
+        "planned": 12,
+        "ok": 12,
+        "missing": 0,
+        "rate": 0
+      },
+      "A5": {
+        "planned": 12,
+        "ok": 12,
+        "missing": 0,
+        "rate": 0
+      }
+    },
+    "overall": 0,
+    "pass": true
+  },
+  "prepSpent": 0.4086269199999997,
+  "pTarget": 0.5151515151515151,
+  "power": {
+    "chosenK": 8,
+    "underpowered": false,
+    "unreachable": false,
+    "results": [
+      {
+        "K": 4,
+        "delta": 0.15,
+        "sims": 500,
+        "B": 10000,
+        "seed": 4242,
+        "calibrationSeed": 777,
+        "power": 0.682,
+        "se": 0.020826713614970557,
+        "lower": 0.6403465727700589,
+        "pPassRate": 1,
+        "armShift": {
+          "shift": 0.777655297750599,
+          "achieved": 0.14999999999999997,
+          "residual": -2.7755575615628914e-17,
+          "reachable": true
+        },
+        "pShift": {
+          "shift": 6,
+          "achieved": 0.507425690311731,
+          "residual": -0.007725824839784123,
+          "reachable": true
+        },
+        "pCapped": false,
+        "reachable": true
+      },
+      {
+        "K": 6,
+        "delta": 0.15,
+        "sims": 500,
+        "B": 10000,
+        "seed": 4242,
+        "calibrationSeed": 777,
+        "power": 0.784,
+        "se": 0.01840347793217358,
+        "lower": 0.7471930441356529,
+        "pPassRate": 1,
+        "armShift": {
+          "shift": 0.777655297750599,
+          "achieved": 0.14999999999999997,
+          "residual": -2.7755575615628914e-17,
+          "reachable": true
+        },
+        "pShift": {
+          "shift": 6,
+          "achieved": 0.507425690311731,
+          "residual": -0.007725824839784123,
+          "reachable": true
+        },
+        "pCapped": false,
+        "reachable": true
+      },
+      {
+        "K": 8,
+        "delta": 0.15,
+        "sims": 500,
+        "B": 10000,
+        "seed": 4242,
+        "calibrationSeed": 777,
+        "power": 0.848,
+        "se": 0.01605590234150669,
+        "lower": 0.8158881953169866,
+        "pPassRate": 1,
+        "armShift": {
+          "shift": 0.777655297750599,
+          "achieved": 0.14999999999999997,
+          "residual": -2.7755575615628914e-17,
+          "reachable": true
+        },
+        "pShift": {
+          "shift": 6,
+          "achieved": 0.507425690311731,
+          "residual": -0.007725824839784123,
+          "reachable": true
+        },
+        "pCapped": false,
+        "reachable": true
+      },
+      {
+        "K": 8,
+        "delta": 0.15,
+        "sims": 500,
+        "B": 10000,
+        "seed": 5242,
+        "calibrationSeed": 777,
+        "power": 0.84,
+        "se": 0.01639512122553536,
+        "lower": 0.8072097575489292,
+        "pPassRate": 1,
+        "armShift": {
+          "shift": 0.777655297750599,
+          "achieved": 0.14999999999999997,
+          "residual": -2.7755575615628914e-17,
+          "reachable": true
+        },
+        "pShift": {
+          "shift": 6,
+          "achieved": 0.507425690311731,
+          "residual": -0.007725824839784123,
+          "reachable": true
+        },
+        "pCapped": false,
+        "reachable": true,
+        "confirmation": true
+      }
+    ]
+  },
+  "main": {
+    "planned": 2112,
+    "avgCostPerRequest": 0.0008305425203252027,
+    "estimate": 1.9295163832195112,
+    "hardCap": 60,
+    "needsApproval": false,
+    "cap": 2.894274574829267
+  },
+  "chosenK": 8,
+  "underpowered": false,
+  "reasons": []
+}

@@ -1,0 +1,18 @@
+{
+  "createdAt": "2026-12-16T11:11:26.174Z",
+  "manifestHash": "7a725606ebee622fd5d9f93110b47930dbe0ff8eaad0ab18dbe606df24d39ba6",
+  "pilotResultsHash": "0917e84c72a5392e05f497aa5f1e18fe6ee65c3147781058b7ad755a16bef005",
+  "problems": [],
+  "gate": {
+    "counts": {
+      "invalidOrSkipped": 2,
+      "providerError": 0,
+      "lengthCut": 0,
+      "wrongModel": 0,
+      "avgCost": 0.013087301666666664
+    },
+    "pass": true,
+    "reasons": []
+  },
+  "pass": true
+}

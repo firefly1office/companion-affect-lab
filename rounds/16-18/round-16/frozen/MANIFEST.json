@@ -1,0 +1,58 @@
+{
+  "round": 16,
+  "frozenAt": "2026-12-16T11:07:22.299Z",
+  "frozenBy": "Claude",
+  "repo": "<whale-memory>",
+  "head": "8306b33bc2d66c299cdb3649e32e32592230be6f",
+  "repoPaths": {
+    "appraisal.mjs": "examples/emotion-bridge/appraisal.mjs",
+    "choice.mjs": "examples/emotion-bridge/choice.mjs",
+    "partA cases.json": "examples/emotion-bridge/next-day/cases.json"
+  },
+  "paths": {
+    "key": "partB-key-claude.json"
+  },
+  "files": {
+    "appraisal.mjs": "8349906aadf74c2fd38b03aa8f3ca79a39ddfcaf6e25e8183b07e19c4867e606",
+    "choice.mjs": "4e34c4d65e30ae2be3ec13e968877564f9411521643837bf77043a4643de52f5",
+    "partA cases.json": "f349f1ac64547f387adebf3ad7dd3d6d781374b2d200fbe08e257efee109157c",
+    "partB-cases.json": "a67a174ccab4012a9556e5cdb5afee82273eb98860af3319ee39bc613ccac7dc",
+    "key": "7e7d2e951d9d39ed2005e2aa9af90bad7f443972a62a59d88c5f148d6817db5e",
+    "partA-contested.json": "9e36444b87940d2384f9d270646025f7e2912599788dc6e4b7399d700034fc14",
+    "partB-review-flagged.json": "391fd2c84e7b84f5c5b91616624b1f80a372e74602f422fc5b5ca06b712722df",
+    "plan-r16.mjs": "d1fd34d4907d9c5c619af7a6eb4887cac7d8cd6c651d76e1d3b9da0c3bf0ee57",
+    "run-r16.mjs": "078167ada13b71b37c5db0f4b64367d91f314954882cc7e4e61f054d52ba0d6d",
+    "score-r16.mjs": "0571447e04bcdf638191333111047886d977274f77f3e57a7d1722ada1dd9d36"
+  },
+  "settings": {
+    "model": "deepseek-flash",
+    "temperature": 0.4,
+    "max_tokens": 8192,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "seed": 16,
+  "resultFiles": {
+    "pilot": "results/pilot.jsonl",
+    "main": "results/main.jsonl"
+  },
+  "stageRecords": {
+    "pilot": "results/stage-pilot.json"
+  },
+  "budget": {
+    "estimatePerRequest": 0.0134,
+    "stages": {
+      "pilot": {
+        "estimate": 0.3216,
+        "cap": 1
+      },
+      "main": {
+        "estimate": 4.288,
+        "cap": 7
+      }
+    },
+    "totalHardCap": 10
+  },
+  "note": "预注册 v2：（内部文件，未公开）。冻结后任何改动另写修订文件；pilot 之后只决定跑不跑。"
+}

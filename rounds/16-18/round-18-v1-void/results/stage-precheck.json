@@ -1,0 +1,12 @@
+{
+  "createdAt": "2026-12-16T14:20:44.499Z",
+  "manifestHash": "c2351c6a157ac6a816f7507c0eb08d12507bed140fdd0d3daeb9f5d0c5ef500a",
+  "manipResultsHash": "987c3786c0d31208ea9ab6626fb1b064dbdb2fd127378f27f2cd456acef43cd2",
+  "problems": [
+    "结束记录不是唯一的最后一行",
+    "有硬停记录：再发一次可能超过上限（本阶段已花 ¥0.0000）",
+    "隔离文件里有 1 条记录",
+    "计划内没跑完的试次 24 个"
+  ],
+  "pass": false
+}

@@ -1,6 +1,6 @@
 # companion-affect-lab
 
-**English summary.** Two weeks of preregistered experiments on one long-running AI companion: an LLM wrapped by a host program that does memory retrieval, prompt assembly and proactive "should I reach out now?" ticks. The question: *does the companion's internal state (mood coordinates, social hunger, arousal…) change what it recalls, what it says, and when it reaches out?* Honest answer so far: **state → retrieval → the model reads back what it was shown is established. State → generation (round 14): mood words written into the prompt showed no detectable effect on everyday tone (formally inconclusive); the host's explicit behaviour lines derived from mood did change reply length, and the model reports the written mood when asked directly (exploratory).** Several claims we once counted as evidence collapsed under independent re-analysis. For example, a "causal effect on generation" turned out to be fixed by the host's ranking in 140/160 items; on the 20 items where the model actually had a choice, it was 11/20, a coin flip. Other collapses came from a pairwise judge that mostly compared reply length, and from a persona card that forbade the very behaviour under test. This repo shares the [evidence ledger](docs/evidence-ledger.md), the [methods and the mistakes](docs/methods.md), [literature notes](docs/literature-notes.md), and two small zero-dependency tools: an [echo/template detector](tools/echo-detector/) and a [shadow-arm simulator with its pass/fail gates](tools/shadow-arms/). All data in this repo is synthetic.
+**English summary.** Two weeks of preregistered experiments on one long-running AI companion: an LLM wrapped by a host program that does memory retrieval, prompt assembly and proactive "should I reach out now?" ticks. The question: *does the companion's internal state (mood coordinates, social hunger, arousal…) change what it recalls, what it says, and when it reaches out?* Honest answer so far: **state → retrieval → the model reads back what it was shown is established. State → generation (round 14): mood words written into the prompt showed no detectable effect on everyday tone (formally inconclusive); the host's explicit behaviour lines derived from mood did change reply length, and the model reports the written mood when asked directly (exploratory).** **Memory → choice (rounds 16–18, fictional character only): a written record of unrelated past failures shifted a later choice toward the easier option in two runs, but the evidence is weak; see the [report](docs/round-16-18-memory-to-choice.md).** Several claims we once counted as evidence collapsed under independent re-analysis. For example, a "causal effect on generation" turned out to be fixed by the host's ranking in 140/160 items; on the 20 items where the model actually had a choice, it was 11/20, a coin flip. Other collapses came from a pairwise judge that mostly compared reply length, and from a persona card that forbade the very behaviour under test. This repo shares the [evidence ledger](docs/evidence-ledger.md), the [methods and the mistakes](docs/methods.md), [literature notes](docs/literature-notes.md), and two small zero-dependency tools: an [echo/template detector](tools/echo-detector/) and a [shadow-arm simulator with its pass/fail gates](tools/shadow-arms/). All data in this repo is synthetic.
 
 ---
 
@@ -26,6 +26,7 @@
   - "状态不改变表达"的阴性结论，评者其实主要在比长度；
   - "两面依据能让它接住两面"的零效应，被角色卡里一条禁令混杂了；
   - "提升 19"只在自编题上成立。
+- **有方向，证据偏弱**：写进提示的失败记录，会让模型在一件无关的事上更常选省事的那项；补一段后来的理解，推力变小。只在一个虚构角色、一个模型、4 组记忆上测过，剔除一组就可能跨 0（[第 16–18 轮](docs/round-16-18-memory-to-choice.md)）。
 - **没数**：生成端需要新设计，每格都让模型真的有得选并平衡顺序；一套 96 题的密封盲测集尚未开封。
 
 能证明的上限是"状态值 → 宿主排序 → 摆到模型面前的旧事先后"。它是否"感到"了什么，不在任何判据之内。
@@ -36,6 +37,8 @@
 |---|---|
 | [docs/evidence-ledger.md](docs/evidence-ledger.md) | 证据总账：站得住的、塌了的、还没数的，附数字和塌法 |
 | [docs/round-14-state-to-generation.md](docs/round-14-state-to-generation.md) | 第 14 轮：写进提示的心情会不会改变它说什么（预注册、冻结、双评委；Q2 无结论，Q3 不通过，附探索性描述和这一轮自己犯的错） |
+| [docs/round-16-18-memory-to-choice.md](docs/round-16-18-memory-to-choice.md) | 第 16–18 轮：写进记忆的失败会不会推动一个无关的选择，补一段后来的理解会不会减弱它（虚构角色；证据偏弱） |
+| [rounds/16-18/](rounds/16-18/) | 第 16–18 轮的冻结脚本、材料、全部原始回答和重算脚本 |
 | [docs/methods.md](docs/methods.md) | 预注册、密封盲测集、独立来源复核、影子臂与离线重建；"判据先拿真实状态试"的教训 |
 | [docs/literature-notes.md](docs/literature-notes.md) | 文献笔记摘要（评价理论、建构论、动力学、测量、AI 情感计算、意识争议、社会性情绪） |
 | [tools/echo-detector/](tools/echo-detector/) | 传声筒/模板检测器：系统提醒打开后，回复是否趋同于模板、是否照抄提醒原文 |
@@ -49,6 +52,7 @@
 node --test                              # 在仓库根目录运行：两个工具的全部测试（21 项）
 node tools/echo-detector/cli.mjs tools/echo-detector/fixtures/templated.json
 node tools/shadow-arms/run-demo.mjs --offline-p0 0.5
+node rounds/16-18/recompute.mjs          # 从原始回答重算第 16–18 轮
 ```
 
 各工具目录下的 README 说明了输入格式，以及合成数据上的预期输出。

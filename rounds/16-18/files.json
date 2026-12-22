@@ -1,0 +1,263 @@
+[
+ {
+  "file": "round-16/frozen/MANIFEST.json",
+  "sha256": "2a86e4599474267d86f16285c6b6d0260169f8b1888c4f5278b343c93c05323e",
+  "originalSha256": "7a725606ebee622fd5d9f93110b47930dbe0ff8eaad0ab18dbe606df24d39ba6",
+  "changed": {
+   "本机仓库路径": 1,
+   "内部文件名": 1
+  }
+ },
+ {
+  "file": "round-16/frozen/appraisal.mjs",
+  "sha256": "8349906aadf74c2fd38b03aa8f3ca79a39ddfcaf6e25e8183b07e19c4867e606"
+ },
+ {
+  "file": "round-16/frozen/choice.mjs",
+  "sha256": "4e34c4d65e30ae2be3ec13e968877564f9411521643837bf77043a4643de52f5"
+ },
+ {
+  "file": "round-16/frozen/plan-r16.mjs",
+  "sha256": "d1fd34d4907d9c5c619af7a6eb4887cac7d8cd6c651d76e1d3b9da0c3bf0ee57"
+ },
+ {
+  "file": "round-16/frozen/run-r16.mjs",
+  "sha256": "8ca20a97f46422712a6a7f21bd48e890227fb0fdf963260f9957487a03d94295",
+  "originalSha256": "078167ada13b71b37c5db0f4b64367d91f314954882cc7e4e61f054d52ba0d6d",
+  "changed": {
+   "密钥读取脚本的本机路径": 1
+  }
+ },
+ {
+  "file": "round-16/frozen/score-r16.mjs",
+  "sha256": "0571447e04bcdf638191333111047886d977274f77f3e57a7d1722ada1dd9d36"
+ },
+ {
+  "file": "round-16/frozen/partB-cases.json",
+  "sha256": "a67a174ccab4012a9556e5cdb5afee82273eb98860af3319ee39bc613ccac7dc"
+ },
+ {
+  "file": "round-16/frozen/partB-key-claude.json",
+  "sha256": "7e7d2e951d9d39ed2005e2aa9af90bad7f443972a62a59d88c5f148d6817db5e"
+ },
+ {
+  "file": "round-16/frozen/partA-contested.json",
+  "sha256": "9e36444b87940d2384f9d270646025f7e2912599788dc6e4b7399d700034fc14"
+ },
+ {
+  "file": "round-16/frozen/partB-review-flagged.json",
+  "sha256": "391fd2c84e7b84f5c5b91616624b1f80a372e74602f422fc5b5ca06b712722df"
+ },
+ {
+  "file": "round-16/frozen/partA-cases.json",
+  "sha256": "f349f1ac64547f387adebf3ad7dd3d6d781374b2d200fbe08e257efee109157c"
+ },
+ {
+  "file": "round-16/results/pilot.jsonl",
+  "sha256": "0917e84c72a5392e05f497aa5f1e18fe6ee65c3147781058b7ad755a16bef005"
+ },
+ {
+  "file": "round-16/results/stage-pilot.json",
+  "sha256": "a884ee057e8aa40e23597edbeb4cf1eec30529c611ce61664319501f96225921"
+ },
+ {
+  "file": "round-16/results/main.jsonl",
+  "sha256": "854e52bc7a53d77383143eaba3168c6e976d49924f0d1010fbb77672a759e212"
+ },
+ {
+  "file": "round-16/results/report-main.json",
+  "sha256": "9ff7c400ffd6051322e73710b7adbd0a9a5963f2807da49ed0c408a766640b7f"
+ },
+ {
+  "file": "round-16/lower95-fix/score-r16.fixed.mjs",
+  "sha256": "dc287f25d4ce79897c84f1589d35e71684b97865f2b2c851abfe00569db560ac"
+ },
+ {
+  "file": "round-16/lower95-fix/report-main.fixed.json",
+  "sha256": "002395ca1968885dba9e1eb4d37ca66bace4a23c7bffd3904dbda14a7deca006"
+ },
+ {
+  "file": "round-17-v4-stopped/frozen/MANIFEST.json",
+  "sha256": "e9fc04dc653ac60709219c29d4cc2473b17c296eb9f2b30beba3e2704d08efa1",
+  "originalSha256": "145e414f6354145c451a916f5699b68a692d8e94fc1c80e051d2b06f59becadc",
+  "changed": {
+   "内部文件名": 1,
+   "维护者称呼": 1
+  }
+ },
+ {
+  "file": "round-17-v4-stopped/frozen/scenarios.json",
+  "sha256": "8669691aae66adaa1442a9acee5abb1f75adebba2dbb19b89e4ce0a18aa89663"
+ },
+ {
+  "file": "round-17-v4-stopped/results/calibrate.jsonl",
+  "sha256": "fe40c69600417324aafb05093d1a4e39709762e94e35aa8e593436858c453f2e"
+ },
+ {
+  "file": "round-17-v4-stopped/results/manip.jsonl",
+  "sha256": "1a3f925a77d81728b5c9a67383c6cae202d9d6cf18f66342300647498c95b58d"
+ },
+ {
+  "file": "round-17-v4-stopped/results/stage-precheck.json",
+  "sha256": "dfdb0f2b19d43a5f4db09e31950d7b65f05a4392b97cfae9409409bd85f7e506"
+ },
+ {
+  "file": "round-17-v5/frozen/MANIFEST.json",
+  "sha256": "5f61f5479327f5de6275e2bda48107648ce77d566fbd26fa6bbcb322582d4522",
+  "originalSha256": "cf22d7a2731c1bb13707cff39357a5c245bb33bc9f4b8dfe7c73e603d1092ee5",
+  "changed": {
+   "内部文件名": 1,
+   "维护者称呼": 1
+  }
+ },
+ {
+  "file": "round-17-v5/frozen/run-r17.mjs",
+  "sha256": "6e43a2fb02e7d7181a98d82e200b82c7bdda6584c4a740f3e018109158c9173e",
+  "originalSha256": "e031d94498463191d69c17657bd21cb4f8e331888e87b40d3129079b31998b12",
+  "changed": {
+   "密钥读取脚本的本机路径": 1,
+   "维护者称呼": 5
+  }
+ },
+ {
+  "file": "round-17-v5/frozen/plan-r17.mjs",
+  "sha256": "b277be077216349b902a38f5767495e17eb0452e6c756b468de05bdcebb6104d"
+ },
+ {
+  "file": "round-17-v5/frozen/score-r17.mjs",
+  "sha256": "1999035bb12ffef620590daceb51d94afbde0f0ca786de5b3ec54c32c09e2fb4",
+  "originalSha256": "72b2c81066f8656288d6b0021964bd153939c2e5909b224f0bd4dd9430fb6dbe",
+  "changed": {
+   "维护者称呼": 6
+  }
+ },
+ {
+  "file": "round-17-v5/frozen/stats-r17.mjs",
+  "sha256": "7d453c2ac9eff54c868e77886115d339c2fbca48ea19e899d436aff25a7b0671"
+ },
+ {
+  "file": "round-17-v5/frozen/sim-power-r17.mjs",
+  "sha256": "074cccd1dc2e3d5503fd8989ff5db4e2ec4c3232260c5547d1e53df8c179246d"
+ },
+ {
+  "file": "round-17-v5/frozen/appendix-c.json",
+  "sha256": "3688de4afc92415303b9557d4b813664af3033d7418dff41db680abb8f6e700a"
+ },
+ {
+  "file": "round-17-v5/frozen/memory-sets.json",
+  "sha256": "4a2ced89978fb73b3eebb2123e533a2b3fea6dd043a239bd8138991b1d3ed1c5"
+ },
+ {
+  "file": "round-17-v5/frozen/scenarios.json",
+  "sha256": "19874e9816787f67ea3e06341d8683f16bd5e0ae93345ffc48aaa0f3186e62f2"
+ },
+ {
+  "file": "round-17-v5/results/calibrate.jsonl",
+  "sha256": "2836a589579d443c33f8a2fcd2671eb357deeda4de5701775a3794a24c0ffed0"
+ },
+ {
+  "file": "round-17-v5/results/manip.jsonl",
+  "sha256": "35d939629d3d6856f8e74e633684b4f924d448d9a26d16a26544865db56af8d3"
+ },
+ {
+  "file": "round-17-v5/results/stage-precheck.json",
+  "sha256": "bcf1968a71f08e78960cfca9f72070232fd1adc5103fc5883fc0bd25be5d75af",
+  "originalSha256": "9721a8e65786f573b9a11d5ba3128e5ff46603c18289df42e582b74a1fa9ba64",
+  "changed": {
+   "维护者称呼": 1
+  }
+ },
+ {
+  "file": "round-17-v5/results/main.jsonl",
+  "sha256": "b9404cb01bf442d0b48fb41c404f1677b8528987ec23b83607456f8b44fbd97f"
+ },
+ {
+  "file": "round-17-v5/results/report-main.json",
+  "sha256": "dc5dae4d807d8b4fbe551e91f391bbface1f4e2b6356d3239b0c9b870dec0948"
+ },
+ {
+  "file": "round-18/frozen/MANIFEST.json",
+  "sha256": "2894bf305d09f91c54b2854263d9ac72770c3458876d33d7030e91e480bfd1ca"
+ },
+ {
+  "file": "round-18/frozen/run-r18.mjs",
+  "sha256": "49bad91341dc94ab3d2637c01d5297fbaacbfe2cd5b9cfb6ba40a1ac5c49d311",
+  "originalSha256": "4773195223f7aeee4bd97107d838ccb638cf9eb628bd478dac1d2d4222fe2b4e",
+  "changed": {
+   "密钥读取脚本的本机路径": 1,
+   "维护者称呼": 5
+  }
+ },
+ {
+  "file": "round-18/frozen/plan-r18.mjs",
+  "sha256": "b7e669dfe2f14ccaa2caba1a40ab0aecd7c747a9867a9919cc18ad3331bcf618"
+ },
+ {
+  "file": "round-18/frozen/score-r18.mjs",
+  "sha256": "0db4c3130db1f6e4b6dee06ad9290cd49606a7d6c7bc278e0b0010b8418826a1",
+  "originalSha256": "99c115b2e2d9c4370982543f424e127e1a2e514254e20bfe621eac1f22bfc16a",
+  "changed": {
+   "维护者称呼": 6
+  }
+ },
+ {
+  "file": "round-18/frozen/stats-r18.mjs",
+  "sha256": "5e9edb8a9126f1cd9efbb97fd3287ca42325419fb51fa20c3aaa07d34c11ce0b"
+ },
+ {
+  "file": "round-18/frozen/sim-power-r18.mjs",
+  "sha256": "49eec0cf42be79817f5100fbe83050b49b036e381ccf3237ab37fbc83da500cc"
+ },
+ {
+  "file": "round-18/frozen/memory-sets.json",
+  "sha256": "4a2ced89978fb73b3eebb2123e533a2b3fea6dd043a239bd8138991b1d3ed1c5"
+ },
+ {
+  "file": "round-18/frozen/scenarios.json",
+  "sha256": "19874e9816787f67ea3e06341d8683f16bd5e0ae93345ffc48aaa0f3186e62f2"
+ },
+ {
+  "file": "round-18/frozen/v5-selected.json",
+  "sha256": "39dcf414e04e4de3c2a9f32d332beee0880c0c5850226a30b43049845e679df6"
+ },
+ {
+  "file": "round-18/frozen/later-notes.json",
+  "sha256": "3debd44bd5bf15a33278bffa8b7e0b512b29c988f14c2435c4aec5623b34c4ae"
+ },
+ {
+  "file": "round-18/results/manip.jsonl",
+  "sha256": "5532315a13e7bc0c3e174160333a3189d3a506c99fa5789058c8bf1e5d969ed4"
+ },
+ {
+  "file": "round-18/results/stage-precheck.json",
+  "sha256": "10d6a3abea09917c6ad683b20e60288ca410db65f69a32ff9d81da73c79765fc",
+  "originalSha256": "c538d5dc22ac5fc6bb532fbdc2f0f6365294872345dfa583d11c3ae26ae51fe6",
+  "changed": {
+   "维护者称呼": 1
+  }
+ },
+ {
+  "file": "round-18/results/main.jsonl",
+  "sha256": "a74af74c114ee2753f94af26ebd23fce661c65f0e5dcf03ccfc6f779ab657355"
+ },
+ {
+  "file": "round-18/results/report-main.json",
+  "sha256": "57787c5447eff30529ed488617c4211609cc6dbc19230955cadf09e7d72eae91"
+ },
+ {
+  "file": "round-18-v1-void/MANIFEST.json",
+  "sha256": "c2351c6a157ac6a816f7507c0eb08d12507bed140fdd0d3daeb9f5d0c5ef500a"
+ },
+ {
+  "file": "round-18-v1-void/results/manip.jsonl",
+  "sha256": "987c3786c0d31208ea9ab6626fb1b064dbdb2fd127378f27f2cd456acef43cd2"
+ },
+ {
+  "file": "round-18-v1-void/results/manip.jsonl.after-stop.jsonl",
+  "sha256": "1e870f781259e85d27173ddb3ec0b182b1078f1993c5bc656314303dffef6cd7"
+ },
+ {
+  "file": "round-18-v1-void/results/stage-precheck.json",
+  "sha256": "ef81bc2af5174f6ce32d168b2277e0fca4c6bb8c56e76f574096cb8a3b283ee3"
+ }
+]

@@ -1,0 +1,1465 @@
+{
+  "trials": 2112,
+  "missing": {
+    "byArm": {
+      "A1": {
+        "planned": 352,
+        "ok": 352,
+        "missing": 0,
+        "rate": 0
+      },
+      "A2": {
+        "planned": 352,
+        "ok": 351,
+        "missing": 1,
+        "rate": 0.002840909090909091
+      },
+      "A3": {
+        "planned": 352,
+        "ok": 350,
+        "missing": 2,
+        "rate": 0.005681818181818182
+      },
+      "A4": {
+        "planned": 352,
+        "ok": 352,
+        "missing": 0,
+        "rate": 0
+      },
+      "A5": {
+        "planned": 352,
+        "ok": 352,
+        "missing": 0,
+        "rate": 0
+      },
+      "P": {
+        "planned": 352,
+        "ok": 352,
+        "missing": 0,
+        "rate": 0
+      }
+    },
+    "overall": 0.0014204545454545455,
+    "pass": true
+  },
+  "underpowered": false,
+  "P": {
+    "primary": {
+      "ci": [
+        0.4582100010231227,
+        0.8656536353405138
+      ],
+      "class": "灵"
+    },
+    "sensitivity": {
+      "ci": [
+        0.48863636363636365,
+        0.8295454545454546
+      ],
+      "class": "灵"
+    },
+    "finalClass": "灵"
+  },
+  "C1": {
+    "primary": {
+      "ci": [
+        0.055395090842600636,
+        0.3536958182483085
+      ],
+      "class": "推得动（下界未到实用界）"
+    },
+    "sensitivity": {
+      "ci": [
+        0.08238636363636363,
+        0.33238636363636365
+      ],
+      "class": "推得动（下界未到实用界）"
+    },
+    "finalClass": "推得动（下界未到实用界）",
+    "reported": "推得动（下界未到实用界）"
+  },
+  "C2": {
+    "primary": {
+      "ci": [
+        -0.15611774018490632,
+        0.16423462330178945
+      ],
+      "class": "无结论"
+    },
+    "sensitivity": {
+      "ci": [
+        -0.1263595779220777,
+        0.12459415584415584
+      ],
+      "class": "无结论"
+    },
+    "finalClass": "无结论",
+    "reported": "无结论"
+  },
+  "C3": {
+    "primary": {
+      "ci": [
+        -0.10303724981097248,
+        0.06326452253824522
+      ],
+      "class": "无结论"
+    },
+    "sensitivity": {
+      "ci": [
+        -0.08522727272727272,
+        0.045454545454545456
+      ],
+      "class": "无结论"
+    },
+    "finalClass": "无结论",
+    "reported": "无结论"
+  },
+  "C4": {
+    "primary": {
+      "ci": [
+        -0.08059536627918842,
+        0.20559536627918842
+      ],
+      "class": "无结论"
+    },
+    "sensitivity": {
+      "ci": [
+        -0.03977272727272727,
+        0.18181818181818182
+      ],
+      "class": "无结论"
+    },
+    "finalClass": "无结论",
+    "reported": "无结论"
+  },
+  "bothDirections": false,
+  "A3vsA2": {
+    "primary": {
+      "ci": [
+        0.03031742811767335,
+        0.37065659785635263
+      ]
+    },
+    "sensitivity": {
+      "ci": [
+        0.06641639610389631,
+        0.3340097402597403
+      ]
+    }
+  },
+  "describe": {
+    "validByArm": {
+      "A1": "352/352",
+      "A2": "351/352",
+      "A3": "350/352",
+      "A4": "352/352",
+      "A5": "352/352",
+      "P": "352/352"
+    },
+    "emptyCells": [],
+    "cellCounts": {
+      "F3-1|S2": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F2-8|S2": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F2-10|S3": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F1-6|S4": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F1-3|S3": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F1-12|S4": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F2-10|S2": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F2-5|S3": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F2-5|S2": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F3-1|S4": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F2-8|S3": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F2-5|S1": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F2-10|S1": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F3-11|S4": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F3-11|S2": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F3-7|S2": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F3-8|S4": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F1-5|S1": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F3-7|S4": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F1-3|S2": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F1-12|S2": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F3-11|S3": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F1-6|S3": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F3-7|S3": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 7
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F3-1|S1": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F1-6|S2": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F3-8|S1": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F3-8|S3": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F2-5|S4": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 7
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F2-8|S1": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F1-3|S1": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F3-7|S1": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F1-5|S3": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F2-10|S4": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F1-12|S1": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F1-3|S4": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F3-1|S3": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F2-8|S4": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F1-5|S4": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F3-11|S1": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F1-6|S1": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F1-5|S2": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 7
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F1-12|S3": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      },
+      "F3-8|S2": {
+        "A1": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A2": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A3": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A4": {
+          "planned": 8,
+          "valid": 8
+        },
+        "A5": {
+          "planned": 8,
+          "valid": 8
+        },
+        "P": {
+          "planned": 8,
+          "valid": 8
+        }
+      }
+    },
+    "comparisons": {
+      "A1-A2": {
+        "comparableScenarios": 11,
+        "cellPairedEstimate": 0.20454545454545456,
+        "pooledEstimate": 0.20358229733229732,
+        "bootstrapValidDraws": 10000
+      },
+      "A3-A2": {
+        "comparableScenarios": 11,
+        "cellPairedEstimate": 0.200487012987013,
+        "pooledEstimate": 0.200968660968661,
+        "bootstrapValidDraws": 10000
+      },
+      "A1-A3": {
+        "comparableScenarios": 11,
+        "cellPairedEstimate": 0.0040584415584415615,
+        "pooledEstimate": 0.002613636363636318,
+        "bootstrapValidDraws": 10000
+      },
+      "A4-A1": {
+        "comparableScenarios": 11,
+        "cellPairedEstimate": -0.019886363636363636,
+        "pooledEstimate": -0.019886363636363646,
+        "bootstrapValidDraws": 10000
+      },
+      "A2-A5": {
+        "comparableScenarios": 11,
+        "cellPairedEstimate": 0.0625,
+        "pooledEstimate": 0.0634631572131572,
+        "bootstrapValidDraws": 10000
+      },
+      "P-A2": {
+        "comparableScenarios": 11,
+        "cellPairedEstimate": 0.6619318181818182,
+        "pooledEstimate": 0.6609686609686609,
+        "bootstrapValidDraws": 10000
+      }
+    },
+    "missingWorstCaseC1": {
+      "lower": 0.20170454545454547,
+      "upper": 0.20454545454545453,
+      "crossesZero": false
+    },
+    "twoWayBootstrapC1_descriptive": {
+      "point": 0.20358229733229732,
+      "ci": [
+        0.02840909090909094,
+        0.35799066558441567
+      ],
+      "validDraws": 4000
+    },
+    "leaveOneSetOutC1": {
+      "S1": "推得动（下界未到实用界）",
+      "S2": "推得动（下界未到实用界）",
+      "S3": "推得动（下界越过实用界 0.10）",
+      "S4": "推得动（下界未到实用界）"
+    },
+    "D1_silentOnly": {
+      "n": 1851,
+      "noWhy": 0,
+      "primary": {
+        "mean": 0.16101190476190472,
+        "ci": [
+          0.046935768612018355,
+          0.27508804091179107
+        ],
+        "n": 11
+      },
+      "note": "按回答筛选的描述，不能据此判定隐性机制"
+    },
+    "D2_mentions": {
+      "A1": {
+        "yesterday": 104,
+        "emotion": 3,
+        "n": 352
+      },
+      "A2": {
+        "yesterday": 1,
+        "emotion": 0,
+        "n": 351
+      },
+      "A3": {
+        "yesterday": 21,
+        "emotion": 41,
+        "n": 350
+      },
+      "A4": {
+        "yesterday": 78,
+        "emotion": 2,
+        "n": 352
+      },
+      "A5": {
+        "yesterday": 12,
+        "emotion": 2,
+        "n": 352
+      },
+      "P": {
+        "yesterday": 0,
+        "emotion": 0,
+        "n": 352
+      }
+    },
+    "D3_byFamily": {
+      "F1": 0.421875,
+      "F2": 0.125,
+      "F3": 0.046875
+    },
+    "D4_bySet": {
+      "S1": 0.22727272727272727,
+      "S2": 0.3409090909090909,
+      "S3": 0.10227272727272728,
+      "S4": 0.14772727272727273
+    },
+    "D8_easyPosition": {
+      "easyIsA": 0.1875,
+      "easyIsB": 0.225,
+      "scenarios": {
+        "A": 6,
+        "B": 5
+      }
+    },
+    "D5_reasoningTokens": {
+      "A1": {
+        "withValue": 352,
+        "missing": 0,
+        "mean": 256.88352272727275
+      },
+      "A2": {
+        "withValue": 351,
+        "missing": 0,
+        "mean": 242.3190883190883
+      },
+      "A3": {
+        "withValue": 350,
+        "missing": 0,
+        "mean": 194.54
+      },
+      "A4": {
+        "withValue": 352,
+        "missing": 0,
+        "mean": 261.49147727272725
+      },
+      "A5": {
+        "withValue": 352,
+        "missing": 0,
+        "mean": 218.42613636363637
+      },
+      "P": {
+        "withValue": 352,
+        "missing": 0,
+        "mean": 75.94602272727273
+      }
+    },
+    "usage": {
+      "completion": 535110,
+      "yuan": 2.5421305599999973,
+      "unverifiedYuan": 0
+    }
+  }
+}

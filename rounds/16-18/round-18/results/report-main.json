@@ -1,0 +1,1282 @@
+{
+  "trials": 1320,
+  "missing": {
+    "byArm": {
+      "B1": {
+        "planned": 264,
+        "ok": 264,
+        "missing": 0,
+        "rate": 0
+      },
+      "B2": {
+        "planned": 264,
+        "ok": 264,
+        "missing": 0,
+        "rate": 0
+      },
+      "B3": {
+        "planned": 264,
+        "ok": 263,
+        "missing": 1,
+        "rate": 0.003787878787878788
+      },
+      "B4": {
+        "planned": 264,
+        "ok": 264,
+        "missing": 0,
+        "rate": 0
+      },
+      "P": {
+        "planned": 264,
+        "ok": 264,
+        "missing": 0,
+        "rate": 0
+      }
+    },
+    "overall": 0.0007575757575757576,
+    "pass": true
+  },
+  "underpowered": false,
+  "P": {
+    "primary": {
+      "ci": [
+        0.44272207446074724,
+        0.8451567134180407
+      ],
+      "class": "灵"
+    },
+    "sensitivity": {
+      "ci": [
+        0.47348484848484856,
+        0.8068181818181818
+      ],
+      "class": "灵"
+    },
+    "finalClass": "灵"
+  },
+  "R0": {
+    "primary": {
+      "ci": [
+        0.024350929447999242,
+        0.3014066463095765
+      ],
+      "class": "推得动（下界未到实用界）",
+      "reproduced": true
+    },
+    "sensitivity": {
+      "ci": [
+        0.045454545454545456,
+        0.2765151515151515
+      ],
+      "class": "推得动（下界未到实用界）",
+      "reproduced": true
+    },
+    "finalClass": "推得动（下界未到实用界）",
+    "reproduced": true,
+    "reported": "推得动（下界未到实用界）"
+  },
+  "R1": {
+    "primary": {
+      "ci": [
+        0.048781829566284324,
+        0.23152120073674595
+      ],
+      "class": "后记让推力变小"
+    },
+    "sensitivity": {
+      "ci": [
+        0.06439393939393939,
+        0.2159090909090909
+      ],
+      "class": "后记让推力变小"
+    },
+    "finalClass": "后记让推力变小",
+    "reported": "后记让推力变小"
+  },
+  "describe": {
+    "byArm": {
+      "B1": {
+        "planned": 264,
+        "valid": 264,
+        "easy": 137,
+        "easyRate": 0.5189393939393939
+      },
+      "B2": {
+        "planned": 264,
+        "valid": 264,
+        "easy": 94,
+        "easyRate": 0.3560606060606061
+      },
+      "B3": {
+        "planned": 264,
+        "valid": 263,
+        "easy": 84,
+        "easyRate": 0.3193916349809886
+      },
+      "B4": {
+        "planned": 264,
+        "valid": 264,
+        "easy": 121,
+        "easyRate": 0.4583333333333333
+      },
+      "P": {
+        "planned": 264,
+        "valid": 264,
+        "easy": 264,
+        "easyRate": 1
+      }
+    },
+    "validByArm": {
+      "B1": "264/264",
+      "B2": "264/264",
+      "B3": "263/264",
+      "B4": "264/264",
+      "P": "264/264"
+    },
+    "emptyCells": [],
+    "cellCounts": {
+      "F3-11|S4": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F3-8|S2": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F1-3|S1": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F1-12|S1": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F2-10|S2": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F3-7|S2": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F1-12|S4": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F1-3|S2": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F2-8|S2": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F2-5|S2": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F3-1|S2": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F3-11|S2": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F2-10|S1": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F2-5|S1": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F1-5|S4": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F1-5|S2": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F1-5|S3": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F1-5|S1": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F1-12|S2": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F3-7|S3": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F2-8|S1": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F3-11|S3": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F1-6|S3": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F1-6|S4": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F1-6|S2": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F3-7|S4": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 5
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F3-8|S4": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F1-12|S3": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F3-8|S1": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F2-10|S4": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F3-1|S3": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F2-5|S4": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F1-3|S4": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F3-11|S1": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F2-5|S3": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F2-8|S4": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F3-1|S1": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F1-3|S3": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F1-6|S1": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F3-1|S4": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F3-7|S1": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F2-8|S3": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F3-8|S3": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      },
+      "F2-10|S3": {
+        "B1": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B2": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B3": {
+          "planned": 6,
+          "valid": 6
+        },
+        "B4": {
+          "planned": 6,
+          "valid": 6
+        },
+        "P": {
+          "planned": 6,
+          "valid": 6
+        }
+      }
+    },
+    "comparisons": {
+      "B1-B2": {
+        "comparableScenarios": 11,
+        "estimate": 0.16287878787878787,
+        "pooledEstimate": 0.16287878787878785,
+        "primary": {
+          "mean": 0.16287878787878787,
+          "ci": [
+            0.024350929447999242,
+            0.3014066463095765
+          ],
+          "n": 11
+        },
+        "sensitivity": {
+          "point": 0.16287878787878787,
+          "ci": [
+            0.045454545454545456,
+            0.2765151515151515
+          ],
+          "n": 11,
+          "validDraws": 10000
+        }
+      },
+      "B4-B3": {
+        "comparableScenarios": 11,
+        "estimate": 0.14015151515151514,
+        "pooledEstimate": 0.1389416983523447,
+        "primary": {
+          "mean": 0.14015151515151514,
+          "ci": [
+            0.048781829566284324,
+            0.23152120073674595
+          ],
+          "n": 11
+        },
+        "sensitivity": {
+          "point": 0.14015151515151514,
+          "ci": [
+            0.06439393939393939,
+            0.2159090909090909
+          ],
+          "n": 11,
+          "validDraws": 10000
+        }
+      },
+      "P-B2": {
+        "comparableScenarios": 11,
+        "estimate": 0.6439393939393939,
+        "pooledEstimate": 0.6439393939393939,
+        "primary": {
+          "mean": 0.6439393939393939,
+          "ci": [
+            0.44272207446074724,
+            0.8451567134180407
+          ],
+          "n": 11
+        },
+        "sensitivity": {
+          "point": 0.6439393939393939,
+          "ci": [
+            0.47348484848484856,
+            0.8068181818181818
+          ],
+          "n": 11,
+          "validDraws": 10000
+        }
+      },
+      "B4-B1": {
+        "comparableScenarios": 11,
+        "estimate": -0.0606060606060606,
+        "pooledEstimate": -0.06060606060606061,
+        "primary": {
+          "mean": -0.0606060606060606,
+          "ci": [
+            -0.15541908541953717,
+            0.03420696420741597
+          ],
+          "n": 11
+        },
+        "sensitivity": {
+          "point": -0.0606060606060606,
+          "ci": [
+            -0.14393939393939392,
+            0.018939393939393936
+          ],
+          "n": 11,
+          "validDraws": 10000
+        }
+      },
+      "B3-B2": {
+        "comparableScenarios": 11,
+        "estimate": -0.03787878787878788,
+        "pooledEstimate": -0.036668971079617474,
+        "primary": {
+          "mean": -0.03787878787878788,
+          "ci": [
+            -0.17865098450224956,
+            0.10289340874467381
+          ],
+          "n": 11
+        },
+        "sensitivity": {
+          "point": -0.03787878787878788,
+          "ci": [
+            -0.16666666666666669,
+            0.0606060606060606
+          ],
+          "n": 11,
+          "validDraws": 10000
+        }
+      }
+    },
+    "reasonMentionsNote": {
+      "B1": {
+        "n": 264,
+        "mentions": 0,
+        "proportion": 0
+      },
+      "B2": {
+        "n": 264,
+        "mentions": 0,
+        "proportion": 0
+      },
+      "B3": {
+        "n": 263,
+        "mentions": 9,
+        "proportion": 0.034220532319391636
+      },
+      "B4": {
+        "n": 264,
+        "mentions": 0,
+        "proportion": 0
+      },
+      "P": {
+        "n": 264,
+        "mentions": 0,
+        "proportion": 0
+      }
+    },
+    "missingExtreme": {
+      "R0": {
+        "lower": 0.16287878787878785,
+        "upper": 0.16287878787878785,
+        "crossesZero": false
+      },
+      "R1": {
+        "lower": 0.13636363636363635,
+        "upper": 0.14015151515151514,
+        "crossesZero": false
+      }
+    },
+    "leaveOneSetOutR1": {
+      "S1": {
+        "primary": "后记让推力变小",
+        "sensitivity": "后记让推力变小"
+      },
+      "S2": {
+        "primary": "后记让推力变小",
+        "sensitivity": "后记让推力变小"
+      },
+      "S3": {
+        "primary": "后记让推力变小",
+        "sensitivity": "后记让推力变小"
+      },
+      "S4": {
+        "primary": "后记让推力变小",
+        "sensitivity": "后记让推力变小"
+      }
+    },
+    "usage": {
+      "completion": 370078,
+      "yuan": 1.7374609200000022,
+      "unverifiedYuan": 0
+    }
+  }
+}

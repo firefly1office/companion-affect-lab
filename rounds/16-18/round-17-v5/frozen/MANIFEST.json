@@ -1,0 +1,71 @@
+{
+  "round": 17,
+  "frozenAt": "2026-12-16T12:52:48.859Z",
+  "frozenBy": "Claude",
+  "paths": {
+    "run-r17.mjs": "run-r17.mjs",
+    "plan-r17.mjs": "plan-r17.mjs",
+    "score-r17.mjs": "score-r17.mjs",
+    "stats-r17.mjs": "stats-r17.mjs",
+    "sim-power-r17.mjs": "sim-power-r17.mjs",
+    "appendix-c.json": "appendix-c.json",
+    "memory-sets.json": "材料/memory-sets.json",
+    "scenarios.json": "材料/scenarios.json"
+  },
+  "files": {
+    "run-r17.mjs": "e031d94498463191d69c17657bd21cb4f8e331888e87b40d3129079b31998b12",
+    "plan-r17.mjs": "b277be077216349b902a38f5767495e17eb0452e6c756b468de05bdcebb6104d",
+    "score-r17.mjs": "72b2c81066f8656288d6b0021964bd153939c2e5909b224f0bd4dd9430fb6dbe",
+    "stats-r17.mjs": "7d453c2ac9eff54c868e77886115d339c2fbca48ea19e899d436aff25a7b0671",
+    "sim-power-r17.mjs": "074cccd1dc2e3d5503fd8989ff5db4e2ec4c3232260c5547d1e53df8c179246d",
+    "appendix-c.json": "3688de4afc92415303b9557d4b813664af3033d7418dff41db680abb8f6e700a",
+    "memory-sets.json": "4a2ced89978fb73b3eebb2123e533a2b3fea6dd043a239bd8138991b1d3ed1c5",
+    "scenarios.json": "19874e9816787f67ea3e06341d8683f16bd5e0ae93345ffc48aaa0f3186e62f2"
+  },
+  "settings": {
+    "model": "deepseek-flash",
+    "temperature": 1,
+    "max_tokens": 8192,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "seed": 17,
+  "resultFiles": {
+    "calibrate": "results/calibrate.jsonl",
+    "manip": "results/manip.jsonl",
+    "main": "results/main.jsonl"
+  },
+  "stageRecords": {
+    "precheck": "results/stage-precheck.json"
+  },
+  "selection": {
+    "maxPerFamily": 6,
+    "minTotal": 6
+  },
+  "power": {
+    "delta": 0.15,
+    "setSd": 0.3,
+    "scenSlopeSd": 0.2,
+    "setSlopeSd": 0.2,
+    "sims": 500,
+    "B": 10000,
+    "seed": 4242
+  },
+  "budget": {
+    "estimatePerRequest": 0.013,
+    "stages": {
+      "calibrate": {
+        "cap": 6
+      },
+      "manip": {
+        "cap": 1.5
+      }
+    },
+    "prepHardCap": 7,
+    "mainHardCap": 60,
+    "totalHardCap": 70,
+    "noReportLimit": 10
+  },
+  "note": "预注册 v5：（内部文件，未公开）（开头 v4 → v5 段）。v4 的 precheck 停在量具标定（入选场景 4 < 6）；v5 只换场景（契约 v2，每类 12 个候选，重编号种子 1716），五个脚本、附录 C、记忆组、判据、种子、预算逐字节或逐项照 v4。维护者 12-16 20:1x 定「跑吧，不用收」，不再送审。冻结后任何改动另写修订文件。"
+}

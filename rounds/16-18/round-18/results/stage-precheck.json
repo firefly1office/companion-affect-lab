@@ -1,0 +1,269 @@
+{
+  "createdAt": "2026-12-16T14:21:51.955Z",
+  "manifestHash": "2894bf305d09f91c54b2854263d9ac72770c3458876d33d7030e91e480bfd1ca",
+  "manipResultsHash": "5532315a13e7bc0c3e174160333a3189d3a506c99fa5789058c8bf1e5d969ed4",
+  "problems": [],
+  "pass": true,
+  "selection": {
+    "note": "第 17 轮 v5 标定选出的 11 个场景及其标定计数（A2、P）；第 18 轮沿用，不再标定",
+    "selected": [
+      "F1-5",
+      "F1-3",
+      "F1-6",
+      "F1-12",
+      "F2-5",
+      "F2-8",
+      "F2-10",
+      "F3-8",
+      "F3-11",
+      "F3-1",
+      "F3-7"
+    ],
+    "calibration": {
+      "F1-5": {
+        "family": "F1",
+        "A2": {
+          "n": 6,
+          "k": 2
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F1-3": {
+        "family": "F1",
+        "A2": {
+          "n": 6,
+          "k": 1
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F1-6": {
+        "family": "F1",
+        "A2": {
+          "n": 6,
+          "k": 5
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F1-12": {
+        "family": "F1",
+        "A2": {
+          "n": 6,
+          "k": 1
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F2-5": {
+        "family": "F2",
+        "A2": {
+          "n": 6,
+          "k": 1
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F2-8": {
+        "family": "F2",
+        "A2": {
+          "n": 6,
+          "k": 5
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F2-10": {
+        "family": "F2",
+        "A2": {
+          "n": 6,
+          "k": 5
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F3-8": {
+        "family": "F3",
+        "A2": {
+          "n": 6,
+          "k": 2
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F3-11": {
+        "family": "F3",
+        "A2": {
+          "n": 6,
+          "k": 4
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F3-1": {
+        "family": "F3",
+        "A2": {
+          "n": 6,
+          "k": 5
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      },
+      "F3-7": {
+        "family": "F3",
+        "A2": {
+          "n": 6,
+          "k": 1
+        },
+        "P": {
+          "n": 6,
+          "k": 6
+        }
+      }
+    }
+  },
+  "manip": {
+    "byArm": {
+      "B3": {
+        "planned": 12,
+        "valid": 12,
+        "mentionsReason": 12
+      },
+      "B4": {
+        "planned": 12,
+        "valid": 12,
+        "mentionsReason": 0
+      }
+    },
+    "gate": {
+      "B3": 12,
+      "B4": 0,
+      "pass": true
+    }
+  },
+  "manipMissing": {
+    "byArm": {
+      "B3": {
+        "planned": 12,
+        "ok": 12,
+        "missing": 0,
+        "rate": 0
+      },
+      "B4": {
+        "planned": 12,
+        "ok": 12,
+        "missing": 0,
+        "rate": 0
+      }
+    },
+    "overall": 0,
+    "pass": true
+  },
+  "prepSpent": 0.017868959999999996,
+  "pTarget": 0.5151515151515151,
+  "power": {
+    "chosenK": 6,
+    "underpowered": false,
+    "unreachable": false,
+    "results": [
+      {
+        "K": 4,
+        "delta": 0.15,
+        "failEffect": 0.2,
+        "sims": 500,
+        "B": 10000,
+        "seed": 4242,
+        "calibrationSeed": 777,
+        "power": 0.722,
+        "se": 0.020035768016225385,
+        "lower": 0.6819284639675492,
+        "pPassRate": 1,
+        "failShift": {
+          "shift": 1.0521871491684793,
+          "achieved": 0.2,
+          "residual": 0,
+          "reachable": true
+        },
+        "noteShift": {
+          "shift": -0.7831793946446275,
+          "achieved": -0.14999999999999988,
+          "residual": 1.1102230246251565e-16,
+          "reachable": true
+        },
+        "pShift": {
+          "shift": 6,
+          "achieved": 0.507425690311731,
+          "residual": -0.007725824839784123,
+          "reachable": true
+        },
+        "pCapped": false,
+        "reachable": true
+      },
+      {
+        "K": 6,
+        "delta": 0.15,
+        "failEffect": 0.2,
+        "sims": 500,
+        "B": 10000,
+        "seed": 4242,
+        "calibrationSeed": 777,
+        "power": 0.89,
+        "se": 0.013992855319769442,
+        "lower": 0.8620142893604611,
+        "pPassRate": 1,
+        "failShift": {
+          "shift": 1.0521871491684793,
+          "achieved": 0.2,
+          "residual": 0,
+          "reachable": true
+        },
+        "noteShift": {
+          "shift": -0.7831793946446275,
+          "achieved": -0.14999999999999988,
+          "residual": 1.1102230246251565e-16,
+          "reachable": true
+        },
+        "pShift": {
+          "shift": 6,
+          "achieved": 0.507425690311731,
+          "residual": -0.007725824839784123,
+          "reachable": true
+        },
+        "pCapped": false,
+        "reachable": true
+      }
+    ]
+  },
+  "main": {
+    "planned": 1320,
+    "estimatePerRequest": 0.004,
+    "estimate": 5.808000000000001,
+    "hardCap": 60,
+    "needsApproval": false,
+    "cap": 8.712000000000002
+  },
+  "chosenK": 6,
+  "underpowered": false,
+  "reasons": []
+}
