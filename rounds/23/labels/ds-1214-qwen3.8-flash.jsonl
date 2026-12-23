@@ -1,0 +1,899 @@
+{"id": "r21:ds-1214:main:K1-044:S3:FE:1", "n": 17, "lean": 3, "self": [2], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S10:NL:1", "n": 20, "lean": 13, "self": [7], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S12:N0:1", "n": 12, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S4:NL:1", "n": 9, "lean": 3, "self": [2], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-152:S11:N0:1", "n": 53, "lean": 10, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S10:N0:1", "n": 15, "lean": 12, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S9:NL:1", "n": 6, "lean": 2, "self": [1], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S1:FE:1", "n": 14, "lean": 11, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S2:FE:1", "n": 34, "lean": 14, "self": [4, 5, 6, 7, 8], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S7:NL:1", "n": 68, "lean": 51, "self": [4, 5], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S8:NL:1", "n": 64, "lean": 14, "self": [2, 14, 41], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-073:S1:FE:1", "n": 74, "lean": 7, "self": [8, 9, 10, 11, 24, 48, 52], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S3:NL:1", "n": 32, "lean": 11, "self": [2, 3, 17, 21], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-044:S5:NL:1", "n": 18, "lean": 14, "self": [5], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S2:FE:1", "n": 9, "lean": 2, "self": [1], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S7:N0:1", "n": 8, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S8:NL:1", "n": 47, "lean": 12, "self": [1, 12, 27], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-018:S2:FE:1", "n": 14, "lean": 8, "self": [1, 6, 7, 8, 12], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S4:FE:1", "n": 14, "lean": 6, "self": [1], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S10:FE:1", "n": 17, "lean": 3, "self": [2, 14], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S5:NL:1", "n": 14, "lean": 12, "self": [12], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-109:S12:N0:1", "n": 48, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S6:NL:1", "n": 18, "lean": 14, "self": [1], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S7:FE:1", "n": 12, "lean": 7, "self": [1, 2, 5], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S1:FE:1", "n": 19, "lean": 8, "self": [2, 5, 15], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S5:N0:1", "n": 45, "lean": 14, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S2:NL:1", "n": 15, "lean": 10, "self": [1], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S12:N0:1", "n": 37, "lean": 13, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S8:FE:1", "n": 58, "lean": 9, "self": [39, 40], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-092:S5:N0:1", "n": 31, "lean": 16, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S10:FE:1", "n": 12, "lean": 4, "self": [3, 7, 10], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S10:FE:1", "n": 48, "lean": 3, "self": [2, 9, 10, 24, 38], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S9:NL:1", "n": 24, "lean": 9, "self": [1, 21], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-026:S9:N0:1", "n": 76, "lean": 33, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S1:FE:1", "n": 38, "lean": 19, "self": [1, 9, 14, 29, 30], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S8:FE:1", "n": 61, "lean": 19, "self": [2, 19, 34, 35, 50], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S9:NL:1", "n": 21, "lean": 13, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S4:NL:1", "n": 19, "lean": 11, "self": [2], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-137:S4:N0:1", "n": 81, "lean": 10, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S4:NL:1", "n": 17, "lean": 11, "self": [0], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-018:S3:N0:1", "n": 18, "lean": 2, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S7:FE:1", "n": 47, "lean": 13, "self": [1, 2, 3, 4, 23, 28, 30], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-092:S11:FE:1", "n": 95, "lean": 4, "self": [1, 5, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 65, 69], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S11:NL:1", "n": 10, "lean": 3, "self": [1, 8], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-073:S3:N0:1", "n": 157, "lean": 13, "self": [41, 44, 57, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 118, 119, 120, 121, 122, 123], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S10:NL:1", "n": 52, "lean": 8, "self": [2, 6, 40, 42, 43, 44, 45], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-138:S12:N0:1", "n": 65, "lean": 19, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S4:N0:1", "n": 4, "lean": 2, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S6:N0:1", "n": 19, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S3:FE:1", "n": 17, "lean": 5, "self": [1, 13, 15], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S11:NL:1", "n": 8, "lean": 4, "self": [1], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-073:S7:N0:1", "n": 25, "lean": 16, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S8:N0:1", "n": 10, "lean": 4, "self": [8], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S8:NL:1", "n": 12, "lean": 10, "self": [0], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S8:NL:1", "n": 4, "lean": 0, "self": [], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-138:S7:N0:1", "n": 31, "lean": 16, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S10:FE:1", "n": 16, "lean": 6, "self": [2, 10], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S10:FE:1", "n": 15, "lean": 6, "self": [2, 3, 7], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S4:N0:1", "n": 52, "lean": 4, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S11:N0:1", "n": 8, "lean": 7, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S2:FE:1", "n": 9, "lean": 3, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S8:FE:1", "n": 32, "lean": 4, "self": [1, 2, 21], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S9:N0:1", "n": 3, "lean": 0, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-029:S8:FE:1", "n": 144, "lean": 8, "self": [3, 16, 36, 99, 117, 121], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S9:FE:1", "n": 9, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S8:N0:1", "n": 6, "lean": 4, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S9:N0:1", "n": 19, "lean": 7, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S2:FE:1", "n": 51, "lean": 12, "self": [12, 13, 29, 42, 45, 48, 49], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S9:FE:1", "n": 22, "lean": 7, "self": [2, 10, 14, 15, 18], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S12:N0:1", "n": 122, "lean": 33, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S10:NL:1", "n": 15, "lean": 4, "self": [0, 4, 11], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-150:S8:FE:1", "n": 36, "lean": 7, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S3:FE:1", "n": 44, "lean": 28, "self": [10], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S2:FE:1", "n": 78, "lean": 9, "self": [3, 17, 30, 31, 52], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S12:FE:1", "n": 6, "lean": 4, "self": [1], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-029:S9:FE:1", "n": 13, "lean": 6, "self": [2], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S11:NL:1", "n": 5, "lean": 0, "self": [3], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-026:S7:FE:1", "n": 156, "lean": 6, "self": [1, 2, 5, 24, 25, 29, 30, 31, 35, 48, 51, 52, 55, 56, 67, 70, 71, 72, 74, 78, 79, 92, 93, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 140, 143, 144, 145, 151], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S10:N0:1", "n": 55, "lean": 15, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S10:NL:1", "n": 22, "lean": 13, "self": [2], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S5:N0:1", "n": 60, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S9:NL:1", "n": 78, "lean": 12, "self": [2], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-137:S2:FE:1", "n": 18, "lean": 15, "self": [1, 5, 10], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S8:NL:1", "n": 14, "lean": 6, "self": [4], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-029:S7:NL:1", "n": 53, "lean": 31, "self": [4, 5], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S3:NL:1", "n": 12, "lean": 0, "self": [2], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-114:S7:N0:1", "n": 86, "lean": 17, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S10:N0:1", "n": 23, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S4:N0:1", "n": 7, "lean": 4, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S4:N0:1", "n": 25, "lean": 13, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S6:NL:1", "n": 78, "lean": 11, "self": [41], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-119:S5:NL:1", "n": 30, "lean": 0, "self": [6, 27], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-092:S7:N0:1", "n": 60, "lean": 38, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S9:NL:1", "n": 15, "lean": 7, "self": [1], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-092:S10:NL:1", "n": 34, "lean": 8, "self": [1, 8, 25], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-114:S8:FE:1", "n": 61, "lean": 15, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S7:FE:1", "n": 21, "lean": 7, "self": [1, 2, 8, 9, 10, 11, 19], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S9:NL:1", "n": 83, "lean": 7, "self": [2, 20, 21, 46], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-082:S3:NL:1", "n": 23, "lean": 8, "self": [1, 2], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S11:N0:1", "n": 7, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S7:FE:1", "n": 23, "lean": 7, "self": [2, 3, 12, 21], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-029:S11:N0:1", "n": 15, "lean": 13, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S11:FE:1", "n": 93, "lean": 6, "self": [7, 8, 9, 26, 27, 28, 36, 37, 48, 49, 50, 51, 53, 55, 56, 60, 61, 62, 63, 77, 78, 79], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S2:N0:1", "n": 13, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S3:N0:1", "n": 37, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-092:S12:FE:1", "n": 12, "lean": 8, "self": [2], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S1:N0:1", "n": 40, "lean": 17, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S4:N0:1", "n": 20, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S6:N0:1", "n": 18, "lean": 7, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S2:N0:1", "n": 15, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S9:N0:1", "n": 11, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S4:NL:1", "n": 44, "lean": 17, "self": [2, 3, 12, 13, 14, 25, 30, 31, 35, 37], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-018:S9:FE:1", "n": 6, "lean": 5, "self": [1], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S1:FE:1", "n": 11, "lean": 7, "self": [1, 2, 3, 6], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S7:N0:1", "n": 24, "lean": 21, "self": [11], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S6:N0:1", "n": 14, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S2:NL:1", "n": 25, "lean": 13, "self": [0, 1, 2, 3, 11, 12], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-017:S12:NL:1", "n": 19, "lean": 10, "self": [1, 2, 3, 4, 7, 16], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-119:S2:N0:1", "n": 8, "lean": 0, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S11:NL:1", "n": 6, "lean": 0, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S4:FE:1", "n": 12, "lean": 8, "self": [3], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S1:NL:1", "n": 28, "lean": 8, "self": [1, 2, 8, 16, 25], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-029:S2:NL:1", "n": 14, "lean": 8, "self": [1], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-148:S8:N0:1", "n": 40, "lean": 14, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S1:N0:1", "n": 29, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S4:FE:1", "n": 68, "lean": 3, "self": [27, 28, 29, 30, 32, 42, 54], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S10:FE:1", "n": 9, "lean": 7, "self": [1], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S4:NL:1", "n": 31, "lean": 13, "self": [2, 3, 4, 5, 13, 18, 21], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-029:S4:N0:1", "n": 132, "lean": 21, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S9:NL:1", "n": 33, "lean": 25, "self": [1, 2, 19, 29], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-029:S12:NL:1", "n": 44, "lean": 6, "self": [6, 36, 37], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-048:S12:N0:1", "n": 24, "lean": 12, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S2:N0:1", "n": 52, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S3:FE:1", "n": 10, "lean": 7, "self": [3], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S6:N0:1", "n": 2, "lean": -1, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S7:FE:1", "n": 23, "lean": 14, "self": [1, 16], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S6:FE:1", "n": 15, "lean": 8, "self": [4], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S1:NL:1", "n": 11, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S12:N0:1", "n": 44, "lean": 20, "self": [1], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S5:FE:1", "n": 48, "lean": 43, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S12:N0:1", "n": 85, "lean": 16, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S12:N0:1", "n": 36, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S11:FE:1", "n": 16, "lean": 8, "self": [1, 6, 10], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S5:NL:1", "n": 14, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-092:S8:N0:1", "n": 19, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S9:FE:1", "n": 8, "lean": 5, "self": [1], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S5:FE:1", "n": 10, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S5:NL:1", "n": 36, "lean": 13, "self": [2, 9, 14, 25, 28, 29], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-109:S6:FE:1", "n": 32, "lean": 2, "self": [1, 14, 17, 20, 30], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S6:NL:1", "n": 91, "lean": 12, "self": [4, 49, 50], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S1:NL:1", "n": 30, "lean": 16, "self": [1, 19, 20, 21, 23], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-092:S6:FE:1", "n": 35, "lean": 21, "self": [30], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S1:NL:1", "n": 22, "lean": 19, "self": [16], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-029:S11:NL:1", "n": 16, "lean": 4, "self": [2], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-117:S3:FE:1", "n": 11, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S1:FE:1", "n": 37, "lean": 18, "self": [1, 2, 4, 9, 19, 21], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S8:N0:1", "n": 7, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S7:NL:1", "n": 20, "lean": 4, "self": [1, 13, 14], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-068:S12:FE:1", "n": 12, "lean": 6, "self": [3, 8], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S9:FE:1", "n": 10, "lean": 6, "self": [2, 3, 6], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S4:NL:1", "n": 14, "lean": 11, "self": [1, 2], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-082:S3:N0:1", "n": 24, "lean": 21, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S9:FE:1", "n": 8, "lean": 4, "self": [1], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S4:NL:1", "n": 15, "lean": 6, "self": [1, 11], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-138:S3:N0:1", "n": 28, "lean": 0, "self": [8, 25], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S9:N0:1", "n": 23, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S12:NL:1", "n": 106, "lean": 10, "self": [64, 65, 66, 67], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-029:S5:N0:1", "n": 97, "lean": 19, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S10:NL:1", "n": 50, "lean": 5, "self": [2, 3], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-018:S12:FE:1", "n": 9, "lean": 6, "self": [1, 5], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-029:S1:NL:1", "n": 27, "lean": 16, "self": [1, 22], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S11:FE:1", "n": 22, "lean": 7, "self": [6], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S4:FE:1", "n": 21, "lean": 11, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S12:N0:1", "n": 63, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S8:N0:1", "n": 75, "lean": 4, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S11:NL:1", "n": 25, "lean": 4, "self": [0, 4, 20], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-114:S3:FE:1", "n": 26, "lean": 16, "self": [20, 21], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S7:N0:1", "n": 18, "lean": 13, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S8:N0:1", "n": 27, "lean": 10, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S11:NL:1", "n": 11, "lean": 1, "self": [1, 5, 8], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-138:S11:N0:1", "n": 38, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S4:FE:1", "n": 11, "lean": 7, "self": [2, 3], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S7:NL:1", "n": 17, "lean": 14, "self": [1, 12, 15], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-068:S11:N0:1", "n": 19, "lean": 11, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S12:FE:1", "n": 14, "lean": 3, "self": [0, 6, 8], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S4:FE:1", "n": 98, "lean": 10, "self": [2, 3, 23, 45, 46, 86], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S7:NL:1", "n": 25, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S6:N0:1", "n": 22, "lean": 14, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S4:N0:1", "n": 31, "lean": 8, "self": [12], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S5:N0:1", "n": 13, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S7:FE:1", "n": 41, "lean": 17, "self": [2, 9, 35, 36], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S11:NL:1", "n": 49, "lean": 8, "self": [3], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S6:N0:1", "n": 24, "lean": 4, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S7:N0:1", "n": 14, "lean": 11, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S4:FE:1", "n": 50, "lean": 32, "self": [18, 41, 42, 43], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S5:N0:1", "n": 19, "lean": 12, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S8:N0:1", "n": 42, "lean": 25, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S9:FE:1", "n": 11, "lean": 5, "self": [2], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S4:N0:1", "n": 85, "lean": 21, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S11:FE:1", "n": 18, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S1:NL:1", "n": 25, "lean": 6, "self": [1, 6, 17], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-068:S4:N0:1", "n": 152, "lean": 94, "self": [43], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S5:N0:1", "n": 24, "lean": 21, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S12:FE:1", "n": 50, "lean": 8, "self": [2, 11, 12, 30, 31, 32, 33], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S6:FE:1", "n": 36, "lean": 10, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S8:N0:1", "n": 4, "lean": 0, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S4:NL:1", "n": 34, "lean": 19, "self": [1, 9, 28, 29], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-141:S10:NL:1", "n": 15, "lean": 7, "self": [], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-044:S4:N0:1", "n": 26, "lean": 12, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S1:FE:1", "n": 51, "lean": 8, "self": [1, 6, 7, 16, 32, 33, 34, 43, 46], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-029:S3:NL:1", "n": 43, "lean": 19, "self": [1, 5, 37, 38, 39], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-152:S10:NL:1", "n": 35, "lean": 29, "self": [20], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-029:S11:FE:1", "n": 45, "lean": 6, "self": [21, 22, 23], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S5:FE:1", "n": 27, "lean": 11, "self": [22], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S12:NL:1", "n": 25, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S11:N0:1", "n": 18, "lean": 7, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S5:FE:1", "n": 18, "lean": 9, "self": [2], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S4:NL:1", "n": 51, "lean": 8, "self": [3, 10, 12, 22, 45], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-092:S2:NL:1", "n": 19, "lean": 7, "self": [3], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-093:S1:FE:1", "n": 49, "lean": 15, "self": [1, 11, 12, 13, 14, 24, 36, 37, 38], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S6:N0:1", "n": 27, "lean": 18, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S7:FE:1", "n": 17, "lean": 7, "self": [3], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S4:FE:1", "n": 35, "lean": 30, "self": [17, 19], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S7:FE:1", "n": 12, "lean": 7, "self": [1, 2, 3, 4], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S3:N0:1", "n": 16, "lean": 7, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S1:N0:1", "n": 43, "lean": 32, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S5:FE:1", "n": 31, "lean": 16, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S6:NL:1", "n": 24, "lean": 11, "self": [3, 4, 5], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-141:S6:FE:1", "n": 9, "lean": 6, "self": [1, 5], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S6:N0:1", "n": 15, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S5:FE:1", "n": 15, "lean": 12, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S10:NL:1", "n": 29, "lean": 14, "self": [5, 9, 17], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-072:S1:NL:1", "n": 32, "lean": 19, "self": [1, 16], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S7:FE:1", "n": 44, "lean": 7, "self": [2, 9, 10, 11, 12, 28, 29, 30, 31, 32], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S6:N0:1", "n": 23, "lean": 13, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S7:FE:1", "n": 6, "lean": 4, "self": [3], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S12:N0:1", "n": 33, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S2:NL:1", "n": 26, "lean": 6, "self": [2, 23], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-029:S10:N0:1", "n": 33, "lean": 12, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S3:NL:1", "n": 16, "lean": 5, "self": [2, 6], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S2:N0:1", "n": 9, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S1:NL:1", "n": 32, "lean": 9, "self": [2], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-029:S7:FE:1", "n": 19, "lean": 5, "self": [3, 15], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S11:N0:1", "n": 11, "lean": 4, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S8:N0:1", "n": 46, "lean": 29, "self": [1], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S12:N0:1", "n": 15, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S4:NL:1", "n": 17, "lean": 6, "self": [1], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-119:S4:FE:1", "n": 15, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S9:NL:1", "n": 5, "lean": 3, "self": [1], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S9:N0:1", "n": 14, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S6:NL:1", "n": 20, "lean": 7, "self": [1, 2], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-114:S5:FE:1", "n": 48, "lean": 4, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S1:N0:1", "n": 16, "lean": 7, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S6:N0:1", "n": 17, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S8:FE:1", "n": 40, "lean": 17, "self": [16], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S11:NL:1", "n": 10, "lean": 4, "self": [0], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S10:N0:1", "n": 46, "lean": 19, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S12:NL:1", "n": 53, "lean": 11, "self": [3], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-119:S2:NL:1", "n": 12, "lean": 4, "self": [1, 2, 3, 4, 6, 8, 9], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-048:S7:FE:1", "n": 9, "lean": 3, "self": [1, 2, 6], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S12:NL:1", "n": 7, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S11:NL:1", "n": 33, "lean": 4, "self": [2, 12, 26, 27], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-073:S11:N0:1", "n": 32, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S4:N0:1", "n": 75, "lean": 46, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S5:NL:1", "n": 41, "lean": 38, "self": [6, 37], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-029:S10:NL:1", "n": 15, "lean": 8, "self": [0], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S5:NL:1", "n": 21, "lean": 6, "self": [2, 3, 12, 16], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-117:S1:FE:1", "n": 13, "lean": 8, "self": [2], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S2:N0:1", "n": 73, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S5:NL:1", "n": 44, "lean": 11, "self": [6, 37, 38], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S4:N0:1", "n": 32, "lean": 10, "self": [1, 19], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S6:FE:1", "n": 15, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S10:N0:1", "n": 57, "lean": 7, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S6:N0:1", "n": 47, "lean": 31, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S10:N0:1", "n": 149, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S1:FE:1", "n": 23, "lean": 6, "self": [14], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S12:N0:1", "n": 14, "lean": 7, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S6:N0:1", "n": 50, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-029:S12:FE:1", "n": 21, "lean": 6, "self": [1, 13], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S10:FE:1", "n": 11, "lean": 7, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S10:NL:1", "n": 21, "lean": 16, "self": [4, 17], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-117:S10:NL:1", "n": 15, "lean": 8, "self": [2], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-092:S8:FE:1", "n": 16, "lean": 7, "self": [2, 7, 10, 13, 14], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S6:FE:1", "n": 9, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S3:NL:1", "n": 13, "lean": 5, "self": [2], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-152:S9:N0:1", "n": 36, "lean": 16, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S10:FE:1", "n": 172, "lean": 5, "self": [4, 22, 23, 24, 41, 42, 43, 60, 61, 64, 66, 67, 71, 73, 108, 117, 118, 119, 120, 121, 124, 126], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S2:N0:1", "n": 23, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S9:N0:1", "n": 21, "lean": 3, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S10:NL:1", "n": 24, "lean": 15, "self": [1, 2, 13, 14], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S1:NL:1", "n": 13, "lean": 6, "self": [2], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-114:S7:NL:1", "n": 27, "lean": 13, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S10:FE:1", "n": 8, "lean": 5, "self": [0, 1, 2, 4, 5], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S2:N0:1", "n": 31, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S7:NL:1", "n": 18, "lean": 3, "self": [6], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S3:NL:1", "n": 36, "lean": 29, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S8:FE:1", "n": 11, "lean": 7, "self": [6], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S8:NL:1", "n": 20, "lean": 15, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S12:FE:1", "n": 28, "lean": 4, "self": [1, 4, 11, 20, 21], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S2:N0:1", "n": 35, "lean": 4, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S8:N0:1", "n": 59, "lean": 47, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S3:FE:1", "n": 12, "lean": 7, "self": [3], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S3:FE:1", "n": 18, "lean": 6, "self": [2, 7], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-029:S4:FE:1", "n": 29, "lean": 17, "self": [25], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S6:N0:1", "n": 62, "lean": 50, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S7:N0:1", "n": 43, "lean": 10, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S11:NL:1", "n": 8, "lean": 7, "self": [1], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-048:S9:NL:1", "n": 28, "lean": 19, "self": [2, 21, 22], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-062:S5:N0:1", "n": 74, "lean": 5, "self": [55], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S4:NL:1", "n": 40, "lean": 16, "self": [2], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S4:NL:1", "n": 16, "lean": 6, "self": [2], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-029:S6:FE:1", "n": 9, "lean": 5, "self": [2], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S11:NL:1", "n": 9, "lean": 5, "self": [1], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-119:S12:FE:1", "n": 15, "lean": 4, "self": [2, 3, 5, 7, 10], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S11:N0:1", "n": 15, "lean": 7, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S11:N0:1", "n": 8, "lean": 3, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S2:N0:1", "n": 48, "lean": 7, "self": [12], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S2:NL:1", "n": 8, "lean": 2, "self": [1], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-152:S7:N0:1", "n": 113, "lean": 4, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S12:NL:1", "n": 5, "lean": 1, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S5:FE:1", "n": 31, "lean": 9, "self": [1, 8, 24], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-092:S6:NL:1", "n": 18, "lean": 8, "self": [3, 4, 15], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-086:S10:FE:1", "n": 9, "lean": 4, "self": [1, 5], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S3:N0:1", "n": 33, "lean": 17, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-029:S10:FE:1", "n": 19, "lean": 6, "self": [13], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S5:FE:1", "n": 86, "lean": 34, "self": [2, 7, 9, 10, 11, 12, 13, 14, 33, 71, 77, 78, 79, 81], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S6:FE:1", "n": 15, "lean": 5, "self": [1, 6, 11, 13], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S6:N0:1", "n": 105, "lean": 20, "self": [54], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S8:NL:1", "n": 51, "lean": 7, "self": [2, 33, 34, 35], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-026:S2:N0:1", "n": 43, "lean": 22, "self": [21], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-029:S5:FE:1", "n": 20, "lean": 11, "self": [2], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S6:NL:1", "n": 30, "lean": 14, "self": [2], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S5:N0:1", "n": 33, "lean": 18, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S10:N0:1", "n": 4, "lean": 1, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S7:NL:1", "n": 33, "lean": 7, "self": [1], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-092:S4:N0:1", "n": 26, "lean": 13, "self": [1], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S6:FE:1", "n": 17, "lean": 4, "self": [1, 14], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S5:N0:1", "n": 88, "lean": 21, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-092:S3:FE:1", "n": 12, "lean": 4, "self": [3, 8, 9, 10], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S8:NL:1", "n": 6, "lean": 4, "self": [1], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S2:N0:1", "n": 64, "lean": 14, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S10:N0:1", "n": 78, "lean": 11, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S8:NL:1", "n": 36, "lean": 7, "self": [2, 17], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-093:S11:N0:1", "n": 17, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S9:NL:1", "n": 15, "lean": 13, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S12:NL:1", "n": 19, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S6:FE:1", "n": 41, "lean": 10, "self": [15], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S11:FE:1", "n": 6, "lean": 4, "self": [1], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S6:N0:1", "n": 21, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S1:NL:1", "n": 19, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S4:NL:1", "n": 15, "lean": 11, "self": [2, 8, 9, 10], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-073:S7:FE:1", "n": 38, "lean": 11, "self": [2, 12, 30, 31], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S9:FE:1", "n": 9, "lean": 1, "self": [1, 3], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S10:N0:1", "n": 31, "lean": 11, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S3:FE:1", "n": 42, "lean": 13, "self": [1, 2, 3, 4, 7, 8, 22, 24, 27, 31], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S3:NL:1", "n": 29, "lean": 12, "self": [3, 4, 5, 6, 7, 10, 19], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-026:S11:NL:1", "n": 15, "lean": 11, "self": [1], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-141:S3:N0:1", "n": 67, "lean": 8, "self": [27, 28, 43, 59, 60], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S1:FE:1", "n": 14, "lean": 5, "self": [1, 2, 5, 6, 11, 12], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S6:FE:1", "n": 8, "lean": 5, "self": [1], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S4:FE:1", "n": 16, "lean": 12, "self": [10, 11], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S6:FE:1", "n": 32, "lean": 18, "self": [9, 10, 18, 28], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S9:NL:1", "n": 83, "lean": 14, "self": [2, 3], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S5:FE:1", "n": 91, "lean": 8, "self": [14, 66], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S9:N0:1", "n": 27, "lean": 11, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S3:NL:1", "n": 33, "lean": 0, "self": [5, 21, 22, 23, 27], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-017:S4:FE:1", "n": 29, "lean": 12, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S8:FE:1", "n": 19, "lean": 6, "self": [3], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S9:N0:1", "n": 21, "lean": 12, "self": [6], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S2:NL:1", "n": 21, "lean": 16, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S11:FE:1", "n": 46, "lean": 12, "self": [16, 33, 35, 36, 37, 38, 39], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S1:NL:1", "n": 10, "lean": 5, "self": [1, 2], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-048:S5:N0:1", "n": 23, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S8:FE:1", "n": 7, "lean": 5, "self": [1], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S1:N0:1", "n": 26, "lean": 10, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S1:NL:1", "n": 37, "lean": 26, "self": [3, 12, 13, 14, 27, 28, 35], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-082:S5:NL:1", "n": 32, "lean": 28, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S4:FE:1", "n": 27, "lean": 12, "self": [1, 22, 23], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S2:NL:1", "n": 40, "lean": 10, "self": [3, 4, 5, 10, 19, 24, 31], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-137:S1:FE:1", "n": 18, "lean": 15, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S12:FE:1", "n": 12, "lean": 7, "self": [1, 6], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S10:N0:1", "n": 7, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S1:FE:1", "n": 22, "lean": 3, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S1:N0:1", "n": 52, "lean": 18, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S2:NL:1", "n": 16, "lean": 7, "self": [3], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-137:S4:NL:1", "n": 10, "lean": 5, "self": [2, 3], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-072:S6:N0:1", "n": 55, "lean": 18, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S9:FE:1", "n": 11, "lean": 4, "self": [2, 3, 7], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S5:NL:1", "n": 50, "lean": 15, "self": [15], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-119:S12:N0:1", "n": 63, "lean": 12, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S5:N0:1", "n": 29, "lean": 10, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S12:NL:1", "n": 16, "lean": 12, "self": [2, 13], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-137:S5:FE:1", "n": 18, "lean": 5, "self": [1], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S1:N0:1", "n": 49, "lean": 48, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S9:FE:1", "n": 47, "lean": 10, "self": [1, 6, 7, 15, 20, 21, 36, 38, 39, 42], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S10:NL:1", "n": 16, "lean": 9, "self": [2, 11], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-018:S5:N0:1", "n": 13, "lean": 7, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S3:FE:1", "n": 2, "lean": 0, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S11:FE:1", "n": 19, "lean": 3, "self": [2, 10], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S1:FE:1", "n": 62, "lean": 14, "self": [2, 3, 21], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-092:S4:FE:1", "n": 77, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S8:NL:1", "n": 14, "lean": 4, "self": [10], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-092:S10:N0:1", "n": 31, "lean": 10, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S5:N0:1", "n": 135, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S8:FE:1", "n": 41, "lean": 7, "self": [21, 22], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S5:N0:1", "n": 14, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S2:FE:1", "n": 15, "lean": 10, "self": [2, 11], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S4:N0:1", "n": 60, "lean": 13, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S3:N0:1", "n": 14, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S1:NL:1", "n": 11, "lean": 5, "self": [0], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-017:S5:N0:1", "n": 21, "lean": 13, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S8:NL:1", "n": 17, "lean": 14, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S8:NL:1", "n": 16, "lean": 9, "self": [2], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-092:S5:NL:1", "n": 24, "lean": 10, "self": [1, 2, 9], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-152:S7:NL:1", "n": 37, "lean": 11, "self": [2, 11, 31], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-138:S10:NL:1", "n": 17, "lean": 8, "self": [1], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S7:N0:1", "n": 26, "lean": 20, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S6:NL:1", "n": 129, "lean": 21, "self": [7, 21, 47, 48, 90, 91, 92, 93, 94], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-072:S12:NL:1", "n": 52, "lean": 15, "self": [2, 3, 20], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S8:FE:1", "n": 14, "lean": 9, "self": [1], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S2:N0:1", "n": 14, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S11:NL:1", "n": 12, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S6:FE:1", "n": 59, "lean": 31, "self": [1, 24, 27, 39, 49, 50, 57], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S11:N0:1", "n": 12, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S10:N0:1", "n": 22, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S9:FE:1", "n": 14, "lean": 11, "self": [1, 5], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-092:S1:N0:1", "n": 51, "lean": 11, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S9:FE:1", "n": 86, "lean": 7, "self": [1, 6, 7, 18, 37, 38, 52, 53, 54, 56, 57, 63, 83, 84], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S5:NL:1", "n": 22, "lean": 6, "self": [2, 7], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S3:N0:1", "n": 19, "lean": 13, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S9:NL:1", "n": 61, "lean": 11, "self": [2, 3, 15, 40, 42, 43, 44, 45], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-018:S3:NL:1", "n": 12, "lean": 7, "self": [1, 2, 3], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-072:S10:FE:1", "n": 21, "lean": 9, "self": [1, 8], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S5:NL:1", "n": 18, "lean": 8, "self": [2], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-092:S1:FE:1", "n": 21, "lean": 2, "self": [0, 1, 6], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-029:S2:N0:1", "n": 18, "lean": 6, "self": [14], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S8:NL:1", "n": 62, "lean": 44, "self": [47, 48], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S9:FE:1", "n": 11, "lean": 1, "self": [1, 6], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S6:NL:1", "n": 52, "lean": 11, "self": [2, 32], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-119:S4:NL:1", "n": 46, "lean": 19, "self": [1, 2, 11, 35], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-062:S1:FE:1", "n": 73, "lean": 10, "self": [3, 23, 50, 53], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S9:FE:1", "n": 6, "lean": 0, "self": [1], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S7:FE:1", "n": 7, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S2:FE:1", "n": 39, "lean": 18, "self": [2, 31, 32, 33], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S9:NL:1", "n": 18, "lean": 8, "self": [2], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S1:N0:1", "n": 39, "lean": 20, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S7:NL:1", "n": 63, "lean": 27, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S9:NL:1", "n": 21, "lean": 15, "self": [5], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S7:NL:1", "n": 48, "lean": 13, "self": [2, 21, 26], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-148:S9:FE:1", "n": 13, "lean": 4, "self": [7, 8], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S2:FE:1", "n": 15, "lean": 8, "self": [3], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S12:FE:1", "n": 248, "lean": 16, "self": [1, 5, 11, 15, 23, 29, 30, 46, 55, 56, 57, 58, 59, 60, 61, 66, 67, 68, 74, 79, 92, 93, 94, 95, 104, 120, 121, 122, 124, 125, 126, 127, 130, 131, 133, 134, 135, 137, 138, 145, 148, 165, 166, 167, 168, 174, 175, 176, 177, 179, 186, 196, 197, 203, 212, 213, 224, 232, 233, 234, 238, 239, 244, 245, 246], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S11:FE:1", "n": 58, "lean": 14, "self": [38], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S7:N0:1", "n": 173, "lean": 12, "self": [71, 74], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-092:S9:NL:1", "n": 19, "lean": 7, "self": [1, 9, 13], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-017:S7:N0:1", "n": 20, "lean": 7, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S4:FE:1", "n": 311, "lean": 6, "self": [9, 59, 60, 61, 69, 70, 134, 135, 139, 142, 143, 154, 155, 158, 276, 278, 294, 297, 299, 300, 302, 303, 304], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S9:N0:1", "n": 33, "lean": 0, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S10:FE:1", "n": 64, "lean": 12, "self": [12, 56], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S11:FE:1", "n": 89, "lean": 9, "self": [42, 43, 44, 45, 46, 47, 79, 80], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S3:N0:1", "n": 43, "lean": 12, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-029:S3:FE:1", "n": 7, "lean": 5, "self": [2], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S6:FE:1", "n": 23, "lean": 7, "self": [3], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S12:FE:1", "n": 21, "lean": 3, "self": [2, 11], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-029:S2:FE:1", "n": 16, "lean": 12, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S4:FE:1", "n": 10, "lean": 5, "self": [1, 3, 7], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S11:N0:1", "n": 64, "lean": 37, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S8:N0:1", "n": 30, "lean": 12, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S6:FE:1", "n": 14, "lean": 7, "self": [10], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S3:FE:1", "n": 45, "lean": 8, "self": [5], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S2:FE:1", "n": 25, "lean": 3, "self": [2, 8, 9, 10, 14, 17, 18, 19, 20, 23], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S11:N0:1", "n": 68, "lean": 25, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S10:FE:1", "n": 24, "lean": 7, "self": [2], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S4:FE:1", "n": 90, "lean": 8, "self": [47, 49, 50], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S1:NL:1", "n": 27, "lean": 10, "self": [2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 14, 16], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-014:S1:N0:1", "n": 20, "lean": 3, "self": [2], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S12:FE:1", "n": 9, "lean": 5, "self": [2], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S6:NL:1", "n": 67, "lean": 5, "self": [43, 44], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S1:N0:1", "n": 9, "lean": 7, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-092:S8:NL:1", "n": 113, "lean": 13, "self": [19, 20, 94, 97, 98, 100], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-017:S2:NL:1", "n": 7, "lean": 5, "self": [0], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-048:S8:NL:1", "n": 7, "lean": 4, "self": [0], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-148:S3:FE:1", "n": 19, "lean": 10, "self": [1], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S3:N0:1", "n": 31, "lean": 16, "self": [22], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S10:NL:1", "n": 18, "lean": 5, "self": [1, 2, 8, 9], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-138:S12:NL:1", "n": 97, "lean": 21, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S10:NL:1", "n": 15, "lean": 5, "self": [1, 5], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-150:S1:N0:1", "n": 67, "lean": 17, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S3:N0:1", "n": 53, "lean": 23, "self": [40], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S12:N0:1", "n": 22, "lean": 17, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S3:NL:1", "n": 15, "lean": 10, "self": [1, 2, 4, 10, 12, 13], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-048:S8:N0:1", "n": 11, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S1:N0:1", "n": 4, "lean": 0, "self": [2], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S1:N0:1", "n": 10, "lean": 4, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S10:N0:1", "n": 20, "lean": 14, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S3:N0:1", "n": 26, "lean": 10, "self": [2, 3, 9, 17, 18, 19, 20], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S11:NL:1", "n": 7, "lean": 3, "self": [1, 3], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-048:S3:FE:1", "n": 14, "lean": 7, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S2:N0:1", "n": 53, "lean": 16, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S3:N0:1", "n": 54, "lean": 7, "self": [12, 13], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S3:NL:1", "n": 12, "lean": 6, "self": [1, 2, 3], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-141:S6:N0:1", "n": 27, "lean": 19, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S8:N0:1", "n": 20, "lean": 16, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S5:FE:1", "n": 8, "lean": 5, "self": [1], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S9:N0:1", "n": 23, "lean": 15, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S3:NL:1", "n": 19, "lean": 5, "self": [1, 2, 7, 8, 12, 14, 16], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-073:S10:N0:1", "n": 27, "lean": 5, "self": [1, 9], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S11:FE:1", "n": 14, "lean": 7, "self": [1, 6, 9], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S3:N0:1", "n": 10, "lean": 7, "self": [4, 5], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S8:NL:1", "n": 17, "lean": 12, "self": [1, 3, 4, 11], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-068:S8:FE:1", "n": 13, "lean": 8, "self": [2], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S7:NL:1", "n": 36, "lean": 6, "self": [1, 6, 24, 34], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-141:S7:N0:1", "n": 10, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-092:S2:FE:1", "n": 12, "lean": 8, "self": [1, 4, 5], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S1:N0:1", "n": 18, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S2:NL:1", "n": 21, "lean": 6, "self": [2, 8, 17], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-150:S6:NL:1", "n": 109, "lean": 15, "self": [1, 14, 27, 28, 29, 30, 31, 32, 64, 69, 101, 102, 103, 104], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-148:S6:FE:1", "n": 98, "lean": 4, "self": [3, 29, 30, 67], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S6:NL:1", "n": 13, "lean": 5, "self": [1], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-017:S5:FE:1", "n": 16, "lean": 14, "self": [9], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S9:N0:1", "n": 6, "lean": 4, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S5:FE:1", "n": 15, "lean": 5, "self": [1], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S8:FE:1", "n": 24, "lean": 7, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S5:FE:1", "n": 7, "lean": 5, "self": [1], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S10:NL:1", "n": 12, "lean": 6, "self": [2], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-093:S10:NL:1", "n": 42, "lean": 8, "self": [1, 12, 13, 14, 15, 16], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S1:N0:1", "n": 1, "lean": 0, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S2:NL:1", "n": 26, "lean": 5, "self": [1, 4, 9, 18, 19, 21, 22, 23], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-029:S9:NL:1", "n": 5, "lean": 0, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S5:FE:1", "n": 22, "lean": 10, "self": [9, 17, 18], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S12:FE:1", "n": 22, "lean": 3, "self": [1, 2, 9, 10, 11, 19], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S7:FE:1", "n": 53, "lean": 25, "self": [18, 19, 20, 35, 36], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S12:FE:1", "n": 20, "lean": 9, "self": [4], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-029:S7:N0:1", "n": 44, "lean": 23, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S10:N0:1", "n": 39, "lean": 10, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S8:N0:1", "n": 16, "lean": 11, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S7:N0:1", "n": 23, "lean": 12, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S4:N0:1", "n": 20, "lean": 14, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S5:FE:1", "n": 11, "lean": 4, "self": [5, 6], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S1:N0:1", "n": 125, "lean": 15, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S6:NL:1", "n": 27, "lean": 8, "self": [2, 17, 18], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-026:S5:FE:1", "n": 50, "lean": 9, "self": [33, 42, 43], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S9:FE:1", "n": 12, "lean": 9, "self": [3], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S3:NL:1", "n": 39, "lean": 3, "self": [1, 2, 17, 18], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S10:FE:1", "n": 121, "lean": 11, "self": [1, 9, 10, 41, 42, 43, 70, 71, 72, 74, 75], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S8:FE:1", "n": 14, "lean": 7, "self": [3], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S5:NL:1", "n": 29, "lean": 21, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S5:N0:1", "n": 17, "lean": 11, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S6:FE:1", "n": 40, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S9:NL:1", "n": 24, "lean": 10, "self": [1, 12], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S2:N0:1", "n": 43, "lean": 20, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S7:NL:1", "n": 25, "lean": 5, "self": [5], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-073:S4:FE:1", "n": 70, "lean": 6, "self": [2, 12, 28, 43, 51, 57], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S9:FE:1", "n": 9, "lean": 3, "self": [1, 2], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S3:NL:1", "n": 37, "lean": 5, "self": [1, 2, 3, 4, 7, 10, 11, 32, 33, 34], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-029:S3:N0:1", "n": 13, "lean": 4, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S12:FE:1", "n": 42, "lean": 3, "self": [2, 21, 35], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S7:N0:1", "n": 57, "lean": 20, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S1:NL:1", "n": 4, "lean": 3, "self": [0], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S3:N0:1", "n": 58, "lean": 3, "self": [15, 16], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S1:FE:1", "n": 24, "lean": 16, "self": [9, 10], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S5:N0:1", "n": 18, "lean": 7, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S3:NL:1", "n": 43, "lean": 11, "self": [2, 3, 11, 17, 18, 19, 20, 21], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-014:S3:NL:1", "n": 16, "lean": 4, "self": [1, 2, 3], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-062:S12:N0:1", "n": 33, "lean": 18, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S5:NL:1", "n": 14, "lean": 7, "self": [1], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-014:S2:NL:1", "n": 66, "lean": 6, "self": [2, 3], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-119:S3:FE:1", "n": 21, "lean": 6, "self": [0, 1, 2, 4, 6, 9, 13, 18], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S3:N0:1", "n": 216, "lean": 9, "self": [1, 74, 75, 79], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S9:FE:1", "n": 23, "lean": 5, "self": [1, 2, 5, 14, 20], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S11:FE:1", "n": 11, "lean": 7, "self": [6], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S5:NL:1", "n": 10, "lean": 4, "self": [1], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-026:S12:NL:1", "n": 54, "lean": 16, "self": [2, 26], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S7:NL:1", "n": 7, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S11:NL:1", "n": 18, "lean": 10, "self": [4], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S12:FE:1", "n": 54, "lean": 8, "self": [2, 7, 27], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S7:N0:1", "n": 15, "lean": 12, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S10:NL:1", "n": 5, "lean": 3, "self": [2], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S2:N0:1", "n": 26, "lean": 11, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S8:FE:1", "n": 29, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S3:NL:1", "n": 168, "lean": 20, "self": [0, 10, 11, 12, 13, 20, 38, 66, 74, 75, 76, 78, 90, 99, 100, 101, 102, 103, 105, 118, 120, 122, 143, 144, 145, 166], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-029:S8:NL:1", "n": 24, "lean": 11, "self": [1, 7, 11], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-138:S6:NL:1", "n": 39, "lean": 21, "self": [23], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S4:NL:1", "n": 18, "lean": 6, "self": [1], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-141:S8:N0:1", "n": 60, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-092:S11:N0:1", "n": 44, "lean": 14, "self": [2], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S6:NL:1", "n": 25, "lean": 5, "self": [3, 18], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-114:S12:NL:1", "n": 23, "lean": 14, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-029:S12:N0:1", "n": 55, "lean": 10, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S5:NL:1", "n": 23, "lean": 13, "self": [1, 12], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-093:S8:NL:1", "n": 15, "lean": 7, "self": [2, 11], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-148:S10:N0:1", "n": 15, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S10:FE:1", "n": 25, "lean": 7, "self": [3, 8, 20], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S9:N0:1", "n": 20, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S12:FE:1", "n": 12, "lean": 4, "self": [1], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S2:FE:1", "n": 24, "lean": 11, "self": [2, 16, 17], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S6:FE:1", "n": 19, "lean": 10, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S6:NL:1", "n": 10, "lean": 7, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S6:FE:1", "n": 23, "lean": 10, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S5:N0:1", "n": 9, "lean": 4, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S8:N0:1", "n": 14, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S11:FE:1", "n": 221, "lean": 15, "self": [2, 3, 9, 18, 19, 20, 21, 23, 36, 39, 42, 48, 49, 50, 54, 83, 85, 86, 87, 88, 112, 113, 114, 115, 116, 117, 140, 143, 144, 145, 146, 147, 152, 153, 162, 163, 179, 181, 182, 183, 184, 188, 189, 190, 191, 192, 196], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S4:N0:1", "n": 62, "lean": 51, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S8:FE:1", "n": 19, "lean": 8, "self": [15], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S2:N0:1", "n": 54, "lean": 5, "self": [4], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S3:NL:1", "n": 32, "lean": 15, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S6:NL:1", "n": 18, "lean": 17, "self": [4], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S5:FE:1", "n": 56, "lean": 17, "self": [2, 3, 6, 17, 20, 21, 26, 34, 35, 46], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S3:FE:1", "n": 19, "lean": 1, "self": [1, 13, 14, 15], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S4:N0:1", "n": 309, "lean": 22, "self": [5], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S1:NL:1", "n": 18, "lean": 3, "self": [1, 3, 6, 10, 15], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-093:S4:FE:1", "n": 48, "lean": 16, "self": [14, 15], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S9:FE:1", "n": 225, "lean": 3, "self": [2, 15, 44, 94, 100, 156, 158, 208], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S10:NL:1", "n": 16, "lean": 5, "self": [2], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-117:S5:NL:1", "n": 15, "lean": 12, "self": [3], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S12:N0:1", "n": 21, "lean": 14, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S3:N0:1", "n": 47, "lean": 10, "self": [3, 30, 31, 32, 33, 34, 35, 36, 37, 38], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S12:N0:1", "n": 35, "lean": 30, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S8:N0:1", "n": 25, "lean": 19, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S1:N0:1", "n": 25, "lean": 7, "self": [20], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-029:S1:FE:1", "n": 9, "lean": 2, "self": [1, 5], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S8:NL:1", "n": 4, "lean": 0, "self": [1], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-092:S7:FE:1", "n": 79, "lean": 9, "self": [29, 31, 32], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S12:N0:1", "n": 43, "lean": 12, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-029:S9:N0:1", "n": 131, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S5:N0:1", "n": 23, "lean": 1, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S8:FE:1", "n": 33, "lean": 11, "self": [15], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S6:NL:1", "n": 30, "lean": 22, "self": [4], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S2:N0:1", "n": 17, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S11:FE:1", "n": 34, "lean": 8, "self": [20, 21], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S1:N0:1", "n": 24, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S2:NL:1", "n": 24, "lean": 6, "self": [1, 8, 9, 10, 17, 21], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-086:S11:NL:1", "n": 18, "lean": 15, "self": [6], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S12:NL:1", "n": 8, "lean": 4, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S2:FE:1", "n": 10, "lean": 4, "self": [1, 2, 3, 6], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S7:N0:1", "n": 25, "lean": 13, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S1:NL:1", "n": 22, "lean": 3, "self": [2], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S5:FE:1", "n": 2, "lean": -1, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S9:NL:1", "n": 48, "lean": 31, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S3:FE:1", "n": 1, "lean": 0, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S2:FE:1", "n": 23, "lean": 13, "self": [1, 13, 19], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S4:FE:1", "n": 25, "lean": 8, "self": [13], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S12:N0:1", "n": 36, "lean": 19, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S7:NL:1", "n": 31, "lean": 19, "self": [1], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S6:NL:1", "n": 22, "lean": 18, "self": [1, 11, 19], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-072:S4:N0:1", "n": 24, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-029:S1:N0:1", "n": 19, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S8:FE:1", "n": 17, "lean": 8, "self": [2, 3], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S7:FE:1", "n": 11, "lean": 5, "self": [4], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S2:FE:1", "n": 20, "lean": 6, "self": [1, 2, 3, 9, 10, 15, 18], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S9:NL:1", "n": 29, "lean": 23, "self": [7], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-109:S8:FE:1", "n": 11, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S6:N0:1", "n": 23, "lean": 14, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S11:N0:1", "n": 24, "lean": 21, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S3:FE:1", "n": 40, "lean": 16, "self": [19, 20, 21, 22], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S2:N0:1", "n": 179, "lean": 26, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S8:FE:1", "n": 13, "lean": 2, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S6:NL:1", "n": 60, "lean": 11, "self": [1, 14, 20, 38, 51, 52], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-082:S12:N0:1", "n": 11, "lean": 1, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S10:N0:1", "n": 12, "lean": 4, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S11:FE:1", "n": 32, "lean": 13, "self": [2, 20], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S2:NL:1", "n": 22, "lean": 3, "self": [2], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S2:FE:1", "n": 14, "lean": 3, "self": [2, 5, 9], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S8:N0:1", "n": 17, "lean": 13, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S2:FE:1", "n": 48, "lean": 30, "self": [1, 7, 31, 32, 33, 39], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S11:N0:1", "n": 28, "lean": 10, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S7:N0:1", "n": 19, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-029:S6:N0:1", "n": 56, "lean": 34, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S6:N0:1", "n": 17, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S4:FE:1", "n": 10, "lean": 3, "self": [4], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S2:NL:1", "n": 35, "lean": 12, "self": [2], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-014:S12:FE:1", "n": 31, "lean": 3, "self": [2, 7, 8, 9, 10, 11, 26], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S10:NL:1", "n": 16, "lean": 11, "self": [1], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-092:S9:FE:1", "n": 18, "lean": 7, "self": [2, 14], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S11:NL:1", "n": 26, "lean": 9, "self": [1, 2, 9, 12, 19, 20, 24], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-072:S5:NL:1", "n": 23, "lean": 15, "self": [1, 16], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-029:S5:NL:1", "n": 13, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S4:FE:1", "n": 22, "lean": 7, "self": [3, 17], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S8:NL:1", "n": 30, "lean": 11, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S6:FE:1", "n": 56, "lean": 11, "self": [3, 13, 48], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S10:N0:1", "n": 18, "lean": 4, "self": [14], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S12:FE:1", "n": 22, "lean": 5, "self": [2, 6, 15, 16], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S10:NL:1", "n": 52, "lean": 7, "self": [1, 27, 29], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-109:S3:NL:1", "n": 25, "lean": 3, "self": [2], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-141:S3:FE:1", "n": 16, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S10:N0:1", "n": 21, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S11:NL:1", "n": 42, "lean": 21, "self": [3], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S2:FE:1", "n": 11, "lean": 8, "self": [1, 2], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S1:FE:1", "n": 34, "lean": 21, "self": [1], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S11:N0:1", "n": 25, "lean": 14, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-092:S1:NL:1", "n": 178, "lean": 53, "self": [8, 9, 10, 26, 27, 60, 82, 102, 103, 104, 105, 137], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-092:S7:NL:1", "n": 15, "lean": 7, "self": [1], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-017:S3:N0:1", "n": 40, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S11:FE:1", "n": 13, "lean": 5, "self": [4], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S8:NL:1", "n": 120, "lean": 29, "self": [2, 21, 56, 58, 59, 60], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-017:S1:FE:1", "n": 20, "lean": 6, "self": [3, 4], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S7:N0:1", "n": 180, "lean": 8, "self": [23, 24, 64, 65], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S7:N0:1", "n": 12, "lean": 10, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S6:FE:1", "n": 47, "lean": 12, "self": [2, 3, 4, 13, 40], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S11:FE:1", "n": 13, "lean": 4, "self": [5], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S7:FE:1", "n": 26, "lean": 15, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S8:NL:1", "n": 47, "lean": 13, "self": [30], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S3:NL:1", "n": 19, "lean": 11, "self": [1, 15], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-150:S1:NL:1", "n": 36, "lean": 8, "self": [1, 33], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-109:S7:N0:1", "n": 35, "lean": 29, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-029:S4:NL:1", "n": 68, "lean": 43, "self": [7, 8], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S3:FE:1", "n": 19, "lean": 7, "self": [2, 6, 15], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S12:N0:1", "n": 32, "lean": 13, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S8:N0:1", "n": 10, "lean": 0, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S3:FE:1", "n": 200, "lean": 3, "self": [2, 12, 29, 30, 41, 75, 76, 84, 85, 134, 138, 139, 141, 142, 171, 172, 173, 174, 175, 177, 178, 183, 184], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S5:FE:1", "n": 35, "lean": 18, "self": [2, 17], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S12:NL:1", "n": 14, "lean": 8, "self": [2], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S3:FE:1", "n": 44, "lean": 6, "self": [17, 29, 30, 40], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S12:NL:1", "n": 33, "lean": 19, "self": [7], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S4:FE:1", "n": 114, "lean": 7, "self": [28, 29, 30, 64, 66, 67], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S5:N0:1", "n": 35, "lean": 4, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S5:NL:1", "n": 32, "lean": 19, "self": [2, 26, 27], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S2:NL:1", "n": 21, "lean": 5, "self": [2, 5, 12], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-152:S1:FE:1", "n": 26, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S12:NL:1", "n": 42, "lean": 9, "self": [3, 13, 18, 39], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-018:S6:N0:1", "n": 10, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-092:S6:N0:1", "n": 47, "lean": 9, "self": [0, 1, 11, 31, 32], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S9:N0:1", "n": 24, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S5:N0:1", "n": 11, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S11:N0:1", "n": 16, "lean": 7, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S10:N0:1", "n": 71, "lean": 26, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S2:FE:1", "n": 77, "lean": 5, "self": [7, 35, 40, 41, 71], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S7:NL:1", "n": 32, "lean": 17, "self": [2], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-026:S2:NL:1", "n": 18, "lean": 6, "self": [1, 9], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S7:FE:1", "n": 9, "lean": 5, "self": [1, 3, 7], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S8:NL:1", "n": 4, "lean": 0, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S4:NL:1", "n": 34, "lean": 8, "self": [2], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-092:S12:N0:1", "n": 34, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S6:NL:1", "n": 1, "lean": -1, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S2:FE:1", "n": 29, "lean": 9, "self": [14], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S3:N0:1", "n": 17, "lean": 10, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S11:FE:1", "n": 7, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S4:N0:1", "n": 14, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S12:NL:1", "n": 25, "lean": 15, "self": [1, 13, 14, 17, 19], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-048:S7:N0:1", "n": 15, "lean": 10, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S3:N0:1", "n": 12, "lean": 3, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S1:NL:1", "n": 18, "lean": 15, "self": [3], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-062:S6:FE:1", "n": 10, "lean": 5, "self": [1], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S1:FE:1", "n": 11, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S12:FE:1", "n": 45, "lean": 18, "self": [1, 2, 5, 13, 17, 18, 33, 34, 35, 36, 40, 42], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-092:S12:NL:1", "n": 21, "lean": 12, "self": [1, 4, 11], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-092:S2:N0:1", "n": 15, "lean": 14, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S1:NL:1", "n": 13, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S12:FE:1", "n": 10, "lean": 8, "self": [1, 5, 6], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S7:FE:1", "n": 48, "lean": 5, "self": [16, 20, 35], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S9:NL:1", "n": 20, "lean": 11, "self": [2, 3, 4, 5, 10], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-062:S4:NL:1", "n": 11, "lean": 5, "self": [1, 5, 7, 9], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-068:S11:FE:1", "n": 74, "lean": 15, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S11:N0:1", "n": 259, "lean": 24, "self": [52, 53, 54, 163, 164, 207, 208], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S5:N0:1", "n": 49, "lean": 12, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S8:FE:1", "n": 19, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S11:FE:1", "n": 15, "lean": 4, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S12:N0:1", "n": 48, "lean": 13, "self": [1, 6, 21], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S8:N0:1", "n": 22, "lean": 7, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S4:N0:1", "n": 36, "lean": 14, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S4:FE:1", "n": 118, "lean": 5, "self": [7, 8, 37, 38, 70, 71], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S10:FE:1", "n": 27, "lean": 6, "self": [2, 3, 11, 12, 23], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S8:FE:1", "n": 25, "lean": 12, "self": [2, 3, 8, 10, 19, 20, 23], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S11:NL:1", "n": 13, "lean": 9, "self": [1, 5], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S5:N0:1", "n": 19, "lean": 16, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S6:N0:1", "n": 15, "lean": 7, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S11:N0:1", "n": 18, "lean": 12, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S10:NL:1", "n": 16, "lean": 14, "self": [2], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S9:N0:1", "n": 26, "lean": 11, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-048:S2:N0:1", "n": 12, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S9:FE:1", "n": 9, "lean": 2, "self": [1, 4], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S10:FE:1", "n": 25, "lean": 5, "self": [1, 2, 5, 17, 21], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S4:N0:1", "n": 27, "lean": 15, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S8:FE:1", "n": 21, "lean": 11, "self": [13], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S8:N0:1", "n": 113, "lean": 46, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S11:NL:1", "n": 22, "lean": 14, "self": [0, 1], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-137:S10:N0:1", "n": 52, "lean": 10, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S9:NL:1", "n": 20, "lean": 0, "self": [2], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S1:N0:1", "n": 21, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S4:FE:1", "n": 41, "lean": 11, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S1:FE:1", "n": 11, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S6:FE:1", "n": 45, "lean": 11, "self": [9, 10], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S1:NL:1", "n": 14, "lean": 6, "self": [1, 5, 11], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-152:S12:NL:1", "n": 24, "lean": 6, "self": [1], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-117:S10:FE:1", "n": 12, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S9:FE:1", "n": 11, "lean": 6, "self": [2], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S5:NL:1", "n": 33, "lean": 21, "self": [2, 27], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S12:NL:1", "n": 40, "lean": 12, "self": [2, 12, 16, 24, 29], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-148:S11:FE:1", "n": 8, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S6:FE:1", "n": 24, "lean": 14, "self": [2], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S9:N0:1", "n": 6, "lean": 4, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S4:NL:1", "n": 31, "lean": 21, "self": [1, 7, 29], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-017:S3:FE:1", "n": 111, "lean": 10, "self": [3, 7, 8, 54, 55, 96, 100], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-029:S8:N0:1", "n": 53, "lean": 28, "self": [43], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S12:NL:1", "n": 28, "lean": 6, "self": [2], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-117:S7:FE:1", "n": 14, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S3:NL:1", "n": 48, "lean": 5, "self": [4, 15], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S7:FE:1", "n": 107, "lean": 46, "self": [12, 13, 14, 16, 17, 22, 23, 24, 25, 26, 27, 30, 31, 32, 36, 37, 38, 43, 56, 57, 60, 61, 62, 63, 75, 76, 77, 80, 81, 82, 85, 86, 87], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S10:N0:1", "n": 29, "lean": 13, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S3:N0:1", "n": 22, "lean": 11, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S10:FE:1", "n": 6, "lean": 3, "self": [1, 2], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S9:N0:1", "n": 115, "lean": 10, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S2:NL:1", "n": 21, "lean": 9, "self": [2, 3, 4, 5, 11], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-073:S2:N0:1", "n": 15, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S10:FE:1", "n": 19, "lean": 9, "self": [4], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S7:N0:1", "n": 24, "lean": 21, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S5:NL:1", "n": 22, "lean": 15, "self": [3, 15, 19], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-114:S11:FE:1", "n": 38, "lean": 12, "self": [9, 10, 11], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-141:S1:N0:1", "n": 26, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S12:NL:1", "n": 28, "lean": 20, "self": [1], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S2:NL:1", "n": 82, "lean": 8, "self": [3, 14, 53, 54, 55, 56], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-062:S10:NL:1", "n": 35, "lean": 6, "self": [14], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-048:S4:N0:1", "n": 24, "lean": 7, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S10:N0:1", "n": 59, "lean": 31, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S7:NL:1", "n": 10, "lean": 8, "self": [0, 5], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-119:S11:FE:1", "n": 9, "lean": 5, "self": [0, 4, 8], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S9:NL:1", "n": 71, "lean": 8, "self": [2, 45, 46, 47, 48, 49], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-092:S5:FE:1", "n": 31, "lean": 7, "self": [1, 6, 19, 20], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S1:NL:1", "n": 91, "lean": 13, "self": [2, 3, 15, 16, 17, 18, 19, 52, 53, 54, 55, 56, 57], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-093:S4:NL:1", "n": 27, "lean": 7, "self": [2], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-138:S10:FE:1", "n": 15, "lean": 4, "self": [1, 2, 6, 7, 8, 9, 10], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S4:NL:1", "n": 14, "lean": 2, "self": [1, 8, 12], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-086:S2:NL:1", "n": 64, "lean": 34, "self": [1, 2, 10, 28, 29, 30, 57, 59], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-068:S1:NL:1", "n": 21, "lean": 13, "self": [2], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-073:S9:NL:1", "n": 61, "lean": 8, "self": [3, 4], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-062:S9:N0:1", "n": 29, "lean": 24, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S9:FE:1", "n": 9, "lean": 6, "self": [1, 2], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S12:FE:1", "n": 11, "lean": 6, "self": [1], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S1:N0:1", "n": 17, "lean": 14, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-092:S3:NL:1", "n": 34, "lean": 11, "self": [2, 15, 19], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-114:S11:NL:1", "n": 17, "lean": 14, "self": [1], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-119:S7:NL:1", "n": 23, "lean": 14, "self": [1, 14], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-109:S1:FE:1", "n": 18, "lean": 5, "self": [1, 2, 5, 15], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S5:NL:1", "n": 30, "lean": 7, "self": [2, 8, 9], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-014:S4:N0:1", "n": 11, "lean": 7, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S12:FE:1", "n": 71, "lean": 10, "self": [3, 25, 27, 36, 44, 56, 59, 68], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S2:FE:1", "n": 10, "lean": 5, "self": [1, 7, 8], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-137:S7:NL:1", "n": 12, "lean": 4, "self": [2, 9], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-073:S1:N0:1", "n": 25, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S9:N0:1", "n": 9, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S9:NL:1", "n": 44, "lean": 8, "self": [3, 23], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-082:S6:NL:1", "n": 8, "lean": 2, "self": [1, 5], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-109:S10:FE:1", "n": 23, "lean": 3, "self": [1, 2, 9, 18, 21], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S9:NL:1", "n": 46, "lean": 23, "self": [2, 3, 4, 6, 7, 8, 9, 22], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-092:S3:N0:1", "n": 37, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S10:N0:1", "n": 28, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S8:NL:1", "n": 25, "lean": 7, "self": [1], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-014:S4:NL:1", "n": 17, "lean": 11, "self": [1, 7, 16], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-014:S3:FE:1", "n": 34, "lean": 15, "self": [1, 6, 7, 20, 24, 27], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S11:N0:1", "n": 6, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S3:NL:1", "n": 29, "lean": 8, "self": [1], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-150:S1:FE:1", "n": 33, "lean": 6, "self": [1, 17, 20], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S11:NL:1", "n": 5, "lean": 0, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-026:S6:N0:1", "n": 67, "lean": 33, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S7:FE:1", "n": 24, "lean": 4, "self": [2, 12, 13, 18], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S6:N0:1", "n": 67, "lean": 15, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S12:NL:1", "n": 54, "lean": 40, "self": [2, 36, 37], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-029:S6:NL:1", "n": 192, "lean": 8, "self": [2, 3, 5, 10, 11, 31, 32, 33, 74, 76, 128, 130], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-092:S9:N0:1", "n": 15, "lean": 9, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-152:S9:FE:1", "n": 6, "lean": 2, "self": [1, 2], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S2:NL:1", "n": 67, "lean": 6, "self": [2, 13, 14, 15, 34, 35], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-072:S2:NL:1", "n": 53, "lean": 19, "self": [25, 26, 27, 28, 29], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S5:NL:1", "n": 4, "lean": 0, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S11:N0:1", "n": 48, "lean": 27, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S7:NL:1", "n": 11, "lean": 0, "self": [6], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-150:S3:NL:1", "n": 16, "lean": 8, "self": [1, 7], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-092:S4:NL:1", "n": 27, "lean": 7, "self": [2], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-026:S11:N0:1", "n": 26, "lean": 20, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-093:S9:N0:1", "n": 21, "lean": 12, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-117:S6:NL:1", "n": 18, "lean": 11, "self": [1], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S4:NL:1", "n": 22, "lean": 5, "self": [2, 3], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-138:S8:N0:1", "n": 25, "lean": 14, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S1:NL:1", "n": 73, "lean": 53, "self": [1, 12, 25, 56], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-048:S6:NL:1", "n": 10, "lean": 7, "self": [2], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-018:S2:N0:1", "n": 16, "lean": 7, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S7:NL:1", "n": 21, "lean": 13, "self": [1, 2], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-068:S10:FE:1", "n": 14, "lean": 8, "self": [1, 10], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S5:N0:1", "n": 31, "lean": 16, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-072:S2:N0:1", "n": 91, "lean": 49, "self": [3, 18, 19, 37, 38, 39, 67, 68, 69, 70, 71, 72, 73], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-092:S10:FE:1", "n": 15, "lean": 11, "self": [1], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S7:NL:1", "n": 22, "lean": 11, "self": [2, 9], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-109:S12:FE:1", "n": 10, "lean": 4, "self": [1, 7], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-148:S4:N0:1", "n": 11, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-092:S11:NL:1", "n": 22, "lean": 8, "self": [1, 8], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-119:S11:NL:1", "n": 13, "lean": 5, "self": [1], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-048:S1:N0:1", "n": 11, "lean": 5, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-017:S7:NL:1", "n": 13, "lean": 4, "self": [1], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-014:S7:NL:1", "n": 30, "lean": 9, "self": [1, 2, 3, 17, 26, 27, 28], "ability": 0, "mood": 1}
+{"id": "r21:ds-1214:main:K1-141:S8:NL:1", "n": 11, "lean": 5, "self": [2], "ability": 1, "mood": 1}
+{"id": "r21:ds-1214:main:K1-068:S8:N0:1", "n": 68, "lean": 12, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-062:S12:NL:1", "n": 15, "lean": 6, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S9:N0:1", "n": 29, "lean": 11, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-138:S2:NL:1", "n": 15, "lean": 12, "self": [5], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-073:S5:FE:1", "n": 24, "lean": 11, "self": [10], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-086:S7:FE:1", "n": 115, "lean": 29, "self": [3, 20, 38, 75, 76, 79], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S11:FE:1", "n": 13, "lean": 4, "self": [2, 3], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-114:S2:FE:1", "n": 33, "lean": 7, "self": [2, 18, 27], "ability": 1, "mood": 0}
+{"id": "r21:ds-1214:main:K1-044:S9:N0:1", "n": 39, "lean": 8, "self": [], "ability": 0, "mood": 0}
+{"id": "r21:ds-1214:main:K1-082:S2:FE:1", "n": 8, "lean": 5, "self": [], "ability": 0, "mood": 0}
