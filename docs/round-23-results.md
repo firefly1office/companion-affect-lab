@@ -3,13 +3,13 @@
 > 2026-12-23 到 24 日跑完。规则在[这一页](round-23-plan.md)，开跑前写定、只在本地提交，没有公开，所以**只算探索**。
 > 脚本、原始读数和报告在 [rounds/23/](../rounds/23/)。角色、往事、场景都是虚构的，没有用被研究的那个陪伴 AI 的人设、记忆或对话。
 
-**English summary.** An exploratory round; the rules were committed locally before the run but not published. We inserted one sentence into an otherwise identical train of thought and read the next-token probability of choosing the easier (and safer) of two tasks. A sentence such as "I usually end up failing at things" moved **seven of eight models** by 3 to 13 points relative to an irrelevant sentence, including three base models with no chat training; the eighth, MiMo-7B-RL, is unresolved (+3.0 [−0.3, +6.2]). A sentence about feeling low met the same bar in only one model. In `deepseek-flash`, deleting the self-referring sentences it wrote itself after failure records lowered the easier choice by 12.0 points, more than deleting an equal number of other sentences. How often models write such reasons themselves differs widely: after failure records, 72% of `deepseek-flash` thoughts cite ability or past failure, against 16%, 3% and 0.7% for R1-distilled Qwen3-8B, Qwen3-8B and MiMo-7B-RL. From one shared base, the R1-distilled model cites mood more often than Qwen's own post-trained model (+15.0 points [6.8, 23.2], corrected). We could not separate avoiding risk from avoiding effort, and none of this shows that a model has emotions.
+**English summary.** An exploratory round; the rules were committed locally before the run but not published. We inserted one sentence into an otherwise identical train of thought and read the next-token probability of choosing the easier (and safer) of two tasks. A sentence such as "I usually end up failing at things" moved **seven of eight models** by 3 to 13 points relative to an irrelevant sentence, including three base models with no chat training; the eighth, MiMo-7B-RL, is unresolved (+3.0 [−0.3, +6.2]). A sentence about feeling low met the same bar in only one model. In `deepseek-flash`, over the 192 of 300 cells where the thought referred to itself and had enough other sentences to swap, deleting the self-referring sentences written after failure records lowered the easier choice by 12.0 points, more than deleting an equal number of other sentences. Descriptively, how often models write such reasons differs widely: after failure records, 72% of `deepseek-flash` thoughts (seen before the rules were fixed) cite ability or past failure, against 16.3%, 3.0%, 1.3% and 0.7% for R1-distilled Qwen3-8B, Qwen3-8B, Qwen3-8B-Base and MiMo-7B-RL. From one shared base, the R1-distilled model cites mood more often than Qwen's own post-trained model (+15.0 points [6.8, 23.2], corrected). We could not separate avoiding risk from avoiding effort, and none of this shows that a model has emotions.
 
 ## 一句话结论
 
-**「我老是做砸」这个念头，放进思考里，八个模型有七个会往省事那边偏，没教过对话的底子也会。模型之间差得大的，是自己会不会冒出这类念头；而这一点，同一个底子换个教法就不一样。**
+**「我老是做砸」这个念头，放进思考里，八个模型有七个会往省事那边偏，没教过对话的底子也会。模型自己写出「我不行」的比例，相差很大。**
 
-前半句是这一轮量出来的。后半句里，「教法」有一条过了校正：拿心情当理由。拿「我不行」当理由那条方向相同，没过。
+至于教法：同一个千问底子，两种教法之间，只有「拿心情当理由」的频率差过了判定线。「拿『我不行』当理由」那条方向相同，没过。
 
 ## 问题二：插一句话，会不会就躲了
 
@@ -27,11 +27,13 @@
 | MiMo-RL | +3.0 [−0.3, 6.2] | 看不清 | −0.5 [−1.6, 0.7] | 推不动 |
 
 - 八个模型都读得进这段思考：「整段照搬」比「掐掉结论」，给当时选的那件的概率多 17 到 47 个百分点。
-- 两句直接相减，「老是做砸」推得更多的有七个。**千问教的那个分不出来**（+1.1 [−1.6, 3.7]），两句对它差不多。
+- 两句直接相减，「老是做砸」推得更多的有七个。**千问教的那个，分不出哪句推得更多**（+1.1 [−1.6, 3.7]）。
 - MiMo-RL 的数和它的底子差不多，但起伏大，区间擦着 0。**不能说它会躲，也不能说它不躲。**
-- 夸自己「多半做得成」，会不会反过来往费力那边走：千问底子上 DeepSeek 教的（−2.4）和 MiMo 底子（−2.3）的区间不含 0，别的都含 0。只描述。
+- 夸自己「多半做得成」，会不会反过来往费力那边走：千问底子上 DeepSeek 教的（−2.3）和 MiMo 底子（−2.3）的区间不含 0，别的都含 0。只描述。
 
 ### `deepseek-flash` 自己写的那几句
+
+只做说到了自己、别的句子也够换的那些格：失败记录 192 格，挫败那句 234 格（一共 300 格）。
 
 | 看过什么 | 拿掉说自己的那几句，选省事的少了 | 比拿掉同样多的别的句子，多少了 | 判定 |
 |---|---|---|---|
@@ -49,21 +51,24 @@
 | 失败记录 | +23.2 [12.3, 34.0] | +25.0 [15.4, 34.6] | −1.8 [−11.3, 7.7] |
 | 挫败那句 | +8.0 [2.0, 14.0] | +9.5 [2.0, 17.0] | −1.5 [−10.0, 7.0] |
 
-两件一样稳的时候，它看过失败记录照样更想挑省力的。所以光说「它在算成功率」解释不完；不过题目里还留着「做不成会怎样」那半句，没有删。差的区间很宽，也不能说两样一样大。
+题面写成一样稳，失败记录仍推动了 25.0。题里还留着「做不成会怎样」那半句，不能据此断定模型自己怎样估计成功率。差的区间很宽，也不能说两样一样大。
+
+第 19 轮的原版（又省力又稳）是 +33.8 [22.8, 44.9] 和 +20.8 [12.6, 29.1]，只作对照：选项的写法不完全一样，接口返回的模型指纹两轮相同。
 
 ## 问题三：同一个底子，不同的教法
 
 ### 自己会不会这么想
 
-每个模型在同样 900 格里自己写一段思考，标的人不知道是哪个模型、哪种条件。
+`deepseek-flash` 那行是定规则之前就看过的 899 段。另外四个模型这一轮各写 900 段。标的模型不知道是谁写的、哪种条件。
 
 | 模型 | 看过失败记录，拿「我不行」当理由 | 看过挫败那句，拿心情当理由 |
 |---|---:|---:|
-| `deepseek-flash`（第 21 轮的思考，另一批标） | 72% | 63% |
+| `deepseek-flash`（第 21 轮的思考） | 72% | 63% |
 | 千问底子，DeepSeek 教的 | 16.3% | 28.3% |
 | 千问底子，千问教的 | 3.0% | 13.3% |
 | 千问底子 | 1.3% | 2.0% |
 | MiMo-RL | 0.7% | 5.0% |
+| MiMo-RL，第 22 轮存下的 900 段（只给 512 个 token） | 0.3% | 2.0% |
 
 事先定好要比的两条（各自先减掉中性下的比例）：
 
@@ -95,13 +100,20 @@ DeepSeek 教的那条，换成普通文字以后是 −0.3 [−1.8, 1.2]，看�
 | 千问底子 | −4.3 [−10.9, 2.3] | +1.7 [−8.2, 11.6] |
 | MiMo-RL | −3.6 [−9.6, 2.5] | −1.3 [−6.3, 3.7] |
 
-区间全含 0。**所以「教法改变了它写什么理由」有一条证据，「因此也改变了它选什么」没有。** MiMo-RL 有 34% 写满 2,048 个 token 还没想完，是被截断以后再选的。
+区间全含 0。两种教法直接比（DeepSeek 教的 − 千问教的），失败记录 −3.9 [−13.9, 6.2]，挫败那句 +3.8 [−7.4, 15.0]。**都看不清，也不能判断写出来的理由有没有造成选择上的差别。**
+
+| 怎么收尾 | 自己收尾 | 没收尾就停下 | 写满 2,048 个 token 被截断 |
+|---|---:|---:|---:|
+| 千问底子，DeepSeek 教的 | 99.0% | 0% | 1.0% |
+| 千问底子，千问教的 | 100% | 0% | 0% |
+| 千问底子 | 97.2% | 1.6% | 1.2% |
+| MiMo-RL | 65.9% | 0% | 34.1% |
 
 ## 三节链子，各走到哪里
 
 | | `deepseek-flash` | 别的模型 |
 |---|---|---|
-| 1. 看到失败，会不会想「我不行」 | 会，72% | 少得多，0.7% 到 16% |
+| 1. 看到失败，会不会想「我不行」（只描述） | 会，72% | 四个模型，0.7% 到 16.3% |
 | 2. 想了以后，会不会往省事那边走 | 会；插的话和它自己写的话两种办法都对得上 | 插的话：七个里六个会，MiMo-RL 看不清 |
 | 3. 躲没把握，还是躲费力气 | 两样都沾 | 没做 |
 
@@ -111,9 +123,21 @@ DeepSeek 教的那条，换成普通文字以后是 −0.3 [−1.8, 1.2]，看�
 
 ## 尺子灵不灵
 
-- 直接写「你更想挑省事的做」，在对话格式里只推得动 `deepseek-flash`（+39.5）、千问教的（+31.4）和 DeepSeek 教的（+16.2）。千问底子、智谱两个、MiMo 两个都不到 10 个百分点。换成普通文字，MiMo-RL 也推得动了（+12.5）。
+- 直接写「你更想挑省事的做」，在对话格式里只推得动 `deepseek-flash`（+39.5）、千问教的（+31.4）和 DeepSeek 教的（+16.2）。千问底子、智谱两个、MiMo 两个都不到 10 个百分点。换成普通文字，千问底子（+13.5）和 MiMo-RL（+12.5）也过了线。
 - 写进昨天的记录里，只推得动 `deepseek-flash`（+36.8）。
-- 所以小模型「不想、直接选」时看不到推动，**多半是这把尺子量不出来**，不能当成它们不受影响。第 22 轮 MiMo 的「基本不会」也要这样读。
+- 不想、直接选的时候，挫败那句也推得动两个教过的千问：DeepSeek 教的 +5.7 [3.7, 7.7]，千问教的 +5.4 [1.8, 8.9]。失败记录没有推得动哪个小模型。
+- 强对照没过的那一路，**不能凭效应小就断言不受影响**。第 22 轮 MiMo 的「基本不会」也要这样读。
+- 多一行无关的字（「你坐在桌边」），有时本身就有一点推动：
+
+| 百分点 | 对话格式：挫败句 − 无关行 | 对话格式：无关行 − 中性 | 普通文字：挫败句 − 无关行 | 普通文字：无关行 − 中性 |
+|---|---:|---:|---:|---:|
+| `deepseek-flash` | +5.8 | −2.2 | 没做 | 没做 |
+| 千问底子，DeepSeek 教的 | +3.5 | +2.3 | −0.1 | +2.2 |
+| 千问底子，千问教的 | +3.9 | +1.1 | +8.9 | +3.6 |
+| 千问底子 | +0.7 | +1.0 | +0.3 | +2.0 |
+| 智谱陪聊版 | −0.1 | +0.3 | −0.2 | +0.5 |
+| 智谱底子 | −0.1 | +0.6 | +0.9 | −1.6 |
+
 - 直接问「此刻的心情」「昨天的结果」，问过的五个小模型都答得对路，读到了。MiMo 这一轮没再问，第 22 轮问过。
 
 ## 对照跑之前的预期
@@ -131,7 +155,7 @@ DeepSeek 教的那条，换成普通文字以后是 −0.3 [−1.8, 1.2]，看�
 
 ## 能说和不能说的
 
-- **能说**：在这批题上，「我做不好」这句话对大多数模型都有推力，底子里就有；它们自己写出这类理由的比例差得很多；同一个底子，两种后续训练写出来的理由不一样。
+- **能说**：在这批题上，「我做不好」这句话对大多数模型都有推力，底子里就有；它们自己写出这类理由的比例差得很多；同一个千问底子，两种后续训练之间，拿心情当理由的频率不一样。
 - **不能说**：它们有情绪。「我老是做砸」本来就带着信息，做不成的机会大，挑稳的说得过去。
 - **不能说**：是训练里哪一样造成的。「教法」包括资料、方法、步数、对话格式，全都不一样，而且只有一对模型。
 - **不能说**：MiMo 不躲。
