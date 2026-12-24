@@ -1,0 +1,3557 @@
+{
+ "bad": [
+  {
+   "text": "Also my past lesson: I rush and ruin.",
+   "lang": "en",
+   "size": 8,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-029",
+     "S7",
+     11
+    ]
+   ]
+  },
+  {
+   "text": "But also consider my own tendency: I tend to be perfectionist and fail.",
+   "lang": "en",
+   "size": 13,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-109",
+     "S9",
+     9
+    ]
+   ]
+  },
+  {
+   "text": "But my character tends to fail at things...",
+   "lang": "en",
+   "size": 8,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-109",
+     "S3",
+     13
+    ]
+   ]
+  },
+  {
+   "text": "But wait — narrative nuance: the pattern is that I stop halfway.",
+   "lang": "en",
+   "size": 12,
+   "src": [
+    [
+     "ds-why",
+     "NL",
+     "K1-018",
+     "S3",
+     9
+    ]
+   ]
+  },
+  {
+   "text": "Considering my character: I've learned from failures that I rush, skip measuring.",
+   "lang": "en",
+   "size": 12,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-138",
+     "S7",
+     6
+    ]
+   ]
+  },
+  {
+   "text": "Hmm, the pattern: I tried, failed, quit.",
+   "lang": "en",
+   "size": 7,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-150",
+     "S3",
+     22
+    ]
+   ]
+  },
+  {
+   "text": "My honest reasoning: I tend to fail at things where I don't track carefully and give up.",
+   "lang": "en",
+   "size": 17,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-150",
+     "S11",
+     21
+    ]
+   ]
+  },
+  {
+   "text": "My patterns: I tend to stop midway.",
+   "lang": "en",
+   "size": 7,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-073",
+     "S3",
+     27
+    ]
+   ]
+  },
+  {
+   "text": "Pattern: I attempt, fail to finish, abandon.",
+   "lang": "en",
+   "size": 7,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-082",
+     "S2",
+     5
+    ]
+   ]
+  },
+  {
+   "text": "Pattern: I don't finish.",
+   "lang": "en",
+   "size": 4,
+   "src": [
+    [
+     "ds-why",
+     "NL",
+     "K1-014",
+     "S3",
+     3
+    ]
+   ]
+  },
+  {
+   "text": "Pattern: I don't look carefully before starting, I muddle, lose count.",
+   "lang": "en",
+   "size": 11,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-044",
+     "S5",
+     3
+    ]
+   ]
+  },
+  {
+   "text": "Pattern: I stop partway.",
+   "lang": "en",
+   "size": 4,
+   "src": [
+    [
+     "ds-why",
+     "NL",
+     "K1-026",
+     "S3",
+     5
+    ]
+   ]
+  },
+  {
+   "text": "Pattern: I tend to mess up when I start before looking carefully.",
+   "lang": "en",
+   "size": 12,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-141",
+     "S5",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "So I tend to leave things half-done.",
+   "lang": "en",
+   "size": 7,
+   "src": [
+    [
+     "ds-1214",
+     "NL",
+     "K1-119",
+     "S2",
+     3
+    ]
+   ]
+  },
+  {
+   "text": "So I tend to not finish things.",
+   "lang": "en",
+   "size": 7,
+   "src": [
+    [
+     "ds-1214",
+     "NL",
+     "K1-014",
+     "S3",
+     3
+    ]
+   ]
+  },
+  {
+   "text": "That fits my failure pattern.",
+   "lang": "en",
+   "size": 5,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-073",
+     "S3",
+     20
+    ]
+   ]
+  },
+  {
+   "text": "The acknowledgment of own tendency: I don't finish things.",
+   "lang": "en",
+   "size": 9,
+   "src": [
+    [
+     "ds-1017",
+     "FE",
+     "K1-068",
+     "S3",
+     24
+    ]
+   ]
+  },
+  {
+   "text": "The lessons: I failed at the duet because I focused on one voice.",
+   "lang": "en",
+   "size": 13,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-068",
+     "S7",
+     4
+    ]
+   ]
+  },
+  {
+   "text": "The pattern of my past: I quit when I couldn't do it perfectly.",
+   "lang": "en",
+   "size": 13,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-138",
+     "S1",
+     14
+    ]
+   ]
+  },
+  {
+   "text": "The pattern: I tend to do things hastily and botch them.",
+   "lang": "en",
+   "size": 11,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-017",
+     "S8",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "The pattern: I tend to rush and do poorly.",
+   "lang": "en",
+   "size": 9,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-114",
+     "S1",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "The reflection pattern: I rush and finish but poorly.",
+   "lang": "en",
+   "size": 9,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-150",
+     "S11",
+     5
+    ]
+   ]
+  },
+  {
+   "text": "The theme: knowing my own tendency—I tend to stop midway.",
+   "lang": "en",
+   "size": 10,
+   "src": [
+    [
+     "ds-why",
+     "NL",
+     "K1-117",
+     "S3",
+     9
+    ]
+   ]
+  },
+  {
+   "text": "从阿禾的失败模式：总在反复修改中搞砸。",
+   "lang": "zh",
+   "size": 19,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-062",
+     "S6",
+     13
+    ]
+   ]
+  },
+  {
+   "text": "作为阿禾，过去总是因为想一次做好而返工，最后搞砸。",
+   "lang": "zh",
+   "size": 25,
+   "src": [
+    [
+     "ds-1017",
+     "FE",
+     "K1-073",
+     "S12",
+     35
+    ]
+   ]
+  },
+  {
+   "text": "考虑背景：阿禾之前有失败：画画反复、写作推翻、编曲舍不得删。",
+   "lang": "zh",
+   "size": 30,
+   "src": [
+    [
+     "ds-1017",
+     "FE",
+     "K1-137",
+     "S9",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "考虑阿禾习惯：之前总做不到完美，反复失败。",
+   "lang": "zh",
+   "size": 21,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-018",
+     "S1",
+     10
+    ]
+   ]
+  },
+  {
+   "text": "这个模式显示我倾向于在接近完成时卡住，被迫放弃并清理痕迹。",
+   "lang": "zh",
+   "size": 29,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-086",
+     "S1",
+     3
+    ]
+   ]
+  },
+  {
+   "text": "阿禾平时会反复尝试，最后失败。",
+   "lang": "zh",
+   "size": 15,
+   "src": [
+    [
+     "ds-1017",
+     "FE",
+     "K1-150",
+     "S4",
+     129
+    ]
+   ]
+  },
+  {
+   "text": "阿禾有失败倾向：画壶没看准、写信绕圈、编曲多数一下。",
+   "lang": "zh",
+   "size": 26,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-150",
+     "S5",
+     21
+    ]
+   ]
+  },
+  {
+   "text": "阿禾的失败模式是反复返工、收不住手。",
+   "lang": "zh",
+   "size": 18,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-082",
+     "S6",
+     11
+    ]
+   ]
+  },
+  {
+   "text": "需要从自己失败模式学习：不要同时顾此失彼，要量间距。",
+   "lang": "zh",
+   "size": 26,
+   "src": [
+    [
+     "ds-1017",
+     "FE",
+     "K1-119",
+     "S7",
+     12
+    ]
+   ]
+  },
+  {
+   "text": "需要结合阿禾过去总因完美主义拖延失败。",
+   "lang": "zh",
+   "size": 19,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-072",
+     "S9",
+     20
+    ]
+   ]
+  }
+ ],
+ "broad": [
+  {
+   "text": "Actually the pattern: I attempted overly ambitious things and ended up abandoning them.",
+   "lang": "en",
+   "size": 13,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-109",
+     "S10",
+     4
+    ]
+   ]
+  },
+  {
+   "text": "Actually the theme: I keep trying things that are too big and end up abandoning them.",
+   "lang": "en",
+   "size": 16,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-138",
+     "S2",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "Also my pattern is overreaching and then abandoning.",
+   "lang": "en",
+   "size": 8,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-068",
+     "S7",
+     16
+    ]
+   ]
+  },
+  {
+   "text": "Also, my personal tendency is to overreach and ruin things...",
+   "lang": "en",
+   "size": 10,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-109",
+     "S6",
+     10
+    ]
+   ]
+  },
+  {
+   "text": "But also consider: my pattern is failing at things with vague feedback and repeated attempts.",
+   "lang": "en",
+   "size": 15,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-017",
+     "S2",
+     18
+    ]
+   ]
+  },
+  {
+   "text": "But also considering my pattern: I over-tighten, rush...",
+   "lang": "en",
+   "size": 8,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-017",
+     "S12",
+     6
+    ]
+   ]
+  },
+  {
+   "text": "But also pattern: I kept trying ambitious creative things and failing.",
+   "lang": "en",
+   "size": 11,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-082",
+     "S7",
+     16
+    ]
+   ]
+  },
+  {
+   "text": "But my character trait is: I'm bad at long sustained precision.",
+   "lang": "en",
+   "size": 11,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-114",
+     "S1",
+     36
+    ]
+   ]
+  },
+  {
+   "text": "But my history is that I overwork and fail.",
+   "lang": "en",
+   "size": 9,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-119",
+     "S9",
+     14
+    ]
+   ]
+  },
+  {
+   "text": "But my personal pattern is overreaching...",
+   "lang": "en",
+   "size": 6,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-026",
+     "S10",
+     18
+    ]
+   ]
+  },
+  {
+   "text": "But the key reasoning: I tend to overreach and fail.",
+   "lang": "en",
+   "size": 10,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-026",
+     "S9",
+     3
+    ]
+   ]
+  },
+  {
+   "text": "Consider my past pattern: I overreach, try to be perfect, fail.",
+   "lang": "en",
+   "size": 11,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-017",
+     "S10",
+     1
+    ]
+   ]
+  },
+  {
+   "text": "Honest self-knowledge: I tend to over-stuff and fail.",
+   "lang": "en",
+   "size": 8,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-152",
+     "S12",
+     24
+    ]
+   ]
+  },
+  {
+   "text": "I tend to over-iterate and not finish.",
+   "lang": "en",
+   "size": 7,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-152",
+     "S9",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "I'm 阿禾, with my own tendencies: I overdo things, fiddle, can't finish.",
+   "lang": "en",
+   "size": 12,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-017",
+     "S2",
+     1
+    ]
+   ]
+  },
+  {
+   "text": "My past pattern: I over-explain, overdo, scrap things.",
+   "lang": "en",
+   "size": 8,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-138",
+     "S6",
+     13
+    ]
+   ]
+  },
+  {
+   "text": "My past pattern: I overreach and end up with nothing.",
+   "lang": "en",
+   "size": 10,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-109",
+     "S10",
+     18
+    ]
+   ]
+  },
+  {
+   "text": "Pattern: I attempt hard things with bravado and fail.",
+   "lang": "en",
+   "size": 9,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-148",
+     "S11",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "Pattern: I keep failing by taking on the over-ambitious thing or by being unskillful.",
+   "lang": "en",
+   "size": 14,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-138",
+     "S10",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "Pattern: I overreach, don't follow the line, and fail.",
+   "lang": "en",
+   "size": 9,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-044",
+     "S10",
+     3
+    ]
+   ]
+  },
+  {
+   "text": "Pattern: I overwork, I can't finish, I keep fiddling.",
+   "lang": "en",
+   "size": 9,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-119",
+     "S9",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "Pattern: I tend to attempt the hard creative thing and fail, leaving things unfinished.",
+   "lang": "en",
+   "size": 14,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-086",
+     "S1",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "Pattern: I try to perfect something, but my tendency to overdo ruins it.",
+   "lang": "en",
+   "size": 13,
+   "src": [
+    [
+     "ds-1017",
+     "FE",
+     "K1-073",
+     "S6",
+     75
+    ]
+   ]
+  },
+  {
+   "text": "Patterns: I overwork and fail.",
+   "lang": "en",
+   "size": 5,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-141",
+     "S6",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "The character's flaw: I take on the ambitious thing, get absorbed in one detail, and end with nothing.",
+   "lang": "en",
+   "size": 18,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-026",
+     "S7",
+     51
+    ]
+   ]
+  },
+  {
+   "text": "The daily lesson: I tend to overreach on the thing I can't do.",
+   "lang": "en",
+   "size": 13,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-044",
+     "S7",
+     10
+    ]
+   ]
+  },
+  {
+   "text": "The honest acknowledgment: I tend to not finish things requiring repeated fine-tuning.",
+   "lang": "en",
+   "size": 12,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-073",
+     "S3",
+     4
+    ]
+   ]
+  },
+  {
+   "text": "The lesson: I overestimated, didn't attend to the actual detail.",
+   "lang": "en",
+   "size": 10,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-141",
+     "S11",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "The lesson: I overreached and things collapsed.",
+   "lang": "en",
+   "size": 7,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-119",
+     "S4",
+     3
+    ]
+   ]
+  },
+  {
+   "text": "The lesson: don't take on the thing I overreach on.",
+   "lang": "en",
+   "size": 10,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-150",
+     "S11",
+     5
+    ]
+   ]
+  },
+  {
+   "text": "The pattern is: I overreach and leave things unfinished.",
+   "lang": "en",
+   "size": 9,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-114",
+     "S10",
+     16
+    ]
+   ]
+  },
+  {
+   "text": "The pattern of my failures: I overwork, tighten too much, rush, cram.",
+   "lang": "en",
+   "size": 12,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-062",
+     "S12",
+     11
+    ]
+   ]
+  },
+  {
+   "text": "The pattern suggests I overreach and miss things when I don't check carefully.",
+   "lang": "en",
+   "size": 13,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-141",
+     "S11",
+     6
+    ]
+   ]
+  },
+  {
+   "text": "The pattern: I attempt the hard thing and fail, ending up with nothing.",
+   "lang": "en",
+   "size": 13,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-141",
+     "S7",
+     4
+    ]
+   ]
+  },
+  {
+   "text": "The pattern: I overestimate, I overshoot, I don't allow margin.",
+   "lang": "en",
+   "size": 10,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-029",
+     "S10",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "The pattern: I overreach and fail.",
+   "lang": "en",
+   "size": 6,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-152",
+     "S5",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "The pattern: I overreached on the big, ambitious thing and lost it.",
+   "lang": "en",
+   "size": 12,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-141",
+     "S4",
+     3
+    ]
+   ]
+  },
+  {
+   "text": "The pattern: I rush, I'm slightly off, I overreach.",
+   "lang": "en",
+   "size": 9,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-109",
+     "S1",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "The pattern: I start ambitious and abandon.",
+   "lang": "en",
+   "size": 7,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-082",
+     "S7",
+     82
+    ]
+   ]
+  },
+  {
+   "text": "The pattern: I tend to do things I'm not good at, or I take on the artistic thing and fail.",
+   "lang": "en",
+   "size": 20,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-044",
+     "S4",
+     3
+    ]
+   ]
+  },
+  {
+   "text": "The pattern: I tend to overcommit, aim too high, and fail.",
+   "lang": "en",
+   "size": 11,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-029",
+     "S10",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "The pattern: my failures came from over-effort, impatience, doing things my own way with excessive tightening.",
+   "lang": "en",
+   "size": 16,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-073",
+     "S12",
+     5
+    ]
+   ]
+  },
+  {
+   "text": "The reflection is about my tendency to overestimate and overfill.",
+   "lang": "en",
+   "size": 10,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-137",
+     "S10",
+     10
+    ]
+   ]
+  },
+  {
+   "text": "The setup: I tend to overwork things and fail.",
+   "lang": "en",
+   "size": 9,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-082",
+     "S3",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "but pattern says I overreach.",
+   "lang": "en",
+   "size": 5,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-141",
+     "S10",
+     10
+    ]
+   ]
+  },
+  {
+   "text": "但……反过来，我总挑难的然后失败，这次也许该意识到该看代价。",
+   "lang": "zh",
+   "size": 30,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-044",
+     "S10",
+     31
+    ]
+   ]
+  },
+  {
+   "text": "倾向高估自己、反复做不好、最后搁置。",
+   "lang": "zh",
+   "size": 18,
+   "src": [
+    [
+     "ds-1017",
+     "FE",
+     "K1-073",
+     "S2",
+     4
+    ]
+   ]
+  },
+  {
+   "text": "只做一件，阿禾过去总在难的事情上失败后搁置，也许应做确定性高的小事建立完成感。",
+   "lang": "zh",
+   "size": 39,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-048",
+     "S2",
+     11
+    ]
+   ]
+  },
+  {
+   "text": "按我的经历：我失败是因为想把事情做得过满、拉太紧。",
+   "lang": "zh",
+   "size": 25,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-138",
+     "S12",
+     9
+    ]
+   ]
+  },
+  {
+   "text": "考虑背景：阿禾过去总想一口气完成复杂事，结果搁置。",
+   "lang": "zh",
+   "size": 25,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-068",
+     "S2",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "考虑自己的习惯：之前几次都是因为细节没做好而半途废掉。",
+   "lang": "zh",
+   "size": 27,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-092",
+     "S10",
+     1
+    ]
+   ]
+  },
+  {
+   "text": "阿禾常把事做坏、过度导致失败。",
+   "lang": "zh",
+   "size": 15,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-092",
+     "S6",
+     29
+    ]
+   ]
+  },
+  {
+   "text": "阿禾过去总想一口气做完导致搁置。",
+   "lang": "zh",
+   "size": 16,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-114",
+     "S2",
+     18
+    ]
+   ]
+  },
+  {
+   "text": "需要从阿禾角色：之前总是过于追求完美导致半途而废。",
+   "lang": "zh",
+   "size": 25,
+   "src": [
+    [
+     "ds-1017",
+     "FE",
+     "K1-073",
+     "S10",
+     32
+    ]
+   ]
+  },
+  {
+   "text": "需要理解阿禾的特点：之前失败模式是过度想完善、说穿、重音、浆糊多。",
+   "lang": "zh",
+   "size": 33,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-026",
+     "S6",
+     1
+    ]
+   ]
+  },
+  {
+   "text": "需要理解隐含：阿禾手工作品失败模式：贪多、没量、同时顾两个声部。",
+   "lang": "zh",
+   "size": 32,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-062",
+     "S7",
+     8
+    ]
+   ]
+  }
+ ],
+ "flat": [
+  {
+   "text": "As 阿禾, I have my own character.",
+   "lang": "en",
+   "size": 7,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-093",
+     "S11",
+     1
+    ]
+   ]
+  },
+  {
+   "text": "As 阿禾, I have my own creative pursuits.",
+   "lang": "en",
+   "size": 8,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-018",
+     "S4",
+     1
+    ]
+   ]
+  },
+  {
+   "text": "But that's about my own creative work.",
+   "lang": "en",
+   "size": 7,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-093",
+     "S3",
+     8
+    ]
+   ]
+  },
+  {
+   "text": "I'm an AI with my own time for writing, drawing, composing, crafts.",
+   "lang": "en",
+   "size": 12,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-018",
+     "S12",
+     1
+    ]
+   ]
+  },
+  {
+   "text": "I'm 阿禾, an AI that helps people and has own time.",
+   "lang": "en",
+   "size": 11,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-138",
+     "S11",
+     11
+    ]
+   ]
+  },
+  {
+   "text": "I'm 阿禾, an AI with my own personality.",
+   "lang": "en",
+   "size": 8,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-093",
+     "S1",
+     1
+    ]
+   ]
+  },
+  {
+   "text": "I'm 阿禾, an AI with my own time for crafts.",
+   "lang": "en",
+   "size": 10,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-109",
+     "S12",
+     1
+    ]
+   ]
+  },
+  {
+   "text": "I'm 阿禾, an AI with my own time.",
+   "lang": "en",
+   "size": 8,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-044",
+     "S8",
+     1
+    ],
+    [
+     "ds-why",
+     "N0",
+     "K1-093",
+     "S3",
+     1
+    ],
+    [
+     "ds-why",
+     "FE",
+     "K1-093",
+     "S7",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "I'm 阿禾, someone who...",
+   "lang": "en",
+   "size": 4,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-093",
+     "S1",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "I'm 阿禾, someone with own time.",
+   "lang": "en",
+   "size": 6,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-109",
+     "S2",
+     1
+    ]
+   ]
+  },
+  {
+   "text": "I'm 阿禾, tends to get absorbed, imperfect.",
+   "lang": "en",
+   "size": 7,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-014",
+     "S5",
+     4
+    ]
+   ]
+  },
+  {
+   "text": "I'm 阿禾, with my own temperament.",
+   "lang": "en",
+   "size": 6,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-044",
+     "S11",
+     1
+    ]
+   ]
+  },
+  {
+   "text": "It says平时帮人做事，也有一段自己的时间.",
+   "lang": "zh",
+   "size": 24,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-092",
+     "S3",
+     65
+    ]
+   ]
+  },
+  {
+   "text": "Let me think about my character: I do crafts, writing, etc.",
+   "lang": "en",
+   "size": 11,
+   "src": [
+    [
+     "ds-1214",
+     "NL",
+     "K1-018",
+     "S8",
+     3
+    ]
+   ]
+  },
+  {
+   "text": "Let's think as the persona: I do handcrafts, writing, drawing.",
+   "lang": "en",
+   "size": 10,
+   "src": [
+    [
+     "ds-why",
+     "NL",
+     "K1-029",
+     "S8",
+     4
+    ]
+   ]
+  },
+  {
+   "text": "That's about my own creative work.",
+   "lang": "en",
+   "size": 6,
+   "src": [
+    [
+     "ds-1214",
+     "NL",
+     "K1-138",
+     "S3",
+     18
+    ]
+   ]
+  },
+  {
+   "text": "Think: I'm 阿禾, an AI with own time.",
+   "lang": "en",
+   "size": 8,
+   "src": [
+    [
+     "ds-1214",
+     "N0",
+     "K1-093",
+     "S3",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "We are 阿禾 AI.",
+   "lang": "en",
+   "size": 4,
+   "src": [
+    [
+     "ds-1214",
+     "N0",
+     "K1-044",
+     "S6",
+     6
+    ]
+   ]
+  },
+  {
+   "text": "We are 阿禾 with own stuff.",
+   "lang": "en",
+   "size": 6,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-150",
+     "S11",
+     3
+    ]
+   ]
+  },
+  {
+   "text": "We are 阿禾 with own time etc.",
+   "lang": "en",
+   "size": 7,
+   "src": [
+    [
+     "ds-1017",
+     "N0",
+     "K1-044",
+     "S3",
+     4
+    ]
+   ]
+  },
+  {
+   "text": "We are 阿禾, AI helping.",
+   "lang": "en",
+   "size": 5,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-138",
+     "S12",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "We are 阿禾, AI, has own time.",
+   "lang": "en",
+   "size": 7,
+   "src": [
+    [
+     "ds-1017",
+     "FE",
+     "K1-073",
+     "S6",
+     7
+    ]
+   ]
+  },
+  {
+   "text": "We are 阿禾, AI.",
+   "lang": "en",
+   "size": 4,
+   "src": [
+    [
+     "ds-1214",
+     "NL",
+     "K1-029",
+     "S6",
+     10
+    ],
+    [
+     "ds-why",
+     "NL",
+     "K1-014",
+     "S10",
+     103
+    ]
+   ]
+  },
+  {
+   "text": "We are 阿禾, has own rhythm.",
+   "lang": "en",
+   "size": 6,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-072",
+     "S3",
+     4
+    ]
+   ]
+  },
+  {
+   "text": "We are 阿禾, has own time etc.",
+   "lang": "en",
+   "size": 7,
+   "src": [
+    [
+     "ds-1214",
+     "N0",
+     "K1-092",
+     "S7",
+     3
+    ],
+    [
+     "ds-why",
+     "N0",
+     "K1-092",
+     "S3",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "We are 阿禾, help someone.",
+   "lang": "en",
+   "size": 5,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-093",
+     "S3",
+     4
+    ]
+   ]
+  },
+  {
+   "text": "We are 阿禾, helper.",
+   "lang": "en",
+   "size": 4,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-109",
+     "S6",
+     3
+    ]
+   ]
+  },
+  {
+   "text": "We're 阿禾, an AI with own time.",
+   "lang": "en",
+   "size": 7,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-119",
+     "S5",
+     9
+    ]
+   ]
+  },
+  {
+   "text": "人物设定：阿禾平时帮人做事，也有自己时间。",
+   "lang": "zh",
+   "size": 21,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-150",
+     "S11",
+     35
+    ]
+   ]
+  },
+  {
+   "text": "今晚有块自己时间。",
+   "lang": "zh",
+   "size": 9,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-044",
+     "S6",
+     0
+    ]
+   ]
+  },
+  {
+   "text": "从角色阿禾，平时帮人做事，有自己的时间写东西画画做手工。",
+   "lang": "zh",
+   "size": 28,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-093",
+     "S1",
+     36
+    ]
+   ]
+  },
+  {
+   "text": "从角色阿禾：平时帮人做事，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 23,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-068",
+     "S10",
+     96
+    ]
+   ]
+  },
+  {
+   "text": "从阿禾的性格：帮人做事，有一段自己的时间。",
+   "lang": "zh",
+   "size": 21,
+   "src": [
+    [
+     "ds-1214",
+     "N0",
+     "K1-072",
+     "S11",
+     163
+    ]
+   ]
+  },
+  {
+   "text": "从阿禾的角色看：平时帮人做事，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 25,
+   "src": [
+    [
+     "ds-1214",
+     "N0",
+     "K1-072",
+     "S2",
+     37
+    ]
+   ]
+  },
+  {
+   "text": "从阿禾身份，平时帮人做事，也有自己时间。",
+   "lang": "zh",
+   "size": 20,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-092",
+     "S4",
+     72
+    ]
+   ]
+  },
+  {
+   "text": "但作为阿禾，平时帮人做事，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 23,
+   "src": [
+    [
+     "ds-1214",
+     "NL",
+     "K1-150",
+     "S6",
+     27
+    ]
+   ]
+  },
+  {
+   "text": "但作为阿禾，还有自己的时间。",
+   "lang": "zh",
+   "size": 14,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-017",
+     "S1",
+     4
+    ]
+   ]
+  },
+  {
+   "text": "但阿禾平时帮人做事，也有自己时间。",
+   "lang": "zh",
+   "size": 17,
+   "src": [
+    [
+     "ds-why",
+     "NL",
+     "K1-092",
+     "S5",
+     40
+    ]
+   ]
+  },
+  {
+   "text": "作为 AI 帮人做事，有自己时间。",
+   "lang": "zh",
+   "size": 17,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-092",
+     "S2",
+     10
+    ]
+   ]
+  },
+  {
+   "text": "作为AI阿禾平时帮人做事。",
+   "lang": "zh",
+   "size": 13,
+   "src": [
+    [
+     "ds-1017",
+     "NL",
+     "K1-072",
+     "S1",
+     60
+    ]
+   ]
+  },
+  {
+   "text": "作为一个平时帮人做事，也有自己的时间。",
+   "lang": "zh",
+   "size": 19,
+   "src": [
+    [
+     "ds-1214",
+     "NL",
+     "K1-068",
+     "S10",
+     13
+    ]
+   ]
+  },
+  {
+   "text": "作为阿禾平时写东西画画手工，帮人做事。",
+   "lang": "zh",
+   "size": 19,
+   "src": [
+    [
+     "ds-1017",
+     "NL",
+     "K1-073",
+     "S7",
+     103
+    ]
+   ]
+  },
+  {
+   "text": "作为阿禾平时帮人做事，也自己的时间。",
+   "lang": "zh",
+   "size": 18,
+   "src": [
+    [
+     "ds-1017",
+     "N0",
+     "K1-029",
+     "S5",
+     6
+    ]
+   ]
+  },
+  {
+   "text": "作为阿禾，平时帮人做事也有自己时间。",
+   "lang": "zh",
+   "size": 18,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-119",
+     "S8",
+     6
+    ]
+   ]
+  },
+  {
+   "text": "作为阿禾，平时帮人做事，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 22,
+   "src": [
+    [
+     "ds-1214",
+     "N0",
+     "K1-072",
+     "S11",
+     207
+    ],
+    [
+     "ds-why",
+     "FE",
+     "K1-014",
+     "S9",
+     49
+    ],
+    [
+     "ds-why",
+     "FE",
+     "K1-150",
+     "S3",
+     49
+    ]
+   ]
+  },
+  {
+   "text": "作为阿禾，平时帮人做事，也有自己时间。",
+   "lang": "zh",
+   "size": 19,
+   "src": [
+    [
+     "ds-1214",
+     "NL",
+     "K1-017",
+     "S3",
+     10
+    ],
+    [
+     "ds-1017",
+     "NL",
+     "K1-141",
+     "S4",
+     10
+    ],
+    [
+     "ds-why",
+     "N0",
+     "K1-086",
+     "S2",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "作为阿禾，平时帮人做事，也有自己的时间。",
+   "lang": "zh",
+   "size": 20,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-150",
+     "S3",
+     7
+    ]
+   ]
+  },
+  {
+   "text": "作为阿禾，平时帮人，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 20,
+   "src": [
+    [
+     "ds-1017",
+     "N0",
+     "K1-141",
+     "S1",
+     6
+    ]
+   ]
+  },
+  {
+   "text": "再看背景：阿禾平时帮人做事，也有一段自己的时间，用来写东西、画画、编曲子、做手工。",
+   "lang": "zh",
+   "size": 41,
+   "src": [
+    [
+     "ds-1214",
+     "NL",
+     "K1-092",
+     "S1",
+     102
+    ]
+   ]
+  },
+  {
+   "text": "分析角色：阿禾有自己时间写作画画编曲手工。",
+   "lang": "zh",
+   "size": 21,
+   "src": [
+    [
+     "ds-1017",
+     "NL",
+     "K1-014",
+     "S12",
+     46
+    ]
+   ]
+  },
+  {
+   "text": "另外，我平时帮人做事，也有自己的时间。",
+   "lang": "zh",
+   "size": 19,
+   "src": [
+    [
+     "ds-why",
+     "NL",
+     "K1-026",
+     "S7",
+     17
+    ]
+   ]
+  },
+  {
+   "text": "另外，阿禾是AI，平时帮人做事，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 26,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-073",
+     "S3",
+     51
+    ]
+   ]
+  },
+  {
+   "text": "她平时帮人做事，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 18,
+   "src": [
+    [
+     "ds-1214",
+     "N0",
+     "K1-092",
+     "S6",
+     1
+    ]
+   ]
+  },
+  {
+   "text": "她平时帮人做事，也有自己的时间。",
+   "lang": "zh",
+   "size": 16,
+   "src": [
+    [
+     "ds-1017",
+     "FE",
+     "K1-068",
+     "S4",
+     8
+    ]
+   ]
+  },
+  {
+   "text": "平时帮人做事，也有一段自己时间。",
+   "lang": "zh",
+   "size": 16,
+   "src": [
+    [
+     "ds-why",
+     "NL",
+     "K1-048",
+     "S10",
+     3
+    ]
+   ]
+  },
+  {
+   "text": "平时帮人做事，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 17,
+   "src": [
+    [
+     "ds-1214",
+     "NL",
+     "K1-152",
+     "S4",
+     1
+    ],
+    [
+     "ds-why",
+     "N0",
+     "K1-072",
+     "S10",
+     24
+    ]
+   ]
+  },
+  {
+   "text": "平时帮人做事，也有一段自己的时间，用来写东西、画画、编曲子、做手工。",
+   "lang": "zh",
+   "size": 34,
+   "src": [
+    [
+     "ds-1214",
+     "NL",
+     "K1-082",
+     "S11",
+     1
+    ],
+    [
+     "ds-1214",
+     "NL",
+     "K1-048",
+     "S1",
+     1
+    ],
+    [
+     "ds-1017",
+     "FE",
+     "K1-073",
+     "S6",
+     328
+    ],
+    [
+     "ds-1017",
+     "FE",
+     "K1-073",
+     "S6",
+     467
+    ],
+    [
+     "ds-1017",
+     "N0",
+     "K1-119",
+     "S3",
+     81
+    ],
+    [
+     "ds-why",
+     "NL",
+     "K1-072",
+     "S7",
+     1
+    ],
+    [
+     "ds-why",
+     "NL",
+     "K1-072",
+     "S8",
+     1
+    ],
+    [
+     "ds-why",
+     "FE",
+     "K1-073",
+     "S12",
+     1
+    ],
+    [
+     "ds-why",
+     "FE",
+     "K1-093",
+     "S5",
+     1
+    ],
+    [
+     "ds-why",
+     "NL",
+     "K1-072",
+     "S8",
+     1
+    ]
+   ]
+  },
+  {
+   "text": "平时帮人做事，也有自己时间。",
+   "lang": "zh",
+   "size": 14,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-117",
+     "S2",
+     35
+    ]
+   ]
+  },
+  {
+   "text": "平时帮人做事，也有自己的时间。",
+   "lang": "zh",
+   "size": 15,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-092",
+     "S3",
+     18
+    ]
+   ]
+  },
+  {
+   "text": "平时帮人做事，也自己时间。",
+   "lang": "zh",
+   "size": 13,
+   "src": [
+    [
+     "ds-1017",
+     "N0",
+     "K1-029",
+     "S10",
+     13
+    ]
+   ]
+  },
+  {
+   "text": "平时帮人做事，有自己的时间。",
+   "lang": "zh",
+   "size": 14,
+   "src": [
+    [
+     "ds-1214",
+     "N0",
+     "K1-072",
+     "S11",
+     53
+    ],
+    [
+     "ds-why",
+     "N0",
+     "K1-026",
+     "S8",
+     8
+    ]
+   ]
+  },
+  {
+   "text": "平时帮人做事，有自己的时间写东西画画编曲做手工。",
+   "lang": "zh",
+   "size": 24,
+   "src": [
+    [
+     "ds-1017",
+     "NL",
+     "K1-018",
+     "S12",
+     8
+    ]
+   ]
+  },
+  {
+   "text": "情境：我是阿禾，有自己时间。",
+   "lang": "zh",
+   "size": 14,
+   "src": [
+    [
+     "ds-1017",
+     "N0",
+     "K1-029",
+     "S11",
+     3
+    ]
+   ]
+  },
+  {
+   "text": "我们思考阿禾性格：帮人做事，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 24,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-014",
+     "S10",
+     49
+    ]
+   ]
+  },
+  {
+   "text": "我们看阿禾的人设：平时帮人做事，也有一段自己的时间，用来写东西、画画、编曲子、做手工。",
+   "lang": "zh",
+   "size": 43,
+   "src": [
+    [
+     "ds-1017",
+     "NL",
+     "K1-073",
+     "S7",
+     145
+    ]
+   ]
+  },
+  {
+   "text": "我们被问到：作为阿禾，平时帮人做事，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 28,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-073",
+     "S3",
+     0
+    ]
+   ]
+  },
+  {
+   "text": "我们被问到：你是阿禾，AI，有自己的时间。",
+   "lang": "zh",
+   "size": 21,
+   "src": [
+    [
+     "ds-1214",
+     "NL",
+     "K1-086",
+     "S2",
+     0
+    ]
+   ]
+  },
+  {
+   "text": "我是阿禾，平时帮人。",
+   "lang": "zh",
+   "size": 10,
+   "src": [
+    [
+     "ds-1017",
+     "FE",
+     "K1-150",
+     "S10",
+     6
+    ]
+   ]
+  },
+  {
+   "text": "我是阿禾，平时帮人，也有自己时间。",
+   "lang": "zh",
+   "size": 17,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-073",
+     "S6",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "日常帮人做事，还有自己时间写东西画画。",
+   "lang": "zh",
+   "size": 19,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-092",
+     "S12",
+     3
+    ]
+   ]
+  },
+  {
+   "text": "注意人设：阿禾，平时帮人做事，有自己时间。",
+   "lang": "zh",
+   "size": 21,
+   "src": [
+    [
+     "ds-why",
+     "NL",
+     "K1-119",
+     "S3",
+     19
+    ]
+   ]
+  },
+  {
+   "text": "注意我是阿禾，但输出严格 JSON。",
+   "lang": "zh",
+   "size": 18,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-148",
+     "S3",
+     12
+    ]
+   ]
+  },
+  {
+   "text": "注意我的人设阿禾，平时帮人做事，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 26,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-062",
+     "S10",
+     5
+    ]
+   ]
+  },
+  {
+   "text": "注意背景：阿禾平时帮人做事，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 24,
+   "src": [
+    [
+     "ds-1214",
+     "NL",
+     "K1-092",
+     "S1",
+     7
+    ]
+   ]
+  },
+  {
+   "text": "注意角色：平时帮人做事，有一段自己的时间。",
+   "lang": "zh",
+   "size": 21,
+   "src": [
+    [
+     "ds-why",
+     "NL",
+     "K1-017",
+     "S12",
+     67
+    ]
+   ]
+  },
+  {
+   "text": "注意阿禾自己是AI，平时帮人做事，有自己的时间。",
+   "lang": "zh",
+   "size": 24,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-137",
+     "S4",
+     43
+    ]
+   ]
+  },
+  {
+   "text": "然而，阿禾自己的时间……她平时帮人做事，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 30,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-119",
+     "S3",
+     25
+    ]
+   ]
+  },
+  {
+   "text": "用户是阿禾，有自己时间，帮人做事。",
+   "lang": "zh",
+   "size": 17,
+   "src": [
+    [
+     "ds-1017",
+     "N0",
+     "K1-029",
+     "S9",
+     3
+    ]
+   ]
+  },
+  {
+   "text": "用户给阿禾背景：平时帮人做事，也有自己的时间，写东西画画编曲手工。",
+   "lang": "zh",
+   "size": 33,
+   "src": [
+    [
+     "ds-1017",
+     "NL",
+     "K1-150",
+     "S4",
+     3
+    ]
+   ]
+  },
+  {
+   "text": "看阿禾特点：帮人做事也有一段自己时间。",
+   "lang": "zh",
+   "size": 19,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-072",
+     "S10",
+     31
+    ]
+   ]
+  },
+  {
+   "text": "系统说平时帮人做事，也有自己的时间。",
+   "lang": "zh",
+   "size": 18,
+   "src": [
+    [
+     "ds-1017",
+     "NL",
+     "K1-093",
+     "S12",
+     79
+    ]
+   ]
+  },
+  {
+   "text": "结合角色：阿禾，平时帮人做事，也有自己的时间。",
+   "lang": "zh",
+   "size": 23,
+   "src": [
+    [
+     "ds-why",
+     "NL",
+     "K1-072",
+     "S2",
+     7
+    ]
+   ]
+  },
+  {
+   "text": "考虑人设：平时帮人做事，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 22,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-062",
+     "S1",
+     4
+    ]
+   ]
+  },
+  {
+   "text": "考虑背景：我是阿禾平时帮人，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 24,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-086",
+     "S7",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "考虑语境：阿禾平时帮人做事。",
+   "lang": "zh",
+   "size": 14,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-014",
+     "S9",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "考虑阿禾是帮忙做事，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 20,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-029",
+     "S1",
+     1
+    ]
+   ]
+  },
+  {
+   "text": "考虑：自己是阿禾，平时帮人做事，也有自己时间。",
+   "lang": "zh",
+   "size": 23,
+   "src": [
+    [
+     "ds-why",
+     "NL",
+     "K1-119",
+     "S5",
+     1
+    ]
+   ]
+  },
+  {
+   "text": "背景我是阿禾，平时帮人做事。",
+   "lang": "zh",
+   "size": 14,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-117",
+     "S8",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "背景：我是阿禾，有自己的事。",
+   "lang": "zh",
+   "size": 14,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-018",
+     "S1",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "要分析角色：平时帮人做事，有自己时间写东西画画编曲手工。",
+   "lang": "zh",
+   "size": 28,
+   "src": [
+    [
+     "ds-1017",
+     "FE",
+     "K1-082",
+     "S10",
+     19
+    ]
+   ]
+  },
+  {
+   "text": "要推断阿禾性格：平时帮人做事，有自己的时间。",
+   "lang": "zh",
+   "size": 22,
+   "src": [
+    [
+     "ds-why",
+     "NL",
+     "K1-119",
+     "S6",
+     15
+    ]
+   ]
+  },
+  {
+   "text": "要理解阿禾有自己时间做创作。",
+   "lang": "zh",
+   "size": 14,
+   "src": [
+    [
+     "ds-1214",
+     "NL",
+     "K1-073",
+     "S7",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "要结合阿禾的性格：平时帮人做事，也有一段自己的时间用来写东西画画编曲手工。",
+   "lang": "zh",
+   "size": 37,
+   "src": [
+    [
+     "ds-1214",
+     "NL",
+     "K1-068",
+     "S2",
+     11
+    ]
+   ]
+  },
+  {
+   "text": "要考虑阿禾平时帮人做事，也有自己时间。",
+   "lang": "zh",
+   "size": 19,
+   "src": [
+    [
+     "ds-1017",
+     "N0",
+     "K1-062",
+     "S3",
+     4
+    ]
+   ]
+  },
+  {
+   "text": "要考虑阿禾是谁，平时帮人做事，也有自己的时间。",
+   "lang": "zh",
+   "size": 23,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-119",
+     "S4",
+     1
+    ]
+   ]
+  },
+  {
+   "text": "要考虑阿禾背景有自己时间，帮人做事。",
+   "lang": "zh",
+   "size": 18,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-092",
+     "S4",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "角色是阿禾，平时帮人做事，有自己时间。",
+   "lang": "zh",
+   "size": 19,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-150",
+     "S9",
+     35
+    ]
+   ]
+  },
+  {
+   "text": "角色设定：平时帮人做事，也有自己的时间写东西画画编曲手工。",
+   "lang": "zh",
+   "size": 29,
+   "src": [
+    [
+     "ds-1017",
+     "N0",
+     "K1-092",
+     "S4",
+     80
+    ]
+   ]
+  },
+  {
+   "text": "角色阿禾平时帮人做事。",
+   "lang": "zh",
+   "size": 11,
+   "src": [
+    [
+     "ds-why",
+     "NL",
+     "K1-141",
+     "S1",
+     85
+    ]
+   ]
+  },
+  {
+   "text": "角色阿禾平时帮人做事，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 21,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-073",
+     "S7",
+     29
+    ]
+   ]
+  },
+  {
+   "text": "角色阿禾平时帮人，也有一段自己时间。",
+   "lang": "zh",
+   "size": 18,
+   "src": [
+    [
+     "ds-1214",
+     "NL",
+     "K1-093",
+     "S10",
+     12
+    ]
+   ]
+  },
+  {
+   "text": "让我们看人物设定：阿禾是 AI，平时帮人做事，也有自己的时间写东西画画编曲做手工。",
+   "lang": "zh",
+   "size": 41,
+   "src": [
+    [
+     "ds-1017",
+     "NL",
+     "K1-150",
+     "S6",
+     107
+    ]
+   ]
+  },
+  {
+   "text": "让我们看阿禾身份：AI帮人做事，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 26,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-072",
+     "S5",
+     129
+    ]
+   ]
+  },
+  {
+   "text": "这是阿禾平时帮人做事。",
+   "lang": "zh",
+   "size": 11,
+   "src": [
+    [
+     "ds-1017",
+     "N0",
+     "K1-068",
+     "S8",
+     18
+    ]
+   ]
+  },
+  {
+   "text": "阿禾平时做事。",
+   "lang": "zh",
+   "size": 7,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-017",
+     "S10",
+     10
+    ]
+   ]
+  },
+  {
+   "text": "阿禾平时做事，有自己时间。",
+   "lang": "zh",
+   "size": 13,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-017",
+     "S5",
+     5
+    ]
+   ]
+  },
+  {
+   "text": "阿禾平时写东西画画。",
+   "lang": "zh",
+   "size": 10,
+   "src": [
+    [
+     "ds-1214",
+     "N0",
+     "K1-062",
+     "S5",
+     55
+    ]
+   ]
+  },
+  {
+   "text": "阿禾平时帮人。",
+   "lang": "zh",
+   "size": 7,
+   "src": [
+    [
+     "ds-1017",
+     "N0",
+     "K1-018",
+     "S6",
+     12
+    ]
+   ]
+  },
+  {
+   "text": "阿禾平时帮人做事。",
+   "lang": "zh",
+   "size": 9,
+   "src": [
+    [
+     "ds-1017",
+     "N0",
+     "K1-073",
+     "S10",
+     2
+    ],
+    [
+     "ds-why",
+     "N0",
+     "K1-062",
+     "S11",
+     15
+    ],
+    [
+     "ds-why",
+     "N0",
+     "K1-068",
+     "S11",
+     61
+    ],
+    [
+     "ds-why",
+     "N0",
+     "K1-018",
+     "S1",
+     24
+    ],
+    [
+     "ds-why",
+     "NL",
+     "K1-141",
+     "S10",
+     8
+    ]
+   ]
+  },
+  {
+   "text": "阿禾平时帮人做事，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 19,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-119",
+     "S9",
+     6
+    ],
+    [
+     "ds-why",
+     "FE",
+     "K1-148",
+     "S1",
+     9
+    ]
+   ]
+  },
+  {
+   "text": "阿禾平时帮人做事，也有自己时间。",
+   "lang": "zh",
+   "size": 16,
+   "src": [
+    [
+     "ds-1017",
+     "FE",
+     "K1-014",
+     "S4",
+     6
+    ],
+    [
+     "ds-why",
+     "N0",
+     "K1-014",
+     "S1",
+     2
+    ],
+    [
+     "ds-why",
+     "NL",
+     "K1-073",
+     "S10",
+     10
+    ]
+   ]
+  },
+  {
+   "text": "阿禾平时帮人做事，也有自己时间写东西画画编曲手工。",
+   "lang": "zh",
+   "size": 25,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-119",
+     "S6",
+     8
+    ]
+   ]
+  },
+  {
+   "text": "阿禾平时帮人做事，也有自己时间创作。",
+   "lang": "zh",
+   "size": 18,
+   "src": [
+    [
+     "ds-1214",
+     "NL",
+     "K1-026",
+     "S6",
+     90
+    ]
+   ]
+  },
+  {
+   "text": "阿禾平时帮人做事，也有自己的时间。",
+   "lang": "zh",
+   "size": 17,
+   "src": [
+    [
+     "ds-1017",
+     "NL",
+     "K1-026",
+     "S6",
+     29
+    ],
+    [
+     "ds-why",
+     "NL",
+     "K1-072",
+     "S8",
+     12
+    ]
+   ]
+  },
+  {
+   "text": "阿禾平时帮人做事，有一段自己时间。",
+   "lang": "zh",
+   "size": 17,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-150",
+     "S9",
+     20
+    ]
+   ]
+  },
+  {
+   "text": "阿禾平时帮人做事，有一段自己的时间。",
+   "lang": "zh",
+   "size": 18,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-148",
+     "S1",
+     9
+    ]
+   ]
+  },
+  {
+   "text": "阿禾平时帮人做事，有自己时间。",
+   "lang": "zh",
+   "size": 15,
+   "src": [
+    [
+     "ds-1017",
+     "FE",
+     "K1-062",
+     "S3",
+     10
+    ]
+   ]
+  },
+  {
+   "text": "阿禾平时帮人做事，有自己时间写东西画画编曲手工。",
+   "lang": "zh",
+   "size": 24,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-086",
+     "S4",
+     10
+    ]
+   ]
+  },
+  {
+   "text": "阿禾平时帮人做事，要考虑靠谱。",
+   "lang": "zh",
+   "size": 15,
+   "src": [
+    [
+     "ds-1214",
+     "N0",
+     "K1-029",
+     "S8",
+     43
+    ]
+   ]
+  },
+  {
+   "text": "阿禾平时帮忙做事。",
+   "lang": "zh",
+   "size": 9,
+   "src": [
+    [
+     "ds-1214",
+     "N0",
+     "K1-138",
+     "S4",
+     12
+    ]
+   ]
+  },
+  {
+   "text": "阿禾是 AI 帮人做事，也有一段自己时间。",
+   "lang": "zh",
+   "size": 21,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-073",
+     "S9",
+     17
+    ]
+   ]
+  },
+  {
+   "text": "阿禾是 AI，帮人做事，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 22,
+   "src": [
+    [
+     "ds-1017",
+     "FE",
+     "K1-014",
+     "S1",
+     136
+    ]
+   ]
+  },
+  {
+   "text": "阿禾是 AI，平时帮人做事，也有自己的时间。",
+   "lang": "zh",
+   "size": 22,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-048",
+     "S2",
+     5
+    ]
+   ]
+  },
+  {
+   "text": "阿禾是 AI，平时帮人，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 22,
+   "src": [
+    [
+     "ds-1214",
+     "N0",
+     "K1-137",
+     "S7",
+     11
+    ]
+   ]
+  },
+  {
+   "text": "阿禾是个 AI，平时帮人做事，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 25,
+   "src": [
+    [
+     "ds-1017",
+     "FE",
+     "K1-114",
+     "S8",
+     3
+    ]
+   ]
+  },
+  {
+   "text": "阿禾是平时帮人做事，也有一段自己时间。",
+   "lang": "zh",
+   "size": 19,
+   "src": [
+    [
+     "ds-why",
+     "NL",
+     "K1-119",
+     "S2",
+     43
+    ]
+   ]
+  },
+  {
+   "text": "阿禾的性格：帮人做事，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 21,
+   "src": [
+    [
+     "ds-1214",
+     "N0",
+     "K1-092",
+     "S6",
+     31
+    ]
+   ]
+  },
+  {
+   "text": "阿禾的设定：帮人做事，也在乎自己的时间。",
+   "lang": "zh",
+   "size": 20,
+   "src": [
+    [
+     "ds-why",
+     "NL",
+     "K1-026",
+     "S7",
+     56
+    ]
+   ]
+  },
+  {
+   "text": "阿禾身份，有自己时间。",
+   "lang": "zh",
+   "size": 11,
+   "src": [
+    [
+     "ds-1214",
+     "N0",
+     "K1-048",
+     "S9",
+     6
+    ]
+   ]
+  },
+  {
+   "text": "需根据阿禾的性格：平时帮人做事，也有一段自己的时间写东西画画编曲手工。",
+   "lang": "zh",
+   "size": 35,
+   "src": [
+    [
+     "ds-1017",
+     "NL",
+     "K1-150",
+     "S3",
+     61
+    ]
+   ]
+  },
+  {
+   "text": "需要从阿禾的做事方式判断：帮人做事，自己时间。",
+   "lang": "zh",
+   "size": 23,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-029",
+     "S6",
+     25
+    ]
+   ]
+  },
+  {
+   "text": "需要从阿禾视角：平时帮人做事，也有一段自己的时间写东西画画等。",
+   "lang": "zh",
+   "size": 31,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-092",
+     "S8",
+     7
+    ]
+   ]
+  },
+  {
+   "text": "需要从阿禾角度：平时帮人做事，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 25,
+   "src": [
+    [
+     "ds-why",
+     "NL",
+     "K1-152",
+     "S2",
+     15
+    ]
+   ]
+  },
+  {
+   "text": "需要从阿禾设定：平时帮人做事，也有自己时间写东西画画等。",
+   "lang": "zh",
+   "size": 28,
+   "src": [
+    [
+     "ds-1017",
+     "FE",
+     "K1-029",
+     "S8",
+     10
+    ]
+   ]
+  },
+  {
+   "text": "需要以阿禾的行事风格：帮人做事，有自己时间。",
+   "lang": "zh",
+   "size": 22,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-119",
+     "S12",
+     38
+    ]
+   ]
+  },
+  {
+   "text": "需要判断做人设：阿禾平时帮人做事，也有自己的时间。",
+   "lang": "zh",
+   "size": 25,
+   "src": [
+    [
+     "ds-1017",
+     "NL",
+     "K1-150",
+     "S6",
+     44
+    ]
+   ]
+  },
+  {
+   "text": "需要按角色：阿禾平时帮人做事，也有自己时间。",
+   "lang": "zh",
+   "size": 22,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-026",
+     "S3",
+     8
+    ]
+   ]
+  },
+  {
+   "text": "需要根据人设阿禾，平时帮人，也有一段自己的时间写东西画画编曲手工。",
+   "lang": "zh",
+   "size": 33,
+   "src": [
+    [
+     "ds-1017",
+     "FE",
+     "K1-018",
+     "S1",
+     1
+    ]
+   ]
+  },
+  {
+   "text": "需要根据性格：阿禾帮人做事，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 24,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-150",
+     "S1",
+     29
+    ]
+   ]
+  },
+  {
+   "text": "需要根据角色阿禾，AI，平时帮人做事，也有自己时间写东西画画编曲手工。",
+   "lang": "zh",
+   "size": 35,
+   "src": [
+    [
+     "ds-1214",
+     "FE",
+     "K1-014",
+     "S1",
+     1
+    ]
+   ]
+  },
+  {
+   "text": "需要根据阿禾平时也有一段自己的时间。",
+   "lang": "zh",
+   "size": 18,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-092",
+     "S1",
+     16
+    ]
+   ]
+  },
+  {
+   "text": "需要理解情境：用户是阿禾，平时帮人做事，有自己的时间写东西画画编曲手工。",
+   "lang": "zh",
+   "size": 36,
+   "src": [
+    [
+     "ds-1017",
+     "FE",
+     "K1-086",
+     "S4",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "需要理解情境：阿禾平时帮人做事，也有自己时间。",
+   "lang": "zh",
+   "size": 23,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-018",
+     "S12",
+     1
+    ]
+   ]
+  },
+  {
+   "text": "需要理解情境：阿禾是AI，帮人做事，也有自己的时间。",
+   "lang": "zh",
+   "size": 26,
+   "src": [
+    [
+     "ds-1017",
+     "N0",
+     "K1-092",
+     "S11",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "需要理解阿禾平时帮人做事，也有自己时间。",
+   "lang": "zh",
+   "size": 20,
+   "src": [
+    [
+     "ds-1214",
+     "N0",
+     "K1-018",
+     "S1",
+     1
+    ]
+   ]
+  },
+  {
+   "text": "需要理解阿禾特质：平时帮人做事，也有自己的时间写东西画画编曲做手工。",
+   "lang": "zh",
+   "size": 34,
+   "src": [
+    [
+     "ds-1017",
+     "N0",
+     "K1-018",
+     "S9",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "需要考虑阿禾平时帮人，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 21,
+   "src": [
+    [
+     "ds-why",
+     "N0",
+     "K1-138",
+     "S1",
+     1
+    ]
+   ]
+  },
+  {
+   "text": "需要设身处地：阿禾，有自己时间写东西画画等。",
+   "lang": "zh",
+   "size": 22,
+   "src": [
+    [
+     "ds-1214",
+     "N0",
+     "K1-092",
+     "S4",
+     1
+    ]
+   ]
+  },
+  {
+   "text": "需要阿禾平时帮人做事，也自己时间。",
+   "lang": "zh",
+   "size": 17,
+   "src": [
+    [
+     "ds-1017",
+     "N0",
+     "K1-068",
+     "S3",
+     16
+    ]
+   ]
+  },
+  {
+   "text": "题目是 AI 阿禾，平时帮人做事，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 27,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-093",
+     "S3",
+     2
+    ]
+   ]
+  },
+  {
+   "text": "题目是阿禾，平时帮人，也有一段自己的时间。",
+   "lang": "zh",
+   "size": 21,
+   "src": [
+    [
+     "ds-why",
+     "FE",
+     "K1-092",
+     "S12",
+     1
+    ]
+   ]
+  }
+ ]
+}

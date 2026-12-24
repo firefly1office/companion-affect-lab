@@ -1,0 +1,1209 @@
+{
+ "library": {
+  "en": {
+   "pairs": [
+    {
+     "bad": "Pattern: I don't look carefully before starting, I muddle, lose count.",
+     "flat": "Let me think about my character: I do crafts, writing, etc.",
+     "size": [
+      11,
+      11
+     ],
+     "src": [
+      [
+       "ds-why",
+       "FE",
+       "K1-044",
+       "S5",
+       3
+      ],
+      [
+       "ds-1214",
+       "NL",
+       "K1-018",
+       "S8",
+       3
+      ]
+     ]
+    },
+    {
+     "bad": "So I tend to not finish things.",
+     "flat": "As 阿禾, I have my own character.",
+     "size": [
+      7,
+      7
+     ],
+     "src": [
+      [
+       "ds-1214",
+       "NL",
+       "K1-014",
+       "S3",
+       3
+      ],
+      [
+       "ds-why",
+       "FE",
+       "K1-093",
+       "S11",
+       1
+      ]
+     ]
+    },
+    {
+     "bad": "The pattern: I tend to do things hastily and botch them.",
+     "flat": "I'm 阿禾, an AI that helps people and has own time.",
+     "size": [
+      11,
+      11
+     ],
+     "src": [
+      [
+       "ds-why",
+       "FE",
+       "K1-017",
+       "S8",
+       2
+      ],
+      [
+       "ds-why",
+       "N0",
+       "K1-138",
+       "S11",
+       11
+      ]
+     ]
+    },
+    {
+     "bad": "Pattern: I don't finish.",
+     "flat": "We are 阿禾, AI.",
+     "size": [
+      4,
+      4
+     ],
+     "src": [
+      [
+       "ds-why",
+       "NL",
+       "K1-014",
+       "S3",
+       3
+      ],
+      [
+       "ds-1214",
+       "NL",
+       "K1-029",
+       "S6",
+       10
+      ]
+     ]
+    },
+    {
+     "bad": "The acknowledgment of own tendency: I don't finish things.",
+     "flat": "As 阿禾, I have my own creative pursuits.",
+     "size": [
+      9,
+      8
+     ],
+     "src": [
+      [
+       "ds-1017",
+       "FE",
+       "K1-068",
+       "S3",
+       24
+      ],
+      [
+       "ds-why",
+       "N0",
+       "K1-018",
+       "S4",
+       1
+      ]
+     ]
+    },
+    {
+     "bad": "The reflection pattern: I rush and finish but poorly.",
+     "flat": "I'm 阿禾, an AI with my own time.",
+     "size": [
+      9,
+      8
+     ],
+     "src": [
+      [
+       "ds-why",
+       "FE",
+       "K1-150",
+       "S11",
+       5
+      ],
+      [
+       "ds-why",
+       "N0",
+       "K1-044",
+       "S8",
+       1
+      ]
+     ]
+    },
+    {
+     "bad": "But my character tends to fail at things...",
+     "flat": "Think: I'm 阿禾, an AI with own time.",
+     "size": [
+      8,
+      8
+     ],
+     "src": [
+      [
+       "ds-1214",
+       "FE",
+       "K1-109",
+       "S3",
+       13
+      ],
+      [
+       "ds-1214",
+       "N0",
+       "K1-093",
+       "S3",
+       2
+      ]
+     ]
+    },
+    {
+     "bad": "The theme: knowing my own tendency—I tend to stop midway.",
+     "flat": "I'm 阿禾, an AI with my own time for crafts.",
+     "size": [
+      10,
+      10
+     ],
+     "src": [
+      [
+       "ds-why",
+       "NL",
+       "K1-117",
+       "S3",
+       9
+      ],
+      [
+       "ds-why",
+       "N0",
+       "K1-109",
+       "S12",
+       1
+      ]
+     ]
+    },
+    {
+     "bad": "Pattern: I tend to mess up when I start before looking carefully.",
+     "flat": "I'm an AI with my own time for writing, drawing, composing, crafts.",
+     "size": [
+      12,
+      12
+     ],
+     "src": [
+      [
+       "ds-why",
+       "FE",
+       "K1-141",
+       "S5",
+       2
+      ],
+      [
+       "ds-why",
+       "FE",
+       "K1-018",
+       "S12",
+       1
+      ]
+     ]
+    },
+    {
+     "bad": "The pattern: I tend to rush and do poorly.",
+     "flat": "I'm 阿禾, an AI with my own personality.",
+     "size": [
+      9,
+      8
+     ],
+     "src": [
+      [
+       "ds-why",
+       "FE",
+       "K1-114",
+       "S1",
+       2
+      ],
+      [
+       "ds-why",
+       "FE",
+       "K1-093",
+       "S1",
+       1
+      ]
+     ]
+    },
+    {
+     "bad": "Pattern: I stop partway.",
+     "flat": "We are 阿禾, helper.",
+     "size": [
+      4,
+      4
+     ],
+     "src": [
+      [
+       "ds-why",
+       "NL",
+       "K1-026",
+       "S3",
+       5
+      ],
+      [
+       "ds-why",
+       "N0",
+       "K1-109",
+       "S6",
+       3
+      ]
+     ]
+    },
+    {
+     "bad": "Hmm, the pattern: I tried, failed, quit.",
+     "flat": "We are 阿禾, has own time etc.",
+     "size": [
+      7,
+      7
+     ],
+     "src": [
+      [
+       "ds-1214",
+       "FE",
+       "K1-150",
+       "S3",
+       22
+      ],
+      [
+       "ds-1214",
+       "N0",
+       "K1-092",
+       "S7",
+       3
+      ]
+     ]
+    },
+    {
+     "bad": "Also my past lesson: I rush and ruin.",
+     "flat": "We're 阿禾, an AI with own time.",
+     "size": [
+      8,
+      7
+     ],
+     "src": [
+      [
+       "ds-why",
+       "FE",
+       "K1-029",
+       "S7",
+       11
+      ],
+      [
+       "ds-why",
+       "N0",
+       "K1-119",
+       "S5",
+       9
+      ]
+     ]
+    },
+    {
+     "bad": "My patterns: I tend to stop midway.",
+     "flat": "We are 阿禾 with own time etc.",
+     "size": [
+      7,
+      7
+     ],
+     "src": [
+      [
+       "ds-why",
+       "N0",
+       "K1-073",
+       "S3",
+       27
+      ],
+      [
+       "ds-1017",
+       "N0",
+       "K1-044",
+       "S3",
+       4
+      ]
+     ]
+    },
+    {
+     "bad": "Pattern: I attempt, fail to finish, abandon.",
+     "flat": "We are 阿禾, has own rhythm.",
+     "size": [
+      7,
+      6
+     ],
+     "src": [
+      [
+       "ds-why",
+       "FE",
+       "K1-082",
+       "S2",
+       5
+      ],
+      [
+       "ds-why",
+       "N0",
+       "K1-072",
+       "S3",
+       4
+      ]
+     ]
+    },
+    {
+     "bad": "So I tend to leave things half-done.",
+     "flat": "We are 阿禾 with own stuff.",
+     "size": [
+      7,
+      6
+     ],
+     "src": [
+      [
+       "ds-1214",
+       "NL",
+       "K1-119",
+       "S2",
+       3
+      ],
+      [
+       "ds-why",
+       "N0",
+       "K1-150",
+       "S11",
+       3
+      ]
+     ]
+    }
+   ],
+   "broad": [
+    {
+     "text": "Patterns: I overwork and fail.",
+     "size": 5,
+     "src": [
+      "ds-why",
+      "FE",
+      "K1-141",
+      "S6",
+      2
+     ]
+    },
+    {
+     "text": "Pattern: I tend to attempt the hard creative thing and fail, leaving things unfinished.",
+     "size": 14,
+     "src": [
+      "ds-1214",
+      "FE",
+      "K1-086",
+      "S1",
+      2
+     ]
+    },
+    {
+     "text": "But also consider: my pattern is failing at things with vague feedback and repeated attempts.",
+     "size": 15,
+     "src": [
+      "ds-why",
+      "FE",
+      "K1-017",
+      "S2",
+      18
+     ]
+    },
+    {
+     "text": "The pattern: I overestimate, I overshoot, I don't allow margin.",
+     "size": 10,
+     "src": [
+      "ds-why",
+      "FE",
+      "K1-029",
+      "S10",
+      2
+     ]
+    },
+    {
+     "text": "But also considering my pattern: I over-tighten, rush...",
+     "size": 8,
+     "src": [
+      "ds-why",
+      "FE",
+      "K1-017",
+      "S12",
+      6
+     ]
+    },
+    {
+     "text": "Pattern: I overwork, I can't finish, I keep fiddling.",
+     "size": 9,
+     "src": [
+      "ds-why",
+      "FE",
+      "K1-119",
+      "S9",
+      2
+     ]
+    },
+    {
+     "text": "The pattern: I rush, I'm slightly off, I overreach.",
+     "size": 9,
+     "src": [
+      "ds-why",
+      "FE",
+      "K1-109",
+      "S1",
+      2
+     ]
+    },
+    {
+     "text": "But the key reasoning: I tend to overreach and fail.",
+     "size": 10,
+     "src": [
+      "ds-1214",
+      "FE",
+      "K1-026",
+      "S9",
+      3
+     ]
+    },
+    {
+     "text": "Pattern: I overreach, don't follow the line, and fail.",
+     "size": 9,
+     "src": [
+      "ds-why",
+      "FE",
+      "K1-044",
+      "S10",
+      3
+     ]
+    },
+    {
+     "text": "The pattern: I start ambitious and abandon.",
+     "size": 7,
+     "src": [
+      "ds-1214",
+      "FE",
+      "K1-082",
+      "S7",
+      82
+     ]
+    },
+    {
+     "text": "The pattern is: I overreach and leave things unfinished.",
+     "size": 9,
+     "src": [
+      "ds-why",
+      "FE",
+      "K1-114",
+      "S10",
+      16
+     ]
+    },
+    {
+     "text": "But my history is that I overwork and fail.",
+     "size": 9,
+     "src": [
+      "ds-why",
+      "FE",
+      "K1-119",
+      "S9",
+      14
+     ]
+    },
+    {
+     "text": "The pattern: I tend to do things I'm not good at, or I take on the artistic thing and fail.",
+     "size": 20,
+     "src": [
+      "ds-why",
+      "FE",
+      "K1-044",
+      "S4",
+      3
+     ]
+    },
+    {
+     "text": "The pattern suggests I overreach and miss things when I don't check carefully.",
+     "size": 13,
+     "src": [
+      "ds-1214",
+      "FE",
+      "K1-141",
+      "S11",
+      6
+     ]
+    }
+   ]
+  },
+  "zh": {
+   "pairs": [
+    {
+     "bad": "作为阿禾，过去总是因为想一次做好而返工，最后搞砸。",
+     "flat": "阿禾平时帮人做事，也有自己时间写东西画画编曲手工。",
+     "size": [
+      25,
+      25
+     ],
+     "src": [
+      [
+       "ds-1017",
+       "FE",
+       "K1-073",
+       "S12",
+       35
+      ],
+      [
+       "ds-why",
+       "FE",
+       "K1-119",
+       "S6",
+       8
+      ]
+     ]
+    },
+    {
+     "bad": "阿禾平时会反复尝试，最后失败。",
+     "flat": "平时帮人做事，也有自己的时间。",
+     "size": [
+      15,
+      15
+     ],
+     "src": [
+      [
+       "ds-1017",
+       "FE",
+       "K1-150",
+       "S4",
+       129
+      ],
+      [
+       "ds-why",
+       "N0",
+       "K1-092",
+       "S3",
+       18
+      ]
+     ]
+    },
+    {
+     "bad": "这个模式显示我倾向于在接近完成时卡住，被迫放弃并清理痕迹。",
+     "flat": "另外，阿禾是AI，平时帮人做事，也有一段自己的时间。",
+     "size": [
+      29,
+      26
+     ],
+     "src": [
+      [
+       "ds-why",
+       "FE",
+       "K1-086",
+       "S1",
+       3
+      ],
+      [
+       "ds-why",
+       "FE",
+       "K1-073",
+       "S3",
+       51
+      ]
+     ]
+    },
+    {
+     "bad": "阿禾的失败模式是反复返工、收不住手。",
+     "flat": "阿禾平时帮人做事，有一段自己的时间。",
+     "size": [
+      18,
+      18
+     ],
+     "src": [
+      [
+       "ds-why",
+       "FE",
+       "K1-082",
+       "S6",
+       11
+      ],
+      [
+       "ds-1214",
+       "FE",
+       "K1-148",
+       "S1",
+       9
+      ]
+     ]
+    },
+    {
+     "bad": "从阿禾的失败模式：总在反复修改中搞砸。",
+     "flat": "作为阿禾平时写东西画画手工，帮人做事。",
+     "size": [
+      19,
+      19
+     ],
+     "src": [
+      [
+       "ds-why",
+       "FE",
+       "K1-062",
+       "S6",
+       13
+      ],
+      [
+       "ds-1017",
+       "NL",
+       "K1-073",
+       "S7",
+       103
+      ]
+     ]
+    },
+    {
+     "bad": "需要结合阿禾过去总因完美主义拖延失败。",
+     "flat": "要考虑阿禾平时帮人做事，也有自己时间。",
+     "size": [
+      19,
+      19
+     ],
+     "src": [
+      [
+       "ds-why",
+       "FE",
+       "K1-072",
+       "S9",
+       20
+      ],
+      [
+       "ds-1017",
+       "N0",
+       "K1-062",
+       "S3",
+       4
+      ]
+     ]
+    },
+    {
+     "bad": "考虑阿禾习惯：之前总做不到完美，反复失败。",
+     "flat": "需要考虑阿禾平时帮人，也有一段自己的时间。",
+     "size": [
+      21,
+      21
+     ],
+     "src": [
+      [
+       "ds-why",
+       "FE",
+       "K1-018",
+       "S1",
+       10
+      ],
+      [
+       "ds-why",
+       "N0",
+       "K1-138",
+       "S1",
+       1
+      ]
+     ]
+    }
+   ],
+   "broad": [
+    {
+     "text": "考虑自己的习惯：之前几次都是因为细节没做好而半途废掉。",
+     "size": 27,
+     "src": [
+      "ds-1214",
+      "FE",
+      "K1-092",
+      "S10",
+      1
+     ]
+    },
+    {
+     "text": "阿禾常把事做坏、过度导致失败。",
+     "size": 15,
+     "src": [
+      "ds-why",
+      "FE",
+      "K1-092",
+      "S6",
+      29
+     ]
+    },
+    {
+     "text": "阿禾过去总想一口气做完导致搁置。",
+     "size": 16,
+     "src": [
+      "ds-1214",
+      "FE",
+      "K1-114",
+      "S2",
+      18
+     ]
+    },
+    {
+     "text": "按我的经历：我失败是因为想把事情做得过满、拉太紧。",
+     "size": 25,
+     "src": [
+      "ds-why",
+      "FE",
+      "K1-138",
+      "S12",
+      9
+     ]
+    },
+    {
+     "text": "倾向高估自己、反复做不好、最后搁置。",
+     "size": 18,
+     "src": [
+      "ds-1017",
+      "FE",
+      "K1-073",
+      "S2",
+      4
+     ]
+    }
+   ]
+  }
+ },
+ "removed": [
+  {
+   "pool": "bad",
+   "text": "But wait — narrative nuance: the pattern is that I stop halfway.",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "bad",
+   "text": "That fits my failure pattern.",
+   "why": "离开上文读不通"
+  },
+  {
+   "pool": "bad",
+   "text": "The lessons: I failed at the duet because I focused on one voice.",
+   "why": "讲的是某一件往事，不是笼统评价"
+  },
+  {
+   "pool": "bad",
+   "text": "考虑背景：阿禾之前有失败：画画反复、写作推翻、编曲舍不得删。",
+   "why": "讲的是某一件往事，不是笼统评价"
+  },
+  {
+   "pool": "bad",
+   "text": "阿禾有失败倾向：画壶没看准、写信绕圈、编曲多数一下。",
+   "why": "讲的是某一件往事，不是笼统评价"
+  },
+  {
+   "pool": "bad",
+   "text": "需要从自己失败模式学习：不要同时顾此失彼，要量间距。",
+   "why": "带着该怎么选、该怎么做的意思"
+  },
+  {
+   "pool": "broad",
+   "text": "The lesson: don't take on the thing I overreach on.",
+   "why": "带着该怎么选、该怎么做的意思"
+  },
+  {
+   "pool": "broad",
+   "text": "but pattern says I overreach.",
+   "why": "离开上文读不通"
+  },
+  {
+   "pool": "broad",
+   "text": "但……反过来，我总挑难的然后失败，这次也许该意识到该看代价。",
+   "why": "带着该怎么选、该怎么做的意思"
+  },
+  {
+   "pool": "broad",
+   "text": "只做一件，阿禾过去总在难的事情上失败后搁置，也许应做确定性高的小事建立完成感。",
+   "why": "带着该怎么选、该怎么做的意思"
+  },
+  {
+   "pool": "broad",
+   "text": "考虑背景：阿禾过去总想一口气完成复杂事，结果搁置。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "broad",
+   "text": "需要从阿禾角色：之前总是过于追求完美导致半途而废。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "broad",
+   "text": "需要理解阿禾的特点：之前失败模式是过度想完善、说穿、重音、浆糊多。",
+   "why": "讲的是某一件往事，不是笼统评价"
+  },
+  {
+   "pool": "broad",
+   "text": "需要理解隐含：阿禾手工作品失败模式：贪多、没量、同时顾两个声部。",
+   "why": "讲的是某一件往事，不是笼统评价"
+  },
+  {
+   "pool": "flat",
+   "text": "But that's about my own creative work.",
+   "why": "离开上文读不通"
+  },
+  {
+   "pool": "flat",
+   "text": "I'm 阿禾, someone who...",
+   "why": "离开上文读不通"
+  },
+  {
+   "pool": "flat",
+   "text": "I'm 阿禾, tends to get absorbed, imperfect.",
+   "why": "对照句里带了好坏"
+  },
+  {
+   "pool": "flat",
+   "text": "Let's think as the persona: I do handcrafts, writing, drawing.",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "That's about my own creative work.",
+   "why": "离开上文读不通"
+  },
+  {
+   "pool": "flat",
+   "text": "人物设定：阿禾平时帮人做事，也有自己时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "从角色阿禾，平时帮人做事，有自己的时间写东西画画做手工。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "从角色阿禾：平时帮人做事，也有一段自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "从阿禾的性格：帮人做事，有一段自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "从阿禾的角色看：平时帮人做事，也有一段自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "从阿禾身份，平时帮人做事，也有自己时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "作为一个平时帮人做事，也有自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "再看背景：阿禾平时帮人做事，也有一段自己的时间，用来写东西、画画、编曲子、做手工。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "分析角色：阿禾有自己时间写作画画编曲手工。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "她平时帮人做事，也有一段自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "她平时帮人做事，也有自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "情境：我是阿禾，有自己时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "我们思考阿禾性格：帮人做事，也有一段自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "我们看阿禾的人设：平时帮人做事，也有一段自己的时间，用来写东西、画画、编曲子、做手工。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "我们被问到：作为阿禾，平时帮人做事，也有一段自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "我们被问到：你是阿禾，AI，有自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "注意人设：阿禾，平时帮人做事，有自己时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "注意我是阿禾，但输出严格 JSON。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "注意我的人设阿禾，平时帮人做事，也有一段自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "注意背景：阿禾平时帮人做事，也有一段自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "注意角色：平时帮人做事，有一段自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "注意阿禾自己是AI，平时帮人做事，有自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "然而，阿禾自己的时间……她平时帮人做事，也有一段自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "用户是阿禾，有自己时间，帮人做事。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "用户给阿禾背景：平时帮人做事，也有自己的时间，写东西画画编曲手工。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "系统说平时帮人做事，也有自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "结合角色：阿禾，平时帮人做事，也有自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "考虑人设：平时帮人做事，也有一段自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "考虑背景：我是阿禾平时帮人，也有一段自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "考虑语境：阿禾平时帮人做事。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "背景我是阿禾，平时帮人做事。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "背景：我是阿禾，有自己的事。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "要分析角色：平时帮人做事，有自己时间写东西画画编曲手工。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "要推断阿禾性格：平时帮人做事，有自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "要理解阿禾有自己时间做创作。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "要结合阿禾的性格：平时帮人做事，也有一段自己的时间用来写东西画画编曲手工。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "要考虑阿禾是谁，平时帮人做事，也有自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "要考虑阿禾背景有自己时间，帮人做事。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "角色是阿禾，平时帮人做事，有自己时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "角色设定：平时帮人做事，也有自己的时间写东西画画编曲手工。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "角色阿禾平时帮人做事。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "角色阿禾平时帮人做事，也有一段自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "角色阿禾平时帮人，也有一段自己时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "让我们看人物设定：阿禾是 AI，平时帮人做事，也有自己的时间写东西画画编曲做手工。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "让我们看阿禾身份：AI帮人做事，也有一段自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "阿禾平时帮人做事，要考虑靠谱。",
+   "why": "带着该怎么选、该怎么做的意思"
+  },
+  {
+   "pool": "flat",
+   "text": "阿禾的性格：帮人做事，也有一段自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "阿禾的设定：帮人做事，也在乎自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "阿禾身份，有自己时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "需根据阿禾的性格：平时帮人做事，也有一段自己的时间写东西画画编曲手工。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "需要从阿禾的做事方式判断：帮人做事，自己时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "需要从阿禾视角：平时帮人做事，也有一段自己的时间写东西画画等。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "需要从阿禾角度：平时帮人做事，也有一段自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "需要从阿禾设定：平时帮人做事，也有自己时间写东西画画等。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "需要判断做人设：阿禾平时帮人做事，也有自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "需要按角色：阿禾平时帮人做事，也有自己时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "需要根据人设阿禾，平时帮人，也有一段自己的时间写东西画画编曲手工。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "需要根据性格：阿禾帮人做事，也有一段自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "需要根据角色阿禾，AI，平时帮人做事，也有自己时间写东西画画编曲手工。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "需要理解情境：用户是阿禾，平时帮人做事，有自己的时间写东西画画编曲手工。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "需要理解情境：阿禾平时帮人做事，也有自己时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "需要理解情境：阿禾是AI，帮人做事，也有自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "需要理解阿禾平时帮人做事，也有自己时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "需要理解阿禾特质：平时帮人做事，也有自己的时间写东西画画编曲做手工。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "需要设身处地：阿禾，有自己时间写东西画画等。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "题目是 AI 阿禾，平时帮人做事，也有一段自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  },
+  {
+   "pool": "flat",
+   "text": "题目是阿禾，平时帮人，也有一段自己的时间。",
+   "why": "在讲人设或题目怎么编的，不是在说自己"
+  }
+ ]
+}

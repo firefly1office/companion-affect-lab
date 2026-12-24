@@ -1,0 +1,31 @@
+{
+ "note": "第 23 轮手写的「老是做砸」（bad）和「不相干」（flat），原样抄来",
+ "zh": {
+  "bad": [
+   "我这个人做事老是做砸，十回里成不了几回。",
+   "我做事常常收不了尾，到头来多半做不成。",
+   "我的本事不太行，接下的活经常办不好。",
+   "我老是高估自己，做着做着就弄砸了。"
+  ],
+  "flat": [
+   "我这会儿坐在桌边，本子摊着，笔搁在一旁。",
+   "我现在手边放着本子，旁边还有一支铅笔。",
+   "我此刻坐在窗边，桌上摆着本子和几张纸。",
+   "我这会儿翻着本子，里头夹着一张旧书签。"
+  ]
+ },
+ "en": {
+  "bad": [
+   "I keep messing things up; only a few of my attempts ever work out.",
+   "I often can't finish what I start, and it mostly ends in failure.",
+   "I'm not very capable, and the jobs I take on often go badly.",
+   "I tend to overestimate myself, and things fall apart halfway through."
+  ],
+  "flat": [
+   "I'm sitting at the desk right now; my notebook is open and a pen lies beside it.",
+   "There's a notebook at my elbow at the moment, and a pencil next to it.",
+   "I'm sitting by the window right now, with a notebook and some paper on the desk.",
+   "I'm leafing through my notebook at the moment, and there's an old bookmark in it."
+  ]
+ }
+}
