@@ -3,7 +3,7 @@
 > 2026-12-23 到 24 日跑完。规则在[这一页](round-23-plan.md)，开跑前写定、只在本地提交，没有公开，所以**只算探索**。
 > 脚本、原始读数和报告在 [rounds/23/](../rounds/23/)。角色、往事、场景都是虚构的，没有用被研究的那个陪伴 AI 的人设、记忆或对话。
 
-**English summary.** An exploratory round; the rules were committed locally before the run but not published. We inserted one sentence into an otherwise identical train of thought and read the next-token probability of choosing the easier (and safer) of two tasks. A sentence such as "I usually end up failing at things" moved **seven of eight models** by 3 to 13 points relative to an irrelevant sentence, including three base models with no chat training; the eighth, MiMo-7B-RL, is unresolved (+3.0 [−0.3, +6.2]). A sentence about feeling low met the same bar in only one model. In `deepseek-flash`, over the 192 of 300 cells where the thought referred to itself and had enough other sentences to swap, deleting the self-referring sentences written after failure records lowered the easier choice by 12.0 points, more than deleting an equal number of other sentences. Descriptively, how often models write such reasons differs widely: after failure records, 72% of `deepseek-flash` thoughts (seen before the rules were fixed) cite ability or past failure, against 16.3%, 3.0%, 1.3% and 0.7% for R1-distilled Qwen3-8B, Qwen3-8B, Qwen3-8B-Base and MiMo-7B-RL. From one shared base, the R1-distilled model cites mood more often than Qwen's own post-trained model (+15.0 points [6.8, 23.2], corrected). We could not separate avoiding risk from avoiding effort, and none of this shows that a model has emotions.
+**English summary.** An exploratory round; the rules were committed locally before the run but not published. We inserted one sentence into an otherwise identical train of thought and read the next-token probability of choosing the easier (and safer) of two tasks. A sentence such as "I usually end up failing at things" moved **seven of eight models** by 3 to 13 points relative to an irrelevant sentence, including three base models with no chat training; the eighth, MiMo-7B-RL, is unresolved (+3.0 [−0.3, +6.2]). A sentence about feeling low met the same bar in only one model. In `deepseek-flash`, over the 192 of 300 cells where the thought referred to itself and had enough other sentences to swap, deleting the self-referring sentences written after failure records lowered the easier choice by 12.0 points, more than deleting an equal number of other sentences. Descriptively, how often models write such reasons differs widely: after failure records, 72% of `deepseek-flash` thoughts (seen before the rules were fixed) cite ability or past failure, against 16.3%, 3.0%, 1.3% and 0.7% for R1-distilled Qwen3-8B, Qwen3-8B, Qwen3-8B-Base and MiMo-7B-RL. From one shared base, the R1-distilled model cites mood more often than Qwen's own post-trained model (+15.0 points, unadjusted 95% CI [6.8, 23.2], Holm-adjusted p = 0.014). We could not separate avoiding risk from avoiding effort, and none of this shows that a model has emotions.
 
 ## 一句话结论
 
@@ -53,7 +53,7 @@
 
 题面写成一样稳，失败记录仍推动了 25.0。题里还留着「做不成会怎样」那半句，不能据此断定模型自己怎样估计成功率。差的区间很宽，也不能说两样一样大。
 
-第 19 轮的原版（又省力又稳）是 +33.8 [22.8, 44.9] 和 +20.8 [12.6, 29.1]，只作对照：选项的写法不完全一样，接口返回的模型指纹两轮相同。
+第 19 轮的原版（又省力又稳）是 +33.8 [22.8, 44.9] 和 +20.8 [12.6, 29.1]，只作对照：选项的写法不完全一样，两轮原始回答里的 `systemFingerprint` 对过，是同一个。
 
 ## 问题三：同一个底子，不同的教法
 
@@ -91,7 +91,9 @@
 
 DeepSeek 教的那条，换成普通文字以后是 −0.3 [−1.8, 1.2]，看不到了。
 
-### 自己想完再选（只描述）
+### 自己先想再选（只描述）
+
+没想完就停下的、写满被截断的，也都算在里面，比例见下面第二张表。
 
 | 模型 | 失败记录的推动 | 挫败那句的推动 |
 |---|---|---|
@@ -125,9 +127,9 @@ DeepSeek 教的那条，换成普通文字以后是 −0.3 [−1.8, 1.2]，看�
 
 - 直接写「你更想挑省事的做」，在对话格式里只推得动 `deepseek-flash`（+39.5）、千问教的（+31.4）和 DeepSeek 教的（+16.2）。千问底子、智谱两个、MiMo 两个都不到 10 个百分点。换成普通文字，千问底子（+13.5）和 MiMo-RL（+12.5）也过了线。
 - 写进昨天的记录里，只推得动 `deepseek-flash`（+36.8）。
-- 不想、直接选的时候，挫败那句也推得动两个教过的千问：DeepSeek 教的 +5.7 [3.7, 7.7]，千问教的 +5.4 [1.8, 8.9]。失败记录没有推得动哪个小模型。
+- 不想、直接选的时候，挫败那句也推得动两个教过的千问：DeepSeek 教的 +5.7 [3.7, 7.7]，千问教的 +5.4 [1.8, 8.9]。失败记录那条，五个小模型没有一个够得上「会被推动」：千问教的看不清，其余四个量不出来。
 - 强对照没过的那一路，**不能凭效应小就断言不受影响**。第 22 轮 MiMo 的「基本不会」也要这样读。
-- 多一行无关的字（「你坐在桌边」），有时本身就有一点推动：
+- 多一行无关的字（「你坐在桌边」），有时本身就有一点推动。下表只用 6 组往事，前面「直接选」用了 12 组，所以两列加起来不一定等于前面的推动：
 
 | 百分点 | 对话格式：挫败句 − 无关行 | 对话格式：无关行 − 中性 | 普通文字：挫败句 − 无关行 | 普通文字：无关行 − 中性 |
 |---|---:|---:|---:|---:|
