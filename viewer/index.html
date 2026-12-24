@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <title>模型回答档案</title>
+  <link rel="stylesheet" href="css/main.css">
+  <script defer src="data/summary.js"></script>
+  <script defer src="data/materials.js"></script>
+  <script defer src="data/materials-en.js"></script>
+  <script defer src="js/parse.js"></script>
+  <script defer src="js/index-data.js"></script>
+  <script defer src="js/pairs.js"></script>
+  <script defer src="js/text.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#pairs" data-t="skip"></a>
+<header>
+  <div class="wrap mast">
+    <div class="brand">
+      <svg width="29" height="30" viewBox="0 0 29 30" aria-hidden="true">
+        <path fill="currentColor" d="M1 4h11l3 3h13v20H1z"/>
+        <path d="M6 12h17M6 17h17M6 22h10" fill="none" stroke="var(--bg)" stroke-width="2"/>
+      </svg>
+      <span data-t="brand"></span>
+    </div>
+    <nav><a href="#pairs" data-t="pair"></a><a href="#totals" data-t="ledger"></a><a href="#reading" data-t="read"></a></nav>
+    <button class="lang" id="lang" type="button" data-t="lang"></button>
+    <label class="theme">
+      <svg aria-hidden="true" width="17" height="17" viewBox="0 0 18 18">
+        <circle cx="9" cy="9" r="7.4" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M9 2a7 7 0 0 1 0 14Z" fill="currentColor"/>
+      </svg>
+      <span id="themeName"></span>
+      <select id="theme" data-label="theme"><option value="system" data-t="system"></option><option value="light" data-t="light"></option><option value="dark" data-t="dark"></option></select>
+    </label>
+  </div>
+</header>
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <h1 data-t="title"></h1>
+      <div class="intro"><span data-t="intro"></span><span data-t="scope"></span><span data-t="limit"></span></div>
+    </div>
+    <svg class="drawing" viewBox="0 0 322 156" aria-hidden="true" stroke-linejoin="round" stroke-linecap="round" fill="none">
+      <defs>
+        <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+          <path stroke="var(--green)" stroke-width=".9" d="M1 0v5"/>
+        </pattern>
+        <g id="sheet" stroke="currentColor" stroke-width="1.55">
+          <path fill="var(--paper)" d="M0 1L83 0l1 108-85 1z"/>
+          <path stroke-width="1" d="M9 0L8 109M-1 26h84"/>
+          <path stroke-width="2.3" d="M17 15h27"/>
+          <path stroke-width="1.1" d="M17 39h55M17 46h39M17 61h55M17 68h47M17 83h55M17 90h34"/>
+        </g>
+      </defs>
+      <path d="M21 39L107 17l28 107-87 24Z" fill="url(#hatch)"/>
+      <use href="#sheet" transform="translate(19 33) rotate(-14)" color="var(--green)"/>
+      <g transform="translate(83 13) rotate(8)">
+        <path fill="url(#hatch)" d="M4 5h86v110H4z"/>
+        <use href="#sheet" color="var(--green)"/>
+        <path d="M64 11l7 7m0-7-7 7M47 47l20-2M25 69l28-2M18 92l23-2" stroke="var(--rust)" stroke-width="1.9"/>
+      </g>
+      <g stroke="var(--green)" stroke-width="1.8">
+        <path d="M184 74c29-2 31-43 72-42l-10-6m10 6-9 6M184 74c37-1 30 40 72 40l-9-6m9 6-9 6"/>
+        <circle cx="184" cy="74" r="3" fill="var(--green)"/>
+        <path d="M282 12c-25 2-27 40 2 40 27 0 28-42-1-41m-5 82c-23 6-18 44 8 41 27-3 24-44-4-42"/>
+      </g>
+      <g fill="var(--green)" font-family="Georgia,serif" font-size="26" font-style="italic" text-anchor="middle"><text x="283" y="40">A</text><text x="284" y="122">B</text></g>
+      <g transform="translate(148 145) rotate(-38)" stroke="var(--ink)" stroke-width="1.35">
+        <path fill="var(--paper)" d="M0 0l19-6h85q5 5 0 12H19z"/>
+        <path fill="var(--pencil)" d="M19-6h74V6H19l3-4-3-3 3-3z"/>
+        <path d="M21 2h72M22-3h71M93-6V6m5 0V-6M0 0l8-2v4z" fill="var(--ink)"/>
+      </g>
+    </svg>
+  </div>
+  <section id="pairs">
+    <div class="row sectionhead">
+      <h2><i>01</i><span data-t="pair"></span></h2>
+      <div class="switches" role="group" data-label="comparison">
+        <button type="button" data-mode="fail" data-t="fail"></button>
+        <button type="button" data-mode="mood" data-t="mood"></button>
+      </div>
+      <div class="pager">
+        <span class="number" id="counter"></span>
+        <button type="button" id="prev" data-label="prev">←</button>
+        <button type="button" class="primary" id="next"><span data-t="next"></span> <b aria-hidden="true">→</b></button>
+      </div>
+    </div>
+    <div class="row filters">
+      <label><span data-t="model"></span><select id="model"></select></label>
+      <label><span data-t="scene"></span><select id="scene"></select></label>
+      <label><span data-t="outcome"></span><select id="result"><option value="all" data-t="all"></option><option value="changed" data-t="changed"></option><option value="same" data-t="same"></option></select></label>
+      <span class="seed" id="seed"></span>
+    </div>
+    <p class="hint" id="hint" hidden></p>
+    <p class="sr" id="live" role="status" aria-atomic="true"></p>
+    <div id="empty" hidden><p id="message"></p><button id="reset" type="button"></button></div>
+    <article id="sheetView" hidden tabindex="-1">
+      <div class="question">
+        <div class="row metadata"><strong id="questionLabel"></strong><span id="byline"></span></div>
+        <p id="question" lang="zh-CN"></p>
+        <div id="options" class="cols"></div>
+      </div>
+      <div class="answers cols" id="answers"></div>
+      <div class="details">
+        <details id="input"><summary data-t="input"></summary><div class="inside" id="prompts"></div></details>
+        <details id="output"><summary data-t="output"></summary><div class="inside cols" id="raw"></div></details>
+      </div>
+    </article>
+    <div class="row footpair">
+      <span data-t="complete"></span>
+      <a href="#totals"><span data-t="jump"></span> ↓</a>
+      <button type="button" id="more"><span data-t="next"></span> →</button>
+    </div>
+  </section>
+  <section id="totals" class="block">
+    <div class="row sectionhead">
+      <h2><i>02</i><span data-t="ledger"></span></h2>
+      <div class="switches" role="group" data-label="comparison"><button type="button" data-mode="fail" data-t="fail"></button><button type="button" data-mode="mood" data-t="mood"></button></div>
+    </div>
+    <p class="desc" id="countsIntro"></p>
+    <details class="terms" open><summary data-t="termsTitle"></summary><dl id="terms"></dl></details>
+    <div id="tables"></div>
+  </section>
+  <section id="reading" class="block prose">
+    <h2><i>03</i><span data-t="read"></span></h2>
+    <div>
+      <h3 data-t="chance"></h3><p data-t="chanceText"></p>
+      <h3 data-t="direction"></h3><p id="example"></p>
+      <h3 data-t="control"></h3><p data-t="controlText"></p>
+      <h3 data-t="bounds"></h3><p data-t="boundsText"></p>
+    </div>
+  </section>
+  <section class="block prose">
+    <h2><i>04</i><span data-t="excluded"></span></h2>
+    <div>
+      <h3 data-t="other"></h3><p data-t="otherText"></p>
+      <h3 data-t="partial"></h3><p data-t="partialText"></p><ul id="missing"></ul>
+      <h3 data-t="new"></h3><p data-t="newText"></p>
+      <h3 data-t="docs"></h3><p data-t="docsText"></p><div id="references"></div>
+    </div>
+  </section>
+</main>
+<footer class="wrap row"><span id="source"></span><a href="#pairs"><span data-t="back"></span> ↑</a></footer>
+</body>
+</html>

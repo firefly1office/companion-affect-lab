@@ -58,6 +58,7 @@
 | [docs/round-24-preregistration.md](docs/round-24-preregistration.md) | 第 24 轮**规则**（确认，还没跑）：四条主要比较、判据、把握、花费。[材料和程序](rounds/24/) |
 | [docs/methods.md](docs/methods.md) | 预注册、密封盲测集、独立来源复核、影子臂与离线重建；"判据先拿真实状态试"的教训 |
 | [docs/literature-notes.md](docs/literature-notes.md) | 文献笔记摘要（评价理论、建构论、动力学、测量、AI 情感计算、意识争议、社会性情绪） |
+| [viewer/](viewer/) | 看原始回答的网页：第 19 到 22 轮的回答一对一对摆出来，变的和没变的都在。双击 `viewer/index.html` 就能看，不联网，中英两种界面 |
 | [tools/echo-detector/](tools/echo-detector/) | 传声筒/模板检测器：系统提醒打开后，回复是否趋同于模板、是否照抄提醒原文 |
 | [tools/shadow-arms/](tools/shadow-arms/) | 影子臂：`P(wake) = clamp(p0 × m(state))`，每臂各记各的账（次数上限、逐会话冷却），重播种规则（含 `sameDay`），以及通过线 G2–G7 和输入活性检查 L1 |
 
@@ -73,6 +74,7 @@ node rounds/16-18/recompute.mjs          # 从原始回答重算第 16–18 轮
 node rounds/19/library/check.mjs         # 核第 19 轮的材料：从交稿重走筛选，对全部指纹
 node rounds/19/results/compare.mjs       # 从原始回答重算第 19 轮，和正式结果逐个数比
 node rounds/20/recompute/recompute-r20.mjs     # 从原始回答重算第 20 轮，和正式结果逐个数比（要 Node 22）
+node viewer/check/verify.mjs             # 网页里的每条回答，和原始文件逐字节对（要 Node 22）
 node rounds/20/frozen/verify-offline-r20.mjs   # 第 20 轮的脚本验收：不联网，用本机假服务器走完整条流程（要 Node 22）
 ```
 
