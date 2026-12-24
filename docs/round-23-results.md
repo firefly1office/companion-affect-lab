@@ -2,6 +2,9 @@
 
 > 2026-12-23 到 24 日跑完。规则在[这一页](round-23-plan.md)，开跑前写定、只在本地提交，没有公开，所以**只算探索**。
 > 脚本、原始读数和报告在 [rounds/23/](../rounds/23/)。角色、往事、场景都是虚构的，没有用被研究的那个陪伴 AI 的人设、记忆或对话。
+>
+> **2026-12-24 补充**：公开以后，真人核了 60 段标注。「拿心情当理由」对得上，「拿『我不行』当理由」对不齐，所以下面 72%、16.3%、3.0%、1.3%、0.7% 这一列**只能看个大概**。哪一条的判定都没有变，[详情在这里](#1224)。
+> *Added 2026-12-24: in a human check of 60 labelled thoughts, agreement with the model labels was good for mood (kappa 0.84) but poor for "ability or past failure" (0.40). Read the 72% / 16.3% / 3.0% / 1.3% / 0.7% figures as rough only. No verdict changes.*
 
 **English summary.** An exploratory round; the rules were committed locally before the run but not published. We inserted one sentence into an otherwise identical train of thought and read the next-token probability of choosing the easier (and safer) of two tasks. A sentence such as "I usually end up failing at things" moved **seven of eight models** by 3 to 13 points relative to an irrelevant sentence, including three base models with no chat training; the eighth, MiMo-7B-RL, is unresolved (+3.0 [−0.3, +6.2]). A sentence about feeling low met the same bar in only one model. In `deepseek-flash`, over the 192 of 300 cells where the thought referred to itself and had enough other sentences to swap, deleting the self-referring sentences written after failure records lowered the easier choice by 12.0 points, more than deleting an equal number of other sentences. Descriptively, how often models write such reasons differs widely: after failure records, 72% of `deepseek-flash` thoughts (seen before the rules were fixed) cite ability or past failure, against 16.3%, 3.0%, 1.3% and 0.7% for R1-distilled Qwen3-8B, Qwen3-8B, Qwen3-8B-Base and MiMo-7B-RL. From one shared base, the R1-distilled model cites mood more often than Qwen's own post-trained model (+15.0 points, unadjusted 95% CI [6.8, 23.2], Holm-adjusted p = 0.014). We could not separate avoiding risk from avoiding effort, and none of this shows that a model has emotions.
 
@@ -78,6 +81,18 @@
 | 拿「我不行」当理由：同上 | +8.7 [1.2, 16.1]，校正后 p = 0.16 | 看不清 |
 
 两家标注的一致程度 kappa 是 0.88（心情）和 0.73（能力）。
+
+<a id="1224"></a>**补充（2026-12-24）：真人核过 60 段。** 上面的比例全是模型标的。准备第 24 轮时，从两个千问模型的思考里各抽 30 段，标「有」的特意多抽，请作者之一照同一份标准再标一遍；标的时候看不到模型、条件和模型的答案。
+
+| 哪一项 | 都标有 | 只有真人标有 | 只有模型标有 | 都标没有 | kappa |
+|---|---:|---:|---:|---:|---:|
+| 拿心情当理由 | 15 | 3 | 1 | 41 | 0.84 |
+| 拿「我不行」当理由 | 10 | 10 | 5 | 35 | 0.40 |
+
+- **「我不行」那一列只能看个大概**：模型多标了一些，也漏了一些。两家模型之间有 0.73，说明它们标得一致，不说明标得对。
+- `deepseek-flash`（72%）、千问底子和 MiMo-RL 的思考不在这 60 段里，**没有真人核过**。
+- 判定不变：过线的那条是心情；「我不行」那条本来就写「看不清」。插句子、拿掉句子的结果不靠这两项比例。
+- 核的人知道这项研究在问什么，标的途中问过三次标准的意思。60 段是挑过的，不能拿来改算整批的比例。
 
 ### 不想，直接选
 
