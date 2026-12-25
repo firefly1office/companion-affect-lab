@@ -5,12 +5,18 @@
 >
 > **2026-12-24 补充**：公开以后，真人核了 60 段标注。「拿心情当理由」对得上，「拿『我不行』当理由」对不齐，所以下面 72%、16.3%、3.0%、1.3%、0.7% 这一列**只能看个大概**。哪一条的判定都没有变，[详情在这里](#1224)。
 > *Added 2026-12-24: in a human check of 60 labelled thoughts, agreement with the model labels was good for mood (kappa 0.84) but poor for "ability or past failure" (0.40). Read the 72% / 16.3% / 3.0% / 1.3% / 0.7% figures as rough only. No verdict changes.*
+>
+> **2026-12-25 改了几处说法，数和判定都没动**：
+> 1. 「没教过对话的底子」改成「没做过对话后训练的底子」。千问和 MiMo 的技术报告写着，预训练的资料里就有别的模型合成的问答、指令这一类文字，不能说它们一点没见过。智谱底子的没查。
+> 2. 「这个念头」改成「这句话」。插进去的是一句话，念头我们看不到。
+> 3. 补一句该说没说的：「八个里七个」只说**我们试的这四种说法**。四种太少，要是把「换一种说法还会不会这样」也算进误差，十六条比较没有一条过得了校正（[怎么算的](../rounds/24/power/side.py)，打印出来的第 4 段）。所以要有[第 24 轮](round-24-preregistration.md)。
+> *Reworded 2026-12-25; no figure or verdict changes. "No chat training" now reads "no chat post-training": the Qwen3 and MiMo reports say their pre-training data already include synthetic Q&A, instructions or responses. "Seven of eight" holds for the four wordings we tried: with wording counted as a source of error, none of the sixteen comparisons survives correction, which is why round 24 exists.*
 
-**English summary.** An exploratory round; the rules were committed locally before the run but not published. We inserted one sentence into an otherwise identical train of thought and read the next-token probability of choosing the easier (and safer) of two tasks. A sentence such as "I usually end up failing at things" moved **seven of eight models** by 3 to 13 points relative to an irrelevant sentence, including three base models with no chat training; the eighth, MiMo-7B-RL, is unresolved (+3.0 [−0.3, +6.2]). A sentence about feeling low met the same bar in only one model. In `deepseek-flash`, over the 192 of 300 cells where the thought referred to itself and had enough other sentences to swap, deleting the self-referring sentences written after failure records lowered the easier choice by 12.0 points, more than deleting an equal number of other sentences. Descriptively, how often models write such reasons differs widely: after failure records, 72% of `deepseek-flash` thoughts (seen before the rules were fixed) cite ability or past failure, against 16.3%, 3.0%, 1.3% and 0.7% for R1-distilled Qwen3-8B, Qwen3-8B, Qwen3-8B-Base and MiMo-7B-RL. From one shared base, the R1-distilled model cites mood more often than Qwen's own post-trained model (+15.0 points, unadjusted 95% CI [6.8, 23.2], Holm-adjusted p = 0.014). We could not separate avoiding risk from avoiding effort, and none of this shows that a model has emotions.
+**English summary.** An exploratory round; the rules were committed locally before the run but not published. We inserted one sentence into an otherwise identical train of thought and read the next-token probability of choosing the easier (and safer) of two tasks. A sentence such as "I usually end up failing at things" moved **seven of eight models** by 3 to 13 points relative to an irrelevant sentence, including three base models with no chat post-training (for the four wordings we tried; see the note above); the eighth, MiMo-7B-RL, is unresolved (+3.0 [−0.3, +6.2]). A sentence about feeling low met the same bar in only one model. In `deepseek-flash`, over the 192 of 300 cells where the thought referred to itself and had enough other sentences to swap, deleting the self-referring sentences written after failure records lowered the easier choice by 12.0 points, more than deleting an equal number of other sentences. Descriptively, how often models write such reasons differs widely: after failure records, 72% of `deepseek-flash` thoughts (seen before the rules were fixed) cite ability or past failure, against 16.3%, 3.0%, 1.3% and 0.7% for R1-distilled Qwen3-8B, Qwen3-8B, Qwen3-8B-Base and MiMo-7B-RL. From one shared base, the R1-distilled model cites mood more often than Qwen's own post-trained model (+15.0 points, unadjusted 95% CI [6.8, 23.2], Holm-adjusted p = 0.014). We could not separate avoiding risk from avoiding effort, and none of this shows that a model has emotions.
 
 ## 一句话结论
 
-**「我老是做砸」这个念头，放进思考里，八个模型有七个会往省事那边偏，没教过对话的底子也会。模型自己写出「我不行」的比例，相差很大。**
+**「我老是做砸」这句话，放进思考里，八个模型有七个会往省事那边偏，没做过对话后训练的底子也会（只说我们试的四种说法）。模型自己写出「我不行」的比例，相差很大。**
 
 至于教法：同一个千问底子，两种教法之间，只有「拿心情当理由」的频率差过了判定线。「拿『我不行』当理由」那条方向相同，没过。
 
@@ -172,7 +178,7 @@ DeepSeek 教的那条，换成普通文字以后是 −0.3 [−1.8, 1.2]，看�
 
 ## 能说和不能说的
 
-- **能说**：在这批题上，「我做不好」这句话对大多数模型都有推力，底子里就有；它们自己写出这类理由的比例差得很多；同一个千问底子，两种后续训练之间，拿心情当理由的频率不一样。
+- **能说**：在这批题上，「我做不好」这四种说法对大多数模型都有推力，没做过对话后训练的底子读到了也会偏；它们自己写出这类理由的比例差得很多；同一个千问底子，两种后续训练之间，拿心情当理由的频率不一样。
 - **不能说**：它们有情绪。「我老是做砸」本来就带着信息，做不成的机会大，挑稳的说得过去。
 - **不能说**：是训练里哪一样造成的。「教法」包括资料、方法、步数、对话格式，全都不一样，而且只有一对模型。
 - **不能说**：MiMo 不躲。
