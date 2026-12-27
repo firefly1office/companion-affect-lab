@@ -45,6 +45,7 @@
 
 | 路径 | 内容 |
 |---|---|
+| [记忆库应该替模型读懂多少？](exploratory/memory-understanding/) | 独立探索。为什么更能看懂最后一句，事实判断却没有提高？附四轮中文虚构对话、一次旧题小试和离线复算程序。 |
 | [docs/evidence-ledger.md](docs/evidence-ledger.md) | 证据总账：站得住的、塌了的、还没数的，附数字和塌法 |
 | [docs/round-14-state-to-generation.md](docs/round-14-state-to-generation.md) | 第 14 轮：写进提示的心情会不会改变它说什么（预注册、冻结、双评委；Q2 无结论，Q3 不通过，附探索性描述和这一轮自己犯的错） |
 | [docs/round-16-18-memory-to-choice.md](docs/round-16-18-memory-to-choice.md) | 第 16–18 轮：写进记忆的失败会不会推动一个无关的选择，补一段后来的理解会不会减弱它（虚构角色；证据偏弱） |
