@@ -2,6 +2,7 @@
 
 > 规则在[这一页](round-24-preregistration.md)。规则和程序 2026-12-25 13:33 推上公开仓库，提交 9ba1094；接口部分 13:36 开跑，13:46 跑完；显卡部分 12-26 01:38 到 09:23 之间，中间停过一次；标注 09:24 到 09:39；09:40 打分。都是北京时间。打分之前没有看过主要比较的数。
 > 脚本、原始读数和报告在 [rounds/24/](../rounds/24/)。角色、往事、场景都是虚构的，没有用被研究的那个陪伴 AI 的人设、记忆或对话。
+> **后来（2026-12-28，[第 26 轮](round-26-results.md)，也是 `deepseek-flash`）**：三条没做成的记录，正文一个字不动，抬头从「你」换成别人，省事率也变高了：另一个 AI 的多出来 17.6 个百分点 [11.3, 23.9]，一个人的 16.7 [10.8, 22.7]；写「你」的 22.0 [12.3, 31.7]。两种别人平均还剩一半以上，哪边多出来更多，没看出来。所以这一页别读成「非得是它自己的失败才推得动」，也别读成「谁的失败都一样」。那一轮不是拿新材料重测：场景和往事都是从这一页 `deepseek-flash` 用过的里头挑的，一个字没改，40 个场景留了 26 个（去掉了平时就老挑省事的），24 组往事留了 22 组；提示开头还多了一段介绍。大小别跟这一页直接比。
 
 **English summary.** Rules and code were public before the first formal call of this round (`deepseek-flash` had been consulted while the round was being designed). Of four primary comparisons, one was confirmed and three were not detected; we had predicted that all four would pass.
 
