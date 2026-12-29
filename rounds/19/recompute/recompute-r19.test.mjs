@@ -250,7 +250,7 @@ test('1.4 完整链（12 组）：标定、减量、主跑、第二段的位置�
     assert.equal(go({ calibrate: change(calibrate, 0, (x) => ({ ...x, arm: x.arm === 'P' ? 'N0' : 'P', trialId: x.trialId.replace(/[^:]+$/, x.arm === 'P' ? 'N0' : 'P') })) }).positionsOff.calibrate.off, 1)
     assert.equal(go({ main2: change(m2, 5, (x) => ({ ...x, lowAt: other(x.lowAt), easy: undefined })) }).positionsOff.main2.off, 1); const hole = Object.entries(R.onceTable(seed, 'seg2', k1[0], 10)).find(([, x]) => !x)[0]; assert.equal(go({ main2: [...m2, done(choice('q:main2', 1, k1[0], hole, 'N0', 0, 'A'), 'qwen3.8-flash')] }).positionsOff.main2.off, 1) // 该空着的组里多出一条
     assert.equal(go({ main2: m2.filter((x) => x.scenario !== k1[0]) }).problems.length, 1)
-  } finally { R.setMaterials(new URL('./materials12', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')) }
+  } finally { R.setMaterials(near19('./materials12')) }
 }))
 test('1.4 两法不一致：t 拒绝、同一步的自助区间含 0，记未检出并注明', in12(() => {
   // 24 个场景：1 个是 −16/24，其余 +3/24。p = 0.0104 ≤ 0.0125，98.75% 自助区间的下端是负的

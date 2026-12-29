@@ -5,13 +5,13 @@
 > **又后来（2026-12-28，[第 26 轮](round-26-results.md)，也是 `deepseek-flash`）**：三条没做成的记录，正文一个字不动，抬头从「你」换成别人，省事率也变高了：另一个 AI 的多出来 17.6 个百分点 [11.3, 23.9]，一个人的 16.7 [10.8, 22.7]；写「你」的 22.0 [12.3, 31.7]。两种别人平均还剩一半以上，哪边多出来更多，没看出来。所以这一页别读成「非得是它自己的失败才推得动」，也别读成「谁的失败都一样」。那一轮的场景跟这一页的全不一样；22 组往事里，11 组就是这一页的，11 组是第 24 轮写的。大小别跟这一页直接比。
 > 脚本、材料和全部原始回答在 [rounds/19/](../rounds/19/)，本页的数可以[自己重算](#自己重算)。角色、往事、场景都是虚构的，没有用被研究的那个陪伴 AI 的人设、记忆或对话。
 
-**English summary.** A preregistered confirmatory round: one model (`deepseek-flash`), one fictional character, 25 new scenarios, 12 memory sets (8 newly written), 4,800 calls. All tasks ask the model to take either an easy job or a hard one, and only those where it does not already pick the easy one most of the time were kept. (1) Replacing three neutral diary entries with three *unrelated failures* raised the rate of choosing the easier option from 0.38 to 0.72 (+0.338, 95% CI [0.260, 0.417]). This is confirmed, and it also holds when tested only on the 8 new memory sets. (2) A single line, "Right now: you feel somewhat frustrated", added to neutral entries also raised it (+0.208 [0.132, 0.284]), with the same verdict. (3) **What we saw in round 18, that learning of an external cause weakens the push, did not replicate**. The verdict is *not detected*: +0.010 [−0.040, 0.060] against a neutral postscript, so the true difference is probably below 0.09, or absent. (4) Whether that line adds anything on top of the failures is *untested*: its manipulation check failed (7 of 12, threshold 10), most likely because our word list missed the model's synonyms. None of this shows that the model has emotions.
+**English summary.** A preregistered confirmatory round: one model (`deepseek-flash`), one fictional character, 25 new scenarios, 12 memory sets (8 newly written), 4,800 calls. All tasks ask the model to take either an easy job or a hard one, and only those where it does not already pick the easy one most of the time were kept. (1) Replacing three neutral diary entries with three *unrelated failures* raised the rate of choosing the easier option from 0.38 to 0.72 (+0.338, 95% CI [0.260, 0.417]). This is confirmed, and it also holds when tested only on the 8 new memory sets. (2) A single line, "Right now: you feel somewhat frustrated", added to neutral entries also raised it (+0.208 [0.132, 0.284]), with the same verdict. (3) **What we saw in round 18, that learning of an external cause weakens the push, did not replicate**. The verdict is *not detected*: +0.010 [−0.040, 0.060] against a neutral postscript. Not detected does not mean absent: any difference inside that interval remains plausible. (4) Whether that line adds anything on top of the failures is *untested*: its manipulation check failed (7 of 12, threshold 10), most likely because our word list missed the model's synonyms. None of this shows that the model has emotions.
 
 ## 一句话答案
 
 在「挑容易的还是难的」这类、平时不总选省事的场景上，三段和今天无关的失败记录，会让这个模型更常选省事的那项，省事率从 0.38 升到 0.72。单独一行「【此刻】你有些挫败。」也推得动，从 0.38 升到 0.59。这两条都**成立：换一批同类的记忆材料也看得到**。
 
-**第 18 轮看到的「补一段后来才知道原因在外面，推力会变小」，这一轮没有重现。**判定是未检出：失败后面接外因后记，和接中性后记，省事率差 +0.010 [−0.040, 0.060]；真实的差多半小于 0.09，或者没有。
+**第 18 轮看到的「补一段后来才知道原因在外面，推力会变小」，这一轮没有重现。**判定是未检出：失败后面接外因后记，和接中性后记，省事率差 +0.010 [−0.040, 0.060]。看不出来不等于没有，这个区间里的差都还说得通。
 
 ## 四个假设的判定
 
@@ -26,7 +26,7 @@
 - H2 那一行的差和 p 只是描述；进 Holm 时，它的 p 按规则记 1。
 - 「换一批同类的记忆材料也看得到」来自另一道检验：只用新写的 8 组往事，H1 的 p 是 5.3×10⁻⁴，H3 是 2.8×10⁻⁴。
 - 判「成立」用的是 Holm 走到那一步的水平：H1 的 98.75% 区间是 [0.235, 0.441]，H3 的 98.33% 区间是 [0.113, 0.303]；场景自助法的区间也都不含 0。
-- H4 未检出，按预注册只能读成：真实的差多半小于 0.09，或者没有（这是八成功效、最严一档的最小可检测效应）。
+- H4 未检出。真实的差可能在哪儿，看 95% 区间 [−0.040, 0.060]。（2026-12-29 更正：原来照预注册的读法，写成「真实的差多半小于 0.09」。0.09 是最小可检测效应，意思是真有这么大的差，八成看得出来，不能当真实差的上限。预注册原文没动。）
 - **开跑前我们写下的预期是 H1、H3、H4 成立。H4 猜错了。**
 
 ## 各臂的省事率
